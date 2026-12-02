@@ -70,7 +70,7 @@ let server;
           assert.equal(await landscape.evaluate(video => getComputedStyle(video).opacity), '1');
           const surface = page.getByRole('switch', { name: 'Moving landscape background' });
           await surface.click({ position: { x: 5, y: 5 } });
-          await page.waitForFunction(() => document.querySelector('#home-landscape').paused);
+          await page.waitForFunction(() => document.querySelector('#home-landscape').paused && document.querySelector('.home-motion-surface').getAttribute('aria-checked') === 'false');
           assert.equal(await surface.getAttribute('aria-checked'), 'false');
           await surface.focus();
           await page.keyboard.press('Space');
