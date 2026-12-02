@@ -1,0 +1,61 @@
+{
+  "id": "g18",
+  "family": "governance",
+  "slug": "contested-evidence-decision",
+  "canonicalPath": "/offers/contested-evidence-decision/",
+  "h1": "Make a decision when the evidence supports competing accounts",
+  "title": "Decision support for contested evidence | RedQuadrant",
+  "description": "Examine competing evidence and interpretations around one decision, identify what is known and uncertain, and agree what would justify the next commitment.",
+  "audience": "Boards, scrutiny chairs, policy leads, and partnership sponsors with disputed evidence",
+  "intent": "Buy a structured inquiry and decision session where different interpretations of evidence prevent action.",
+  "trigger": "Participants cite different data, experiences, or expert accounts and cannot agree what the evidence permits them to decide.",
+  "answer": "Decision support for contested evidence separates observations, interpretation, assumptions, values, and uncertainty around one live choice. We examine a bounded evidence set and the accounts people draw from it, then facilitate a session on what each account supports and what remains unresolved. The initial work produces an evidence and disagreement record with decision conditions or a targeted further inquiry. It doesn't claim to eliminate uncertainty or replace specialist analysis where the underlying evidence requires qualified technical judgement.",
+  "symptoms": [
+    "The same figures are repeatedly used to justify incompatible recommendations.",
+    "People's experience is dismissed as anecdote while the limits of administrative data go unexamined.",
+    "A request for more evidence has no stated question or threshold for a decision."
+  ],
+  "initialWork": [
+    "Agree the decision and select the evidence and competing accounts that materially affect it.",
+    "Review sources, definitions, dates, coverage, limitations, and the inferences made from them with relevant contributors.",
+    "Facilitate a session to record agreements, remaining disagreements, decision conditions, and proportionate next evidence steps."
+  ],
+  "outputs": [
+    "An evidence map distinguishing sources, observations, interpretations, assumptions, and gaps.",
+    "A disagreement record explaining where accounts differ and why that matters to the choice.",
+    "A decision brief setting out supported conclusions, uncertainties, and specific further checks if needed."
+  ],
+  "decision": "The authorising group can decide whether the disagreement changes the practical choice, whether a bounded test or further analysis is needed, or whether it must act while acknowledging uncertainty. It can distinguish a factual dispute from a difference in values or acceptable risk. Additional data alone is unlikely to resolve the latter without a proper decision conversation.",
+  "clientContribution": [
+    "A clear decision question and access to the evidence participants actually rely on.",
+    "People able to explain competing interpretations, including relevant technical or lived experience.",
+    "Agreement on source handling, specialist review needs, and how dissent will be recorded."
+  ],
+  "engagement": "A fuller engagement can commission or conduct suitable additional inquiry, support stakeholder interpretation, and connect findings to a sequence of decisions. Specialist analysis should be separately specified with the right expertise. The scope must distinguish reviewing the use of evidence from independently validating every dataset, scientific claim, or financial calculation on which the decision may depend.",
+  "followOn": "Follow-on support can help the client run the agreed test, revisit the choice when evidence changes, and improve how future papers represent uncertainty and disagreement. A decision-learning review can examine which predictions proved useful after action was taken.",
+  "proof": {
+    "text": "We bring different interpretations into the same decision process without pretending they are interchangeable. Participants can examine sources, assumptions, and consequences, identify what further evidence would matter, and record a reasoned choice where uncertainty remains.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will you establish the objective answer?",
+      "answer": "Some factual questions can be resolved with suitable evidence; others remain uncertain or involve values and trade-offs. The work makes those distinctions visible rather than presenting a single answer beyond what sources support."
+    },
+    {
+      "question": "Can residents' experience count as evidence?",
+      "answer": "Yes, with attention to how it was gathered, whose experience is represented, and its limits. Administrative or quantitative evidence needs the same scrutiny of definitions, coverage, and relevance."
+    },
+    {
+      "question": "Do we need to commission more research first?",
+      "answer": "Not automatically. The initial inquiry tests whether the missing evidence would change the decision. It can frame a focused research request instead of a general demand for more information."
+    }
+  ],
+  "relatedSlugs": [
+    "board-decision-review",
+    "scrutiny-evidence-review",
+    "ethics-and-public-value-deliberation"
+  ]
+}

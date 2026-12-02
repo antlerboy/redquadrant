@@ -1,0 +1,62 @@
+{
+  "id": "t01",
+  "family": "transformation",
+  "slug": "transformation-under-pressure",
+  "canonicalPath": "/offers/transformation-under-pressure/",
+  "h1": "Design delivery for an agreed transformation mandate",
+  "title": "Transformation delivery design under pressure | RedQuadrant",
+  "description": "Turn one agreed transformation mandate into a delivery design. Test outcomes, dependencies, resources, and operating conditions before deciding to mobilise.",
+  "audience": "Chief executives and transformation sponsors with one agreed change mandate",
+  "intent": "Decide whether and how to mobilise one agreed transformation mandate from a practical delivery design.",
+  "trigger": "The organisation has chosen a transformation priority, but its mandate doesn't yet explain the work, dependencies, and operating conditions needed for delivery.",
+  "answer": "Translate one agreed transformation mandate into a practical delivery design before mobilisation. Start with the change the sponsor has already chosen, then connect intended outcomes to workstreams, decisions, dependencies, capability, and resources. Test what must be true for the design to operate while services continue. The initial commission ends with a staged design and a mobilise, revise, or no-go decision. It doesn't select the first consulting intervention or decide which initiatives belong in the wider portfolio.",
+  "symptoms": [
+    "The mandate names an outcome without showing which work and decisions could produce it.",
+    "Delivery assumes access, capability, resources, or partner commitments that nobody has confirmed.",
+    "Mobilisation is approaching while responsibilities, acceptance tests, and essential operating conditions remain unclear."
+  ],
+  "initialWork": [
+    "Agree one selected mandate, its intended outcomes, sponsor authority, boundaries, and existing decisions that the design must respect.",
+    "Work through the proposed change with delivery and service owners, tracing workstreams, dependencies, resources, decisions, and conditions for continuity.",
+    "Develop and test a staged delivery design using realistic scenarios, recording ownership, acceptance questions, and unresolved mobilisation conditions."
+  ],
+  "outputs": [
+    "A transformation delivery design linking the mandate's outcomes to workstreams, decisions, and critical dependencies.",
+    "An operating-condition record covering authority, capability, information, resources, continuity, and unconfirmed commitments.",
+    "A mobilisation decision brief with a staged sequence, accountable owners, acceptance tests, and conditions to resolve."
+  ],
+  "decision": "The sponsor can authorise mobilisation of the design, require specific changes or evidence, or decide that the mandate cannot presently proceed. The brief makes the reasons and conditions visible. It separates approval of a priority from evidence that the organisation can deliver it, without reopening every portfolio choice or pretending that a completed plan proves future results.",
+  "clientContribution": [
+    "An agreed mandate and sponsor able to resolve its scope, outcome, and resource decisions.",
+    "Existing service, programme, financial, and dependency evidence with its limits stated.",
+    "Participation from the service, delivery, partner, and specialist owners whose commitments the design requires."
+  ],
+  "engagement": "A full engagement can support mobilisation and test the first delivery stage against the agreed design. It can help establish practical workstreams, decision routines, dependency management, and learning from effects. Formal workforce, financial, technical, legal, and procurement approvals retain their responsible owners. Wider portfolio selection and detailed operating-model design are separate commissions when those questions remain open.",
+  "followOn": "Review the first stage against its outcome logic, operating conditions, and dependencies before authorising further commitment. Adapt the design when evidence changes. The client keeps the design and decision record, including when its own team or another provider carries delivery forward.",
+  "proof": {
+    "text": "Our transformation work includes service reviews, programme and project management, business-case challenge, benefits realisation, and practical change support. The LGR Hub’s published accounts show how governance, finance, and service-design contributions have been brought together around councils’ own decisions and programmes.",
+    "sourceUrls": [
+      "https://redquadrant.com/transformation-and-change/",
+      "https://redquadrant.com/lgrhub/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "How does this differ from service scoping or portfolio prioritisation?",
+      "answer": "Service scoping selects an intervention and writes one project brief. Portfolio prioritisation chooses which initiatives can proceed. This commission starts with one mandate already selected and designs the work and conditions needed to mobilise it."
+    },
+    {
+      "question": "Does the published work-and-capacity fee price this engagement?",
+      "answer": "The published work-and-capacity entry fee relates to a Resource Optimisation assessment. A mandate-design engagement needs its own agreed scope and total fee; confirm the relevant offer and its current terms before commissioning."
+    },
+    {
+      "question": "Does the initial design include implementation?",
+      "answer": "It ends with a delivery design and mobilisation decision. Implementation requires a further agreed scope, resources, responsibilities, and acceptance arrangements. Specialist approvals and live operational responsibility remain with their authorised owners."
+    }
+  ],
+  "relatedSlugs": [
+    "service-change",
+    "transformation-portfolio-prioritisation",
+    "council-operating-model-design"
+  ]
+}

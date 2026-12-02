@@ -1,0 +1,61 @@
+{
+  "id": "t31",
+  "family": "transformation",
+  "slug": "transformation-learning-transfer",
+  "canonicalPath": "/offers/transformation-learning-transfer/",
+  "h1": "Find what prevents staff applying transformation learning",
+  "title": "Transformation learning transfer review | RedQuadrant",
+  "description": "Review what happens after a transformation programme. Identify applied changes, blocked practice, sponsor decisions, and support needed for learning to affect work.",
+  "audience": "Learning and transformation sponsors with an existing development programme",
+  "intent": "Decide how to improve application from an existing learning investment.",
+  "trigger": "A programme has positive participant feedback, but evidence of application is sparse or depends on a few individuals working around the organisation.",
+  "answer": "Review how participants from an existing programme have tried to apply learning to their work. Follow a bounded sample of attempts, including blocked and abandoned changes, and compare the conditions around them. The commission identifies what participants used, what the organisation enabled or prevented, and what support would make further application feasible. It gives the sponsor a practical decision about continuation and change, rather than another satisfaction survey or an unsupported claim of impact.",
+  "symptoms": [
+    "Participants describe useful learning but cannot obtain authority or time to test a change.",
+    "Managers expect a return on training without participating in application decisions.",
+    "Only successful examples are collected, while blocked attempts and unintended effects disappear."
+  ],
+  "initialWork": [
+    "Agree one programme or cohort and select a varied sample of application attempts and sponsor decisions.",
+    "Examine what participants did, the evidence of consequences, and the permissions, resources, and relationships around each attempt.",
+    "Develop changes to sponsorship, practice, support, or programme design with explicit owners and evidence requirements."
+  ],
+  "outputs": [
+    "An application account distinguishing attempted work, observed changes, and unsupported outcome claims.",
+    "A map of organisational conditions that enabled or blocked application.",
+    "A sponsor action and continuation brief with practical support and review measures."
+  ],
+  "decision": "The sponsor can decide whether to change the programme, protect application time, improve manager involvement, or stop an arrangement that lacks the conditions to work. The review distinguishes learning satisfaction from changed practice and changed practice from a demonstrable service result. It should make gaps in attribution visible rather than fill them with plausible stories.",
+  "clientContribution": [
+    "A programme owner and sponsors who can act on organisational barriers.",
+    "Participants with varied experiences, including people whose attempts did not proceed.",
+    "Programme materials and approved evidence of workplace application, decisions, and consequences."
+  ],
+  "engagement": "Follow-through can establish supported practice, sponsor reviews, peer learning, or a revised team-learning commission. The Public Service Transformation Academy leads its own learning offers; agree ownership and delivery roles where the review leads into one of those programmes. Independent evaluation or accreditation remains a separate matter.",
+  "followOn": "Track a further set of application attempts under the revised conditions. Record what participants could do differently, how managers responded, and what service evidence supports a result. Retain unsuccessful and inconclusive attempts so the next programme design reflects ordinary practice.",
+  "proof": {
+    "text": "We connect learning to workplace application, evidence, and sponsor support. Reviewing what staff have tried, the decisions they could make, and the conditions they met helps identify what would make an existing learning investment usable in the service.",
+    "sourceUrls": [
+      "https://redquadrant.com/service-change/learning-and-capability-partner/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this an evaluation of course satisfaction?",
+      "answer": "No. It examines application and the conditions around it. Satisfaction evidence may contribute context but cannot establish changed practice or service impact."
+    },
+    {
+      "question": "Can it prove a financial return on learning?",
+      "answer": "Only where suitable evidence supports that conclusion. The review should distinguish observed application, plausible contribution, and any separately tested financial effect."
+    },
+    {
+      "question": "How is this different from commissioning team learning?",
+      "answer": "This purchase examines an existing programme and what happened afterwards. A new supported team programme is a separate decision with its own participants, sponsor, and scope."
+    }
+  ],
+  "relatedSlugs": [
+    "learning-and-capability-partner",
+    "change-impact-and-workforce-transition",
+    "learning-and-capability-partner"
+  ]
+}

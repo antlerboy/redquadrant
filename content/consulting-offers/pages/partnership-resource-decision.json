@@ -1,0 +1,61 @@
+{
+  "id": "g31",
+  "family": "governance",
+  "slug": "partnership-resource-decision",
+  "canonicalPath": "/offers/partnership-resource-decision/",
+  "h1": "Make a shared resource decision across partner budgets",
+  "title": "Partnership resource decision support | RedQuadrant",
+  "description": "Work through one shared resource choice across separate organisations, clarifying contributions, authority, consequences, conditions, and required approvals.",
+  "audience": "Partnership sponsors, finance and service leaders, and accountable-body representatives",
+  "intent": "Resolve one contribution or resource mandate for a shared action whose delivery model is already defined.",
+  "trigger": "Partners have an agreed delivery action, but one concrete contribution cannot be authorised because the burden, benefit, or mandate is unresolved.",
+  "answer": "Partnership resource decision support resolves one contribution to a shared action whose delivery model is already defined. We clarify what each organisation is being asked to commit, who bears the cost or workload, which authority can approve it, and what conditions remain. The first commission produces a contribution decision brief and a record of commitments or unresolved mandates. If the question is still what provision to buy or align, use the place-based commissioning review first; this scope does not repeat that model design.",
+  "symptoms": [
+    "The shared plan assumes contributions that haven't been confirmed by individual organisations.",
+    "One partner bears a cost while another receives the main benefit, and nobody addresses the difference.",
+    "A resource request is discussed collectively but has no route into each partner's approval process."
+  ],
+  "initialWork": [
+    "Agree one resource choice and identify the contributions, dependencies, beneficiaries, and authorising organisations.",
+    "Prepare a transparent brief using partner-verified figures and constraints, distinguishing proposals from commitments.",
+    "Facilitate the choice and record conditions, approvals, responsibilities, and a date for confirming the outcome."
+  ],
+  "outputs": [
+    "A contribution brief for one defined shared action, showing requested resources, burden, benefit, verified constraints, and conditions.",
+    "A map of the specific partner approvals and mandates needed to authorise that contribution.",
+    "A commitment record stating what is approved, what remains conditional, and who must confirm the next decision."
+  ],
+  "decision": "Partners can decide which contributions they can authorise, which proposals must return to their own governance, and whether the shared action remains viable. They can identify an unfair or impractical distribution of burden without hiding it inside a general commitment to collaboration. The result may be a staged agreement, a revised option, or a clear decision that the current proposal cannot proceed.",
+  "clientContribution": [
+    "Representatives from the service and finance roles responsible for the actual resources.",
+    "Partner-verified information about costs, capacity, restrictions, commitments, and approval requirements.",
+    "A sponsor who can convene the relevant authorities and accept a documented disagreement if necessary."
+  ],
+  "engagement": "A full engagement can develop and test resource options, support negotiations about practical contributions, and connect commitments to delivery and review. Financial modelling, contractual arrangements, procurement, tax, and legal structures need separately specified expertise. Any commitment must be approved by the relevant organisation; participation in the facilitated process shouldn't be treated as consent to spend or transfer resources.",
+  "followOn": "Follow-on support can check whether approvals and contributions were confirmed, help partners resolve a changed condition, and review whether the distribution of work and benefit matches the agreement. Further accountability or joint-decision design can be scoped if the same resource issue recurs.",
+  "proof": {
+    "text": "We work with partners who share an action but control separate budgets and staffing. A contribution brief makes the requested resources, distribution of burden, conditions, and approval route clear, so each organisation can make its own informed commitment.",
+    "sourceUrls": [
+      "https://redquadrant.com/system-leadership/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can this establish a pooled budget?",
+      "answer": "The work can clarify the practical need and decisions involved. Establishing any formal financial arrangement requires the partners' authorised finance and legal roles, verified powers, and specific approvals."
+    },
+    {
+      "question": "When should we use the place-based commissioning review instead?",
+      "answer": "Use it when partners still need to decide what provision to buy or align and how the commissioning arrangement should work. This purchase assumes that model is defined and resolves one contribution, approval, or mandate needed to carry out the agreed action."
+    },
+    {
+      "question": "What if partners won't disclose budgets?",
+      "answer": "Agree the minimum information needed and appropriate access arrangements. Where necessary inputs remain unavailable, the brief must state the limit rather than imply that the resource choice has been fully assessed."
+    }
+  ],
+  "relatedSlugs": [
+    "place-based-commissioning-review",
+    "joint-decision-protocol",
+    "partnership-exit-and-escalation"
+  ]
+}

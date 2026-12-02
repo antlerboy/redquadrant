@@ -1,0 +1,61 @@
+{
+  "id": "t28",
+  "family": "transformation",
+  "slug": "change-impact-and-workforce-transition",
+  "canonicalPath": "/offers/change-impact-and-workforce-transition/",
+  "h1": "Understand what a service change asks of staff",
+  "title": "Change impact and workforce transition | RedQuadrant",
+  "description": "Map what one service change means for staff, managers, and the work around them. Agree capability, transition, and adoption support before implementation.",
+  "audience": "Service sponsors preparing to introduce changed roles, workflows, or responsibilities",
+  "intent": "Choose the practical transition support needed for people to operate a changed service.",
+  "trigger": "The service design is approved, but its effects on day-to-day work, capability, and management have not been worked through.",
+  "answer": "Examine what one agreed service change requires people to do differently. Follow tasks, decisions, relationships, information, and management routines through representative working days and difficult cases. The commission identifies capability needs, transition work, unresolved responsibilities, and the support staff need to adopt the change. It gives the sponsor a practical transition plan while leaving employment, consultation, and formal workforce decisions with the organisation's responsible specialists.",
+  "symptoms": [
+    "The implementation plan lists communications and training but not changes to decisions or workload.",
+    "New responsibilities are added before staff have the information, permission, or capability to perform them.",
+    "A pilot relies on enthusiastic individuals whose extra work is absent from the roll-out plan."
+  ],
+  "initialWork": [
+    "Agree one change and compare the current and proposed work with the people who must operate it.",
+    "Test role, capability, information, and management implications through ordinary and exceptional cases.",
+    "Develop transition and adoption options, including protected practice, cover, unresolved decisions, and evidence of readiness."
+  ],
+  "outputs": [
+    "A change-impact account by work, role, and affected interface.",
+    "A capability and transition plan with owners, dependencies, and practical support.",
+    "An adoption-readiness decision brief distinguishing demonstrated arrangements from assumptions."
+  ],
+  "decision": "The sponsor can decide whether to proceed, stage the change, or resolve missing conditions first. The evidence should show whether staff have a workable arrangement, rather than whether they have received a message or attended training. It should also expose extra work that implementation temporarily creates and who will provide that capacity.",
+  "clientContribution": [
+    "A sponsor and service managers able to clarify the intended change and remaining choices.",
+    "Staff with varied roles and experiences, including people expected to handle exceptions.",
+    "Workforce, learning, technology, and representative input appropriate to the proposed arrangements."
+  ],
+  "engagement": "Implementation support can help test new routines, provide practice and feedback, and establish manager review. Formal employment advice, role evaluation, consultation, and contractual changes require separately accountable specialist processes. The service transition plan should inform those processes without claiming to replace them.",
+  "followOn": "Review actual work after introduction, including informal fixes, extra checking, and uneven capability. Adjust support and responsibilities where the design does not work as expected. Keep a route for staff to raise practical problems without treating every difficulty as resistance to change.",
+  "proof": {
+    "text": "We connect change management, learning, and implementation to the work staff will actually do. Following a changed service through its roles, decisions, and difficult cases shows what preparation and support people need before the new arrangement becomes routine.",
+    "sourceUrls": [
+      "https://redquadrant.com/transformation-and-change/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this an employee consultation exercise?",
+      "answer": "No. This commission examines operational impacts and transition conditions. Any formal consultation or employment process needs its own accountable owner and specialist advice."
+    },
+    {
+      "question": "Can communications resolve low adoption?",
+      "answer": "Sometimes people need clearer information, but adoption may also depend on capability, permission, workload, or a design flaw. Investigate the actual difficulty before selecting a communications response."
+    },
+    {
+      "question": "How do we know staff are ready?",
+      "answer": "Use practical scenarios, supervised application, and evidence that key decisions and support arrangements work. Attendance and confidence surveys can contribute but do not demonstrate operation."
+    }
+  ],
+  "relatedSlugs": [
+    "council-operating-model-design",
+    "stalled-change-programme-recovery",
+    "transformation-learning-transfer"
+  ]
+}

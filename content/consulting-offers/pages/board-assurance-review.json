@@ -1,0 +1,61 @@
+{
+  "id": "g04",
+  "family": "governance",
+  "slug": "board-assurance-review",
+  "canonicalPath": "/offers/board-assurance-review/",
+  "h1": "Find the gaps in what your board relies on",
+  "title": "Board assurance review | RedQuadrant",
+  "description": "Examine how a board knows its priorities and risks are being managed, where assurance is missing or duplicated, and which gaps need a decision.",
+  "audience": "Board chairs, audit or assurance committee chairs, and governance directors",
+  "intent": "Buy a bounded review of the information and assurance supporting one board priority or risk area.",
+  "trigger": "The board receives repeated assurances, but cannot explain which evidence supports them or where independent challenge enters the picture.",
+  "answer": "A board assurance review traces one priority or risk from the board's concern to the evidence it receives. We distinguish management reporting, professional opinion, direct observation, and independent checks, then look for gaps, duplication, and contradictions. The initial commission produces a practical assurance map and proposed questions or changes. It doesn't provide an audit opinion or certification. The board can use the work to decide what further assurance is needed and who should supply it.",
+  "symptoms": [
+    "Several committees receive the same report while a material question goes unanswered.",
+    "A green status has no visible evidence or explanation of its limits.",
+    "The board cannot identify who tests the assumptions behind a confident management statement."
+  ],
+  "initialWork": [
+    "Agree one priority or risk, the board's concern, and the decisions that depend on assurance.",
+    "Trace the available reporting and checking arrangements, speaking with the people who provide and use them.",
+    "Test the map with the sponsor and identify the smallest changes that would resolve material gaps."
+  ],
+  "outputs": [
+    "An assurance map connecting claims, evidence, checks, reporting routes, and responsible roles.",
+    "A gap and duplication record with an explanation of the decision each gap affects.",
+    "Proposed changes to questions, evidence, commissioning of checks, or committee reporting."
+  ],
+  "decision": "The board can decide whether existing assurance is sufficient for a particular commitment, whether a defined check should be commissioned, or whether uncertainty needs to be accepted explicitly. It can also stop receiving reports that add no useful assurance. Those judgements remain the board's and should reflect the consequences of being wrong.",
+  "clientContribution": [
+    "Relevant board and committee papers, risk records, and the available assurance schedule.",
+    "Access to management, assurance providers, and the board members using their information.",
+    "Clarity about which audit or professional functions must remain independent of the review."
+  ],
+  "engagement": "A wider engagement can examine several assurance routes, redesign reporting responsibilities, and support a trial through a board cycle. Work should be proportionate to the decisions at stake and the organisation's existing assurance functions. It can help the board commission better questions and evidence without creating an additional permanent layer that repeats audit or management activity.",
+  "followOn": "A follow-on check can examine whether the agreed gaps have closed and whether reports now distinguish evidence from confidence. Where specialist investigation is needed, we can help frame the question and hand over to an appropriately qualified provider.",
+  "proof": {
+    "text": "We start with the decision or risk the board needs to understand, then examine the information it relies on. The review traces significant statements to their sources, distinguishes evidence from reassurance, and identifies what the board needs to ask or commission next.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this internal audit?",
+      "answer": "No audit opinion is included in this scope. The work can help a board identify what it needs from internal audit or another specialist, with those roles and reporting arrangements preserved."
+    },
+    {
+      "question": "Can you use our existing assurance framework?",
+      "answer": "Yes. We start with the client's arrangements and test them against a real board question. Introducing a new framework is useful only if the present one cannot support that work."
+    },
+    {
+      "question": "What if a gap concerns immediate harm?",
+      "answer": "Agree escalation arrangements before reviewing evidence. Any urgent concern should go through the client's established route promptly rather than wait for a final report or committee cycle."
+    }
+  ],
+  "relatedSlugs": [
+    "board-information-review",
+    "risk-escalation-review",
+    "scrutiny-evidence-review"
+  ]
+}

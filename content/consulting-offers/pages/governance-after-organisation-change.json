@@ -1,0 +1,61 @@
+{
+  "id": "g22",
+  "family": "governance",
+  "slug": "governance-after-organisation-change",
+  "canonicalPath": "/offers/governance-after-organisation-change/",
+  "h1": "Check governance after responsibilities have changed",
+  "title": "Governance after organisational change | RedQuadrant",
+  "description": "Test whether decisions, delegations, committees, and reporting still fit after a restructure or transfer, using a bounded set of critical responsibilities.",
+  "audience": "Chief executives, governance directors, and sponsors completing organisational changes",
+  "intent": "Commission a focused check of decision arrangements after a restructure, transfer, or leadership change.",
+  "trigger": "The organisational change has happened, but decisions and reports still follow old responsibilities or rely on people who have moved.",
+  "answer": "A governance review after organisational change tests whether critical responsibilities still have clear decision-makers, information, and escalation routes. We select a bounded set of decisions affected by the change and compare the intended arrangements with what now happens. The initial commission produces a gap record and practical changes for the client to authorise. It isn't a full change programme or legal due-diligence review; formal powers, employment matters, transfers, and statutory arrangements require their appropriate specialist work.",
+  "symptoms": [
+    "A former committee or role still appears in current reporting and approval routes.",
+    "Two new teams each assume the other owns a consequential decision.",
+    "Temporary arrangements continue without an owner, end date, or clear review."
+  ],
+  "initialWork": [
+    "Agree the organisational changes and select decisions whose continuity and accountability matter most.",
+    "Trace current authority, information, reporting, and escalation against the intended new responsibilities.",
+    "Test proposed corrections with affected roles and identify formal approvals or specialist checks required."
+  ],
+  "outputs": [
+    "A decision-continuity map showing current owners, routes, gaps, and conflicting responsibilities.",
+    "A prioritised correction record with authority, information, and approval requirements for each change.",
+    "A review plan for temporary arrangements and a sample of decisions under the revised structure."
+  ],
+  "decision": "The sponsor can decide which governance corrections need immediate action, which temporary arrangements remain necessary, and which questions require formal advice or authorisation. The review also helps distinguish a genuine accountability gap from a working arrangement that is different but effective. It shouldn't assume the approved organisation chart describes how decisions are actually being made.",
+  "clientContribution": [
+    "The previous and intended structures, relevant delegations, committee arrangements, and change decisions.",
+    "Access to the people now preparing, authorising, delivering, and reviewing selected decisions.",
+    "A sponsor able to authorise practical corrections and obtain formal specialist clarification where needed."
+  ],
+  "engagement": "A full engagement can support governance transition across a wider set of responsibilities and follow revised arrangements through live decisions. It can connect to practical change support, manager development, and reporting redesign. Each addition should preserve continuity of essential services and remain distinct from the legal or statutory work required to establish the new organisation or transfer responsibilities.",
+  "followOn": "Follow-on support can review a later decision sample, retire temporary routes when authorised, and update guidance for staff and board members. If recurring gaps arise from the wider operating model, a separate design commission may be more useful than continuing to amend isolated governance documents.",
+  "proof": {
+    "text": "We work through real decisions to check where responsibility, information, and authority sit. After a restructure or transfer, that makes it possible to find gaps between the new roles and the arrangements people still use, then agree practical corrections.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this a legal review of the new structure?",
+      "answer": "No. It tests practical decision arrangements and identifies questions for qualified advisers. Legal validity, statutory responsibilities, and formal transfer requirements need their own commissioned checks."
+    },
+    {
+      "question": "Can the review start before the change?",
+      "answer": "Yes, as a rehearsal of proposed arrangements. The scope should then say that it is a readiness test and distinguish intended responsibilities from decisions already made or formally authorised."
+    },
+    {
+      "question": "Will you rewrite every governance document?",
+      "answer": "The initial work prioritises critical decisions and gaps. A comprehensive document update can be separately scoped once the client knows what actually needs to change."
+    }
+  ],
+  "relatedSlugs": [
+    "delegated-authority-review",
+    "committee-effectiveness-review",
+    "cross-boundary-escalation-test"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "c21",
+  "family": "commissioning",
+  "slug": "children-short-breaks-commissioning",
+  "canonicalPath": "/offers/children-short-breaks-commissioning/",
+  "h1": "Review the short breaks offer with children and families",
+  "title": "Children's short breaks commissioning | RedQuadrant",
+  "description": "Compare a short breaks offer with what children and families can use. Identify access, provision, and commissioning changes before the next service decision.",
+  "audience": "Children's commissioners, short breaks leads, and family-support partners",
+  "intent": "Choose what to change in a short breaks offer before recommissioning or redesign",
+  "trigger": "Places exist, but some families can't find a suitable or usable break.",
+  "answer": "Review one short breaks offer through the experiences of children and families, the support available, and the practical conditions of using it. The first commission examines a defined area or provision segment, including access, timing, transport, information, and support requirements. It distinguishes a shortage of places from a mismatch between the offer and what families can use. The result is a commissioning decision about the next change, with missing perspectives and evidence gaps recorded rather than smoothed over.",
+  "symptoms": [
+    "Attendance data looks healthy while particular groups remain absent.",
+    "Families can identify an activity but can't make the arrangements around it work.",
+    "Commissioners and providers use different definitions of an available place."
+  ],
+  "initialWork": [
+    "Agree one offer segment and the commissioning decision under review.",
+    "Compare provision and participation evidence with accessible accounts from children and families.",
+    "Test practical barriers and alternative arrangements with providers and relevant service teams."
+  ],
+  "outputs": [
+    "Short breaks use-and-access map",
+    "Provision fit and missing-voices note",
+    "Commissioning choices and participation test brief"
+  ],
+  "decision": "The sponsor can decide whether the immediate priority is different provision, improved access, clearer information, or a change to the surrounding support arrangement. The options identify who benefits, who may still be excluded, and which partners must act. The review doesn't substitute service-level findings for individual assessments or professional decisions.",
+  "clientContribution": [
+    "Current service information, contracts, and appropriate participation data",
+    "Supported ways for children and families to express their experience",
+    "Provider, commissioner, and linked-service staff able to test options"
+  ],
+  "engagement": "A wider design phase can work with families and providers on a revised offer and a bounded test of how it is used. It should consider the full practical route, rather than a session in isolation. Specialist children's-service input, procurement work, and implementation require separately agreed responsibilities and an explicit plan for participation.",
+  "followOn": "Examine who uses the changed offer and what difference it makes to their experience. Seek views from families who still can't use it. Compare practical availability with the original assumptions before extending the model or changing the wider service.",
+  "proof": {
+    "text": "We review commissioned support with the people affected and those responsible for delivery. Our Birmingham day-opportunities work involved co-producers in the review and commissioning plans. A short-breaks review needs its own conversations with children and families, with accessible participation and open decisions agreed from the start.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/commissioning-and-public-value/",
+      "https://redquadrant.com/practice-evidence/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is the review mainly about increasing places?",
+      "answer": "Additional places may be needed, but nominal capacity doesn't show whether a family can use it. The review should examine suitability and the surrounding arrangements before deciding whether capacity, access, or another change is the best first purchase."
+    },
+    {
+      "question": "Can children contribute without a formal meeting?",
+      "answer": "Yes. Agree suitable methods and support with the client and participants. The point is to understand their experience and preferences, not to require everyone to use an adult meeting format. Record whose perspective hasn't yet been heard."
+    },
+    {
+      "question": "Does this certify the local offer?",
+      "answer": "No. This scope is a commissioning and experience review. Any specialist legal or statutory assessment needs separate appropriate advice. The client retains responsibility for individual decisions and its formal review processes."
+    }
+  ],
+  "relatedSlugs": [
+    "early-help-commissioning-pathway",
+    "commissioning-specification-co-design",
+    "outcome-focused-service-specification"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "t11",
+  "family": "transformation",
+  "slug": "repeat-contact-reduction",
+  "canonicalPath": "/offers/repeat-contact-reduction/",
+  "h1": "Check whether a service change reduced repeat contact",
+  "title": "Repeat-contact change verification | RedQuadrant",
+  "description": "Verify the effect of one delivered service change on repeat contact. Compare before and after evidence, completion, access, and work moved to other channels.",
+  "audience": "Sponsors who need to verify a contact-reduction claim after a service change has gone live",
+  "intent": "Verify whether one delivered service change reduced avoidable repeat contact without excluding people or moving work elsewhere.",
+  "trigger": "A fix is in use and recorded contact has fallen, but the sponsor cannot establish whether the service improved or the measure changed.",
+  "answer": "Verify a repeat-contact claim after one service change has been delivered. Compare the starting and current evidence using consistent definitions, then check a bounded sample of completed, repeated, and abandoned cases across relevant channels. The review examines whether chasing and correction actually fell, whether people still obtained the service, and where staff work moved. It gives the sponsor a qualified finding on the claim, including limits on attributing any observed change to the intervention.",
+  "symptoms": [
+    "The programme reports fewer repeat calls, but the pre-change and current measures use different definitions or periods.",
+    "Recorded calls fall while messages, complaints, or informal staff enquiries rise.",
+    "The delivered fix is credited with improvement without checking completion, access, or other changes in demand."
+  ],
+  "initialWork": [
+    "Agree one delivered change, the specific contact claim, comparable periods, and the evidence that could verify or challenge it.",
+    "Reconcile contact definitions and compare a bounded before-and-after case sample across relevant channels, completion, and assisted access.",
+    "Test alternative explanations and displaced work with service and data owners, then qualify or revise the reported claim."
+  ],
+  "outputs": [
+    "A comparability account of baseline, current measures, definitions, and evidence gaps.",
+    "A before-and-after contact-reason and completion account, including access and displacement checks.",
+    "A claim-verification brief stating supported findings, uncertainty, attribution limits, and the next evidence decision."
+  ],
+  "decision": "The sponsor can accept, qualify, withdraw, or investigate the reported contact-reduction claim. The finding distinguishes fewer recorded contacts from less avoidable effort and a completed service. It can also identify that existing evidence cannot support a before-and-after comparison. That is a result to act on, not a reason to invent a precise improvement figure.",
+  "clientContribution": [
+    "The change owner, its stated benefit, implementation record, and known changes in context.",
+    "Approved access to comparable contact and case evidence before and after the change.",
+    "Service, data, and frontline owners who can explain definitions, access changes, and work outside recorded channels."
+  ],
+  "engagement": "The full review completes the evidence comparison, tests the material explanations, and agrees how the claim should be reported. Repairing the underlying service, implementing another fix, or conducting a formal impact evaluation requires a separate scope. Any earlier role in designing or delivering the change must be disclosed before the work is described as independent.",
+  "followOn": "If evidence remains inconclusive, agree a proportionate measurement period or a targeted service inquiry. If a claim is supported, retain the definitions and checks in routine review so later channel changes or new demand do not silently invalidate it.",
+  "proof": {
+    "text": "We follow a resident’s request through to service completion, including repeat contact and work passed to other teams. After a change, we use that view to compare the starting position with what happens now and check whether an apparent improvement hides exclusion or displaced work.",
+    "sourceUrls": [
+      "https://redquadrant.com/customer-led-transformation/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Does a fall in calls prove that the fix worked?",
+      "answer": "No. Definitions, demand, channels, access, and other changes may explain it. Compare the evidence and state what can and cannot reasonably be attributed to the delivered change."
+    },
+    {
+      "question": "What if we did not retain a baseline?",
+      "answer": "Check whether historical records can support a limited comparison. Label reconstruction and gaps; the conclusion may be that the original claim cannot be verified and new measurement is needed."
+    },
+    {
+      "question": "Is this the same as a customer-led diagnostic?",
+      "answer": "No. This commission tests a claim after a defined fix is live. Use the existing customer-led service inquiry when the causes of a current experience or recurring contact are still unclear."
+    }
+  ],
+  "relatedSlugs": [
+    "customer-led-transformation",
+    "benefits-baseline-and-realisation",
+    "digital-channel-exclusion-review"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "g06",
+  "family": "governance",
+  "slug": "scrutiny-evidence-review",
+  "canonicalPath": "/offers/scrutiny-evidence-review/",
+  "h1": "Give scrutiny a question the evidence can answer",
+  "title": "Scrutiny evidence review | RedQuadrant",
+  "description": "Frame a bounded scrutiny inquiry, test the evidence available, and produce questions that help members examine consequences and reach a useful conclusion.",
+  "audience": "Scrutiny chairs, democratic services leads, and officers supporting an inquiry",
+  "intent": "Buy preparation and evidence challenge for one scrutiny inquiry before hearings or conclusions.",
+  "trigger": "A scrutiny topic is broad or contentious, and available reports describe activity without showing whose experience or outcomes need examination.",
+  "answer": "A scrutiny evidence review turns a broad topic into a bounded inquiry with answerable questions. We work with the chair and supporting officers to define what members need to understand, examine the available evidence, and identify perspectives or information missing from it. The first commission produces an inquiry brief, evidence assessment, and proposed questions. Members retain control of their inquiry and conclusions; legal, constitutional, and political decisions remain within the council's established arrangements.",
+  "symptoms": [
+    "The inquiry's title covers an entire service but gives no decision or learning purpose.",
+    "A large performance pack contains little evidence about people's experience.",
+    "Witness invitations repeat established voices without testing competing accounts."
+  ],
+  "initialWork": [
+    "Agree the inquiry purpose, practical boundary, and relationship to a decision or public concern.",
+    "Assess selected reports and evidence for relevance, limits, missing voices, and contradictory interpretations.",
+    "Develop hearing questions and a manageable evidence plan with the chair and scrutiny support team."
+  ],
+  "outputs": [
+    "An inquiry brief with a bounded question, scope, exclusions, and intended use.",
+    "An evidence matrix separating observed findings, interpretation, uncertainty, and gaps.",
+    "A question and witness plan showing what each contribution can help members examine."
+  ],
+  "decision": "The chair and committee can decide whether the proposed inquiry is sufficiently focused, which evidence and witnesses to seek, and what the available material can support. They can distinguish a conclusion grounded in evidence from a question that remains unresolved. The review should also show where scrutiny cannot settle an issue within the available scope.",
+  "clientContribution": [
+    "A member sponsor and officer support who can confirm the inquiry's place in the work programme.",
+    "Available papers, previous recommendations, and relevant public concerns or representations.",
+    "Access to the people holding evidence, subject to the council's rules and information-handling requirements."
+  ],
+  "engagement": "A full engagement can support evidence gathering, facilitated inquiry sessions, and the preparation of a findings record through an agreed scrutiny process. It can help test recommendations against implementation responsibilities and likely consequences. It doesn't determine political priorities, substitute for member judgement, or promise that a recommendation will be accepted by the executive or another body.",
+  "followOn": "Follow-on work can review the response to recommendations, distinguish acceptance from implementation, and examine whether the intended effects are visible. A practice session can help members and officers apply stronger questioning to subsequent inquiries.",
+  "proof": {
+    "text": "We help people frame a question the available evidence can answer and prepare a discussion that tests competing explanations. For scrutiny, that means making the purpose, evidence gaps, and decisions sought clear before witnesses are heard or conclusions are drafted.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can you support a politically contested topic?",
+      "answer": "Yes, if the role, reporting route, evidence access, and treatment of disagreement are agreed. We support a transparent inquiry rather than a predetermined conclusion for any political group."
+    },
+    {
+      "question": "Will you write the committee's recommendations?",
+      "answer": "We can help members turn findings into clear proposed recommendations. Members own the conclusions, and the council applies its normal drafting, legal, and approval arrangements."
+    },
+    {
+      "question": "What if the data cannot answer the question?",
+      "answer": "The review states that limit and proposes a narrower question or a proportionate evidence step. A missing answer shouldn't be replaced by a confident inference simply to complete the report."
+    }
+  ],
+  "relatedSlugs": [
+    "contested-evidence-decision",
+    "stakeholder-legitimacy-review",
+    "board-information-review"
+  ]
+}

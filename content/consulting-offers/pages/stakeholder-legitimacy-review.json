@@ -1,0 +1,61 @@
+{
+  "id": "g19",
+  "family": "governance",
+  "slug": "stakeholder-legitimacy-review",
+  "canonicalPath": "/offers/stakeholder-legitimacy-review/",
+  "h1": "Check whose knowledge and voice a decision is missing",
+  "title": "Stakeholder legitimacy review | RedQuadrant",
+  "description": "Examine who is affected by a decision, whose knowledge and mandate are present, and how participation can influence the choice before commitment.",
+  "audience": "Public-service decision sponsors, partnership chairs, and engagement leads",
+  "intent": "Buy a review of representation and influence around one consequential decision before the process is finalised.",
+  "trigger": "A proposal has formal sponsors and an engagement plan, but its claim to represent affected people is weak or disputed.",
+  "answer": "A stakeholder legitimacy review examines who is affected by a decision, who can influence it, and whose knowledge, interests, or mandate are missing. We assess the existing participation arrangements against the actual choice and develop practical changes to involvement and feedback. The first commission produces a participation and influence map, evidence gaps, and proposed decision safeguards. It doesn't certify representativeness or replace a required consultation, equality assessment, or legal process; those need their own verified requirements and approval.",
+  "symptoms": [
+    "A small group is treated as speaking for everyone without checking its mandate.",
+    "People can comment on presentation but cannot influence the choices that affect them.",
+    "Decision papers describe engagement activity without showing how it changed the proposal."
+  ],
+  "initialWork": [
+    "Agree the decision, affected groups, existing participation commitments, and the point at which influence is still possible.",
+    "Review representation, recruitment, access, power, and feedback using available records and a small set of conversations.",
+    "Develop practical changes with the sponsor and relevant participants, recording whose perspectives remain missing."
+  ],
+  "outputs": [
+    "An affected-party and influence map showing participation, authority, and missing perspectives.",
+    "An assessment of what existing engagement can support and what it cannot establish.",
+    "A proposed participation and feedback plan linked to the live decision and its constraints."
+  ],
+  "decision": "The sponsor can decide whether the proposed process provides a sufficient basis for the next commitment, whether involvement must change, or whether some claims of representation should be withdrawn. It can also distinguish statutory authority from the practical legitimacy needed for implementation. The review helps make those judgements explicit without pretending there is a simple score for a community's consent.",
+  "clientContribution": [
+    "The proposal, decision timetable, engagement records, and existing commitments to affected groups.",
+    "Access to engagement staff and participants, with permission and appropriate support.",
+    "Resources and willingness to change the process where participation gaps are material."
+  ],
+  "engagement": "A full engagement can design and support accessible participation, help decision-makers work with differing perspectives, and connect contributions to option appraisal and feedback. Scope must address who is paid or supported to participate and what can genuinely change. Where statutory consultation or equality duties apply, the client verifies the requirements with qualified advisers and retains responsibility for compliance.",
+  "followOn": "Follow-on work can examine whether the promised influence occurred, help the client explain decisions to participants, and review whose experience was overlooked. Further community development or relationship work may be necessary where a one-off decision process has exposed deeper issues of trust and access.",
+  "proof": {
+    "text": "We help decision-makers hear perspectives that their existing arrangements may miss. The review follows who is affected, whose knowledge reaches the discussion, and what influence is still possible, so participation can change the work rather than simply accompany a settled decision.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can this prove that our engagement was representative?",
+      "answer": "It can assess the basis and limits of that claim. Representativeness depends on the population, recruitment, method, and question; a review shouldn't turn a small participation group into evidence of universal consent."
+    },
+    {
+      "question": "Does this replace a consultation?",
+      "answer": "No. It can improve the design and use of participation. Any required formal consultation, equality work, or legal assessment must be separately identified and carried out through the client's authorised arrangements."
+    },
+    {
+      "question": "What if the decision is already made?",
+      "answer": "Then the purpose and claims must change. Participation may help implementation or review, but shouldn't be presented as influence over a choice participants can no longer alter."
+    }
+  ],
+  "relatedSlugs": [
+    "co-production-governance-design",
+    "place-governance-reset",
+    "ethics-and-public-value-deliberation"
+  ]
+}

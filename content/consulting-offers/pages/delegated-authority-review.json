@@ -1,0 +1,61 @@
+{
+  "id": "g03",
+  "family": "governance",
+  "slug": "delegated-authority-review",
+  "canonicalPath": "/offers/delegated-authority-review/",
+  "h1": "Make delegated authority usable in everyday decisions",
+  "title": "Delegated authority review | RedQuadrant",
+  "description": "Find where delegated decisions stall, bounce upwards, or exceed their limits, then test practical changes with the people who use the arrangements.",
+  "audience": "Chief executives, governance leads, and directors with repeatedly escalated decisions",
+  "intent": "Commission a practical review of how an existing delegation works in a defined part of the organisation.",
+  "trigger": "A delegation scheme exists, yet routine decisions still wait for senior approval or produce disputes about who was entitled to act.",
+  "answer": "A delegated authority review follows actual decisions through a bounded service or management area. We compare written delegations with what people believe they can decide, the information available to them, and the consequences of escalation. The initial work identifies a small set of changes to authority, conditions, information, and review. Any amendment to a formal scheme remains subject to the client's governance and legal processes. The purpose is workable responsibility rather than a larger document nobody uses.",
+  "symptoms": [
+    "Managers seek informal permission for choices the written scheme appears to delegate.",
+    "Senior meetings repeatedly receive operational questions without a clear exception.",
+    "Staff have responsibility for results but cannot access information or resources needed to act."
+  ],
+  "initialWork": [
+    "Select one decision class and trace a sample of recent cases from request to resolution.",
+    "Compare formal authority, local practice, escalation triggers, and the information each role actually receives.",
+    "Test proposed changes with decision-makers and the people who must live with their consequences."
+  ],
+  "outputs": [
+    "A map of the selected decision route, including waiting points and informal approvals.",
+    "A proposed delegation statement covering scope, constraints, resources, information, and review.",
+    "A test plan showing how the client can check whether the revised arrangement works."
+  ],
+  "decision": "The sponsor can choose which decisions to delegate differently, which safeguards or information need strengthening, and which matters genuinely require senior judgement. The review also identifies decisions that appear delegated but remain constrained by another authority. Proposed changes can then enter the client's formal approval process with their practical consequences understood.",
+  "clientContribution": [
+    "Current delegation documents and examples of decisions that stalled or caused disagreement.",
+    "Participation from the delegating role, the receiving role, and affected operational colleagues.",
+    "A governance or legal contact to identify formal limits and required approval routes."
+  ],
+  "engagement": "A full engagement can redesign delegations across several connected areas, support communication and manager practice, and follow the new arrangements through live work. It should distinguish formal document changes from the relationships and information needed to use them. We can help design and test the operating arrangements; the client authorises its scheme and obtains necessary professional advice.",
+  "followOn": "Follow-on work can review a sample of decisions after the change, check whether escalation has become more useful, and address gaps in management information or confidence. A focused practice session can help managers apply the agreed boundaries to difficult cases.",
+  "proof": {
+    "text": "We work through real decisions to clarify who can act, what information they need, and when a matter should be referred elsewhere. Testing an existing delegation against everyday cases makes its practical limits and the changes needed to support staff visible.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will you rewrite our constitutional documents?",
+      "answer": "We can identify practical requirements and draft proposed operating language. Formal constitutional or legal drafting requires the client's authorised governance and legal specialists and an agreed separate scope."
+    },
+    {
+      "question": "Does delegation mean fewer controls?",
+      "answer": "It means specifying who can decide, within which conditions, with what information, and how results are reviewed. Some decisions may need stronger controls; others may need authority closer to the work."
+    },
+    {
+      "question": "Where should we start?",
+      "answer": "Choose a recurring decision with observable delays or disputes and enough recent examples to examine. A whole-organisation scheme is often too broad for the first bounded inquiry."
+    }
+  ],
+  "relatedSlugs": [
+    "executive-and-non-executive-role-review",
+    "policy-exception-decision-framework",
+    "risk-escalation-review"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "c19",
+  "family": "commissioning",
+  "slug": "children-placement-capacity-purchasing",
+  "canonicalPath": "/offers/children-placement-capacity-purchasing/",
+  "h1": "Choose how to purchase children's placement capacity",
+  "title": "Children's placement capacity purchasing | RedQuadrant",
+  "description": "Compare spot purchasing, defined block capacity, and collaborative placement arrangements. Test referral, occupancy, and unused-capacity assumptions before commitment.",
+  "audience": "Children's commissioners, placement purchasing leads, and finance-and-procurement partners",
+  "intent": "Choose a capacity-purchasing arrangement for a defined children's placement requirement: spot, block, or collaborative purchasing",
+  "trigger": "A capacity commitment is proposed, but referral fit, likely occupancy, and the consequences of unused places remain unclear.",
+  "answer": "Compare how to purchase a defined segment of placement capacity: continuing spot purchases, committing to specified places, or buying collaboratively with other commissioners. The first review tests each option against actual referrals, the support required, and the places that could realistically be used. It examines occupancy assumptions, flexibility, and the work of matching or changing a placement. The output is a capacity-purchasing decision, with conditions and uncertainty exposed before the council commits to volumes it may not be able to use.",
+  "symptoms": [
+    "An attractive rate assumes occupancy that recent referral patterns don't support.",
+    "Nominal places are available but can't meet the needs or timing of the children referred.",
+    "Collaborative purchasing is proposed without an agreement about competing referrals and unused capacity."
+  ],
+  "initialWork": [
+    "Define one placement segment, the capacity decision, and a bounded referral-history sample.",
+    "Compare spot, specified block, and collaborative options using common referral-fit and occupancy scenarios.",
+    "Test allocation, flexibility, unused-capacity, and exit assumptions with placement, commissioning, finance, and procurement leads."
+  ],
+  "outputs": [
+    "Referral-fit and usable-capacity scenario table",
+    "Spot, block, and collaborative purchasing comparison",
+    "Capacity-commitment decision and procurement brief"
+  ],
+  "decision": "The sponsor can choose which purchasing arrangement to develop, how much uncertainty it can accept, and what evidence is needed before a capacity commitment. The paper distinguishes a lower unit rate from lower whole cost and identifies who carries unused-capacity risk. It addresses purchasing conditions, while individual placement decisions remain with the responsible service.",
+  "clientContribution": [
+    "Controlled referral and placement-search evidence for the selected segment",
+    "Current purchasing terms, cost assumptions, and provider capacity information",
+    "Placement, commissioning, finance, procurement, and any participating commissioner representatives"
+  ],
+  "engagement": "A fuller phase can develop the preferred capacity arrangement, test provider and partner conditions, and prepare an operational allocation and procurement brief. It should specify how referrals are considered, how competing demand is handled, and how unused places are reviewed. Contract drafting, specialist financial assurance, and procurement approvals require explicit scope and client authority.",
+  "followOn": "Compare actual referral fit, occupancy, unused capacity, and total purchasing costs with the decision assumptions. Review why places were not used before increasing a commitment, extending the arrangement, or treating a low headline rate as evidence of value.",
+  "proof": {
+    "text": "We work on children’s commissioning, placement markets, and sufficiency. A capacity-purchasing decision needs those perspectives alongside costs, provider commitments, and the needs of the children concerned. We compare the practical consequences of the available arrangements before developing a preferred approach.",
+    "sourceUrls": [
+      "https://redquadrant.com/services/",
+      "https://redquadrant.com/offers/commissioning-and-public-value/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is a block arrangement necessarily cheaper?",
+      "answer": "A lower rate can depend on occupancy, referral suitability, and the ability to use the places when needed. Compare the whole commitment with credible use scenarios. The review should show the cost of unused capacity and any additional spot purchasing still required."
+    },
+    {
+      "question": "How does this differ from a sufficiency review?",
+      "answer": "A sufficiency review establishes the provision gap and what to develop. This purchase starts with a defined requirement and compares how capacity should be bought. If the requirement itself is unclear, resolve that question before making a volume commitment."
+    },
+    {
+      "question": "What needs deciding for collaborative purchasing?",
+      "answer": "Participating commissioners need a workable account of access, referral priority, commitment, and unused places. The review tests those conditions against scenarios. It can't commit another organisation or approve the eventual contract; those decisions remain with the authorised parties and their advisers."
+    }
+  ],
+  "relatedSlugs": [
+    "children-placement-sufficiency-review",
+    "provider-cost-and-fee-evidence",
+    "public-value-options-review"
+  ]
+}

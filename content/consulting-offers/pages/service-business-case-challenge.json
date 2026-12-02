@@ -1,0 +1,61 @@
+{
+  "id": "t29",
+  "family": "transformation",
+  "slug": "service-business-case-challenge",
+  "canonicalPath": "/offers/service-business-case-challenge/",
+  "h1": "Challenge a service change business case before approval",
+  "title": "Service change business case challenge | RedQuadrant",
+  "description": "Test one service change business case against real work, alternatives, costs, benefits, and implementation conditions. Give the sponsor a clear approval decision.",
+  "audience": "Sponsors and finance leads seeking a critical friend before an investment decision",
+  "intent": "Decide whether one service change proposal is sufficiently grounded to approve or revise.",
+  "trigger": "An investment paper is ready for approval, but its claimed service and financial effects have not been tested against practical delivery.",
+  "answer": "Challenge one service change business case through the work it proposes to alter. Test the problem, alternatives, assumptions, whole costs, benefits, dependencies, and conditions for implementation. The commission gives the sponsor a clear account of what is supported, what needs revision, and what evidence is missing before approval. It is a practical critical-friend review; the scope should state any specialist financial, technical, legal, or independent assurance that is outside the engagement.",
+  "symptoms": [
+    "The preferred option is compared only with doing nothing, while smaller changes are omitted.",
+    "Benefits depend on staff or users changing behaviour without a supported transition plan.",
+    "Ongoing operating costs and displaced work are absent from the financial account."
+  ],
+  "initialWork": [
+    "Agree the approval decision and review the proposal, supporting evidence, and material assumptions.",
+    "Walk through the changed service with operational, finance, and implementation owners, testing alternatives and consequences.",
+    "Develop a challenge account with required revisions, conditions, and evidence that could change the recommendation."
+  ],
+  "outputs": [
+    "A business-case challenge log with evidence and assumption status.",
+    "An options and whole-cost account showing omitted alternatives, dependencies, and transition needs.",
+    "An approval brief recommending proceed, revise, seek specialist evidence, or stop, with reasons."
+  ],
+  "decision": "The sponsor can approve the proposal with explicit conditions, request a revised case, commission a limited test, or stop. The review should make uncertainty usable rather than hide it behind a single benefit figure. It should also identify where an apparently attractive project depends on resources or decisions not yet agreed by their owners.",
+  "clientContribution": [
+    "The business case and supporting service, cost, benefit, and implementation evidence.",
+    "A sponsor able to define the decision and hear a challenge to the preferred option.",
+    "Operational, finance, technology, and other specialist owners relevant to the material assumptions."
+  ],
+  "engagement": "Further work may revise the service design, build a baseline, or run a bounded test of a disputed assumption. Full implementation is a separate commission. If formal independent assurance is required, agree independence, remit, and relevant competence explicitly, including any earlier RedQuadrant role in developing the proposal.",
+  "followOn": "Carry the approval conditions into delivery and check the material assumptions at agreed points. Revisit the decision if the evidence changes, rather than use the approved business case as a reason to retain a design whose operating conditions no longer hold.",
+  "proof": {
+    "text": "We provide critical-friend review of business plans and work on benefits realisation. The challenge connects a proposal’s service assumptions, costs, dependencies, and expected effects, so the sponsor can see what is grounded, what needs revision, and what further evidence would change the approval decision.",
+    "sourceUrls": [
+      "https://redquadrant.com/transformation-and-change/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this an independent financial audit?",
+      "answer": "No. It is a practical business-case challenge. Formal audit or specialist assurance needs a separately agreed remit, independence, and appropriate expertise."
+    },
+    {
+      "question": "Can you review a proposal you helped develop?",
+      "answer": "Any prior role must be disclosed. A critical-friend challenge may still be useful, but it should not be described as independent assurance."
+    },
+    {
+      "question": "What if evidence is missing close to the deadline?",
+      "answer": "State the gap and its effect on the decision. Options may include conditional approval or a bounded test, but the sponsor must see the uncertainty rather than receive an invented estimate."
+    }
+  ],
+  "relatedSlugs": [
+    "benefits-baseline-and-realisation",
+    "ai-enabled-service-change",
+    "benefits-baseline-and-realisation"
+  ]
+}

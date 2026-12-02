@@ -1,0 +1,62 @@
+{
+  "id": "g20",
+  "family": "governance",
+  "slug": "community-board-decision-rules",
+  "canonicalPath": "/offers/community-board-decision-rules/",
+  "h1": "Help a community board turn participation into decisions",
+  "title": "Community board decision rules | RedQuadrant",
+  "description": "Develop usable decision rules for a community or neighbourhood board, including roles, evidence, conflicts, feedback, and links to the accountable body.",
+  "audience": "Community and neighbourhood board chairs, council sponsors, and accountable-body leads",
+  "intent": "Commission a practical decision handbook and rehearsal for a community board starting or resetting its work.",
+  "trigger": "A community board has been formed, but members and the accountable body have different expectations about what it can decide.",
+  "answer": "Community board decision rules turn a board's purpose and formal arrangements into practical ways of working. We clarify which choices the board can make, what members need to know, how conflicts and disagreement are handled, and what must return to an accountable body. The initial commission develops a short handbook and tests it on a realistic decision. It doesn't establish statutory powers, confer funding eligibility, or replace legal advice; any programme-specific or constitutional requirements are checked for the actual board.",
+  "symptoms": [
+    "Members confuse advising, recommending, allocating, and authorising when discussing proposals.",
+    "The accountable body raises a constraint only after the board believes it has decided.",
+    "Residents cannot tell how the board reached a choice or how to raise a concern."
+  ],
+  "initialWork": [
+    "Agree the board's purpose, formal authority, accountable-body relationship, and early decisions to rehearse.",
+    "Work with members and officers on roles, evidence requirements, conflicts, disagreement, records, and public feedback.",
+    "Test draft rules using a synthetic or permission-cleared proposal, then revise the handbook and unresolved questions."
+  ],
+  "outputs": [
+    "A concise decision handbook written for the board's actual members and operating context.",
+    "A map of board recommendations, authorisations, accountable-body checks, and escalation routes.",
+    "A rehearsal record showing practical questions, changes, and matters needing formal confirmation."
+  ],
+  "decision": "The board and accountable body can decide whether members share a usable understanding of authority and process, which rules to adopt, and what must be clarified before commitments begin. The rehearsal exposes misunderstandings while they can still be corrected. It also identifies requirements that need specialist advice instead of leaving members to discover them during a contested allocation.",
+  "clientContribution": [
+    "The chair, accountable-body sponsor, and relevant officers who can verify existing arrangements.",
+    "Current terms, appointment and participation arrangements, and verified programme requirements if relevant.",
+    "Member time for accessible preparation, practical rehearsal, and confirmation of the handbook."
+  ],
+  "engagement": "A full engagement can support board mobilisation, member development, participation, option appraisal, and early delivery decisions. It should connect community influence with accountable implementation and provide adequate support for members. Any investment, grant, procurement, or statutory process requires its own verified rules and professional input; a general handbook isn't sufficient authority for those commitments.",
+  "followOn": "Follow-on support can review the first decisions, improve feedback to residents, and help the chair handle difficult situations using the agreed rules. The handbook can be updated for new members and changed requirements, with a named client owner maintaining the authoritative version.",
+  "proof": {
+    "text": "We work with partnerships to clarify what participants can decide and what needs another authority. A community board can use that approach to develop practical rules for proposals, deliberation, decisions, and feedback, then rehearse them before taking on live work.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/",
+      "https://redquadrant.com/system-leadership/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can you supply a standard constitution?",
+      "answer": "The first product is a practical handbook based on verified formal arrangements. Constitutional drafting or legal instruments need a separate scope and the client's qualified advisers."
+    },
+    {
+      "question": "Is it suitable for a grant-funded board?",
+      "answer": "Potentially, once the actual programme and accountable-body requirements are verified. This page doesn't claim a particular funding route, eligible cost, or approval status."
+    },
+    {
+      "question": "How will less experienced members participate?",
+      "answer": "Agree accessible language, preparation, meeting support, and rehearsal with the client. Members shouldn't need prior board experience to understand the decisions and the limits of their authority."
+    }
+  ],
+  "relatedSlugs": [
+    "place-governance-reset",
+    "board-induction-decision-practice",
+    "stakeholder-legitimacy-review"
+  ]
+}

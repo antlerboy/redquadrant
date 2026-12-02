@@ -1,0 +1,62 @@
+{
+  "id": "c22",
+  "family": "commissioning",
+  "slug": "leaving-care-accommodation-pathway",
+  "canonicalPath": "/offers/leaving-care-accommodation-pathway/",
+  "h1": "Join up the accommodation pathway for care leavers",
+  "title": "Care leavers' accommodation pathway | RedQuadrant",
+  "description": "Trace accommodation and support decisions for care leavers across services. Identify commissioning, timing, and responsibility changes in one local pathway.",
+  "audience": "Leaving-care leads, housing commissioners, and children's-and-adult partnership sponsors",
+  "intent": "Decide what to change in the commissioned accommodation and support pathway for care leavers",
+  "trigger": "Accommodation is found late, or a housing move disrupts support that had been working.",
+  "answer": "Follow one local route from planning a move to sustaining accommodation and support. The initial commission compares young people's experience with the decisions made by leaving-care, housing, commissioning, and provider teams. It identifies where timing, availability, or responsibility makes an otherwise plausible plan unworkable. The outcome is a choice about the next commissioning or pathway change, rather than a general statement that services should collaborate or a housing-capacity target detached from the support around a move.",
+  "symptoms": [
+    "Housing and support are planned through separate routes with incompatible dates.",
+    "Teams disagree about who owns a failed or delayed move.",
+    "Young people repeat their circumstances to several organisations without a clear next decision."
+  ],
+  "initialWork": [
+    "Agree one locality and move-on pathway, including the decision the review must inform.",
+    "Trace a selected sample of planned, delayed, and disrupted moves with controlled information.",
+    "Compare accommodation, support, and responsibility options with young people and participating services."
+  ],
+  "outputs": [
+    "Accommodation-and-support decision timeline",
+    "Move-on constraints and dependency note",
+    "Commissioning and pathway test proposal"
+  ],
+  "decision": "The sponsors can decide whether to change planning timing, develop a different commissioned arrangement, clarify responsibility, or investigate an availability gap. The note identifies which changes depend on housing providers, support organisations, and internal decisions. It makes no assumption that securing accommodation alone demonstrates a stable or suitable outcome for a young person.",
+  "clientContribution": [
+    "Named leaving-care and housing sponsors",
+    "Existing accommodation, support, and pathway evidence",
+    "Appropriate participation by young people, practitioners, and providers"
+  ],
+  "engagement": "A further engagement can test an agreed planning route and develop the selected accommodation-and-support arrangement. It should include practical handovers, escalation, and evidence of the young person's experience after a move. Property, legal, specialist practice, and procurement work require expressly agreed input and don't sit implicitly inside the first pathway review.",
+  "followOn": "Review subsequent moves and the support that follows them, including disruptions and returns. Check whether the change solves the original constraint or shifts it to another team, provider, or young person. Use that evidence before widening the arrangement.",
+  "proof": {
+    "text": "We connect service redesign with commissioning: follow the pathway, examine provision and costs, and make responsibilities clear. For care-leaver accommodation, the review brings the support arrangement and the move between services into the same decision, including what happens when the usual route does not work.",
+    "sourceUrls": [
+      "https://redquadrant.com/service-change/joined-up-service-redesign/",
+      "https://redquadrant.com/offers/commissioning-and-public-value/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can this start before new accommodation is available?",
+      "answer": "Yes. The initial review may show what an accommodation offer would need to include and when it must connect to support. It can also identify changes possible within existing provision, while recording gaps that require a separate development decision."
+    },
+    {
+      "question": "Is this a property search or placement service?",
+      "answer": "No. It examines the commissioning and pathway arrangement behind repeated difficulties. Individual moves, property choices, and support decisions remain with the responsible services. Any operational sourcing role requires a different, explicit commission and capability check."
+    },
+    {
+      "question": "How do we hear from young people whose moves went badly?",
+      "answer": "Agree a supported, appropriate route through trusted contacts and make participation voluntary. Explain what the review can change and how concerns are handled. Do not rely solely on participants already engaged in a standing group."
+    }
+  ],
+  "relatedSlugs": [
+    "preparing-for-adulthood-commissioning",
+    "place-based-commissioning-review",
+    "service-decommissioning-transition-review"
+  ]
+}

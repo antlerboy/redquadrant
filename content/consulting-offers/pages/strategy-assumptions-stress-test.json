@@ -1,0 +1,61 @@
+{
+  "id": "g24",
+  "family": "governance",
+  "slug": "strategy-assumptions-stress-test",
+  "canonicalPath": "/offers/strategy-assumptions-stress-test/",
+  "h1": "Test the assumptions your strategy depends on",
+  "title": "Strategy assumptions stress test | RedQuadrant",
+  "description": "Identify the assumptions that could change a strategic commitment, test plausible changes, and agree signals and decisions for adapting the plan.",
+  "audience": "Boards, strategy directors, and executive teams about to renew or commit to a strategy",
+  "intent": "Buy a structured test of an existing strategy's critical assumptions before a major commitment or review.",
+  "trigger": "The strategy depends on expectations about demand, resources, partners, or behaviour that have become uncertain or haven't been tested explicitly.",
+  "answer": "A strategy assumptions stress test identifies what must remain true for a selected strategic commitment to make sense. We examine the evidence behind those assumptions, use plausible changes to test consequences, and help leaders identify what they would monitor and do differently. The first commission produces an assumption record and adaptation triggers. It isn't a forecast of the future or a guarantee of resilience; the point is to make the organisation's conditions for commitment and reconsideration clearer.",
+  "symptoms": [
+    "A strategic forecast is repeated as a certainty without a visible source or sensitivity.",
+    "Different teams rely on incompatible expectations about the same capacity or partner.",
+    "Leaders say the strategy is flexible but cannot name a signal that would change a commitment."
+  ],
+  "initialWork": [
+    "Agree the strategic commitment to test and identify the assumptions most capable of changing the decision.",
+    "Review sources and develop a small set of plausible changes with contributors who understand the relevant dependencies.",
+    "Facilitate a test of consequences, response options, warning signals, and authority to adapt the plan."
+  ],
+  "outputs": [
+    "An assumption record showing evidence, uncertainty, dependencies, and the decisions each assumption affects.",
+    "A scenario test with consequences and possible responses, clearly distinguished from predictions.",
+    "An adaptation brief naming monitoring signals, review points, and decision responsibilities."
+  ],
+  "decision": "Leaders can decide whether to maintain, condition, stage, or reconsider a strategic commitment. They can identify a proportionate further check rather than asking for certainty that isn't available. The review also helps distinguish a temporary variation from a change that undermines the original rationale, so adaptation can be an authorised decision instead of an improvised reaction.",
+  "clientContribution": [
+    "The strategy, relevant commitments, forecasts, and evidence used to justify them.",
+    "Participants able to explain resource, demand, operational, and partnership dependencies.",
+    "A sponsor willing to reconsider commitments and assign monitoring and decision responsibilities."
+  ],
+  "engagement": "A full engagement can connect assumption testing to portfolio choices, resource planning, and ongoing strategic review. Specialist modelling or market analysis may be needed for particular assumptions and should be specified separately. The approach should remain usable by the client's leaders rather than depend on an elaborate scenario system they cannot maintain or connect to actual decisions.",
+  "followOn": "Follow-on support can review new evidence against the agreed triggers, help leaders make an adaptation decision, and examine whether the monitoring arrangements are useful. The client can retain the assumption record as part of normal strategic governance, with a clear owner and review date.",
+  "proof": {
+    "text": "We help leaders challenge the assumptions behind a consequential choice. Testing an existing strategy against plausible changes and current evidence shows which commitments remain sound, which depend on conditions being met, and what would justify reconsidering the direction.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will you predict the most likely future?",
+      "answer": "The work tests the consequences of assumptions and plausible changes. It can use verified forecasts as inputs, but shouldn't present scenarios or workshop judgement as a reliable prediction."
+    },
+    {
+      "question": "How many scenarios do we need?",
+      "answer": "Enough to test the assumptions that could alter the selected commitment. The number follows the decision and evidence; a large scenario catalogue can distract from the few dependencies that matter."
+    },
+    {
+      "question": "Can this lead to a change of strategy?",
+      "answer": "Yes, if the authorising group concludes that the rationale no longer holds. The first commission records the implications; developing and approving a new direction is a separate decision and scope."
+    }
+  ],
+  "relatedSlugs": [
+    "strategy-choice-workshop",
+    "board-decision-review",
+    "governance-of-experiments"
+  ]
+}

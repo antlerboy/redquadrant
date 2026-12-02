@@ -1,0 +1,61 @@
+{
+  "id": "t10",
+  "family": "transformation",
+  "slug": "service-queue-and-backlog-review",
+  "canonicalPath": "/offers/service-queue-and-backlog-review/",
+  "h1": "Find why a service queue is growing",
+  "title": "Service queue and backlog review | RedQuadrant",
+  "description": "Review one growing queue before buying extra capacity. Compare arrivals, completion, case age, rework, and priority rules to choose a practical response.",
+  "audience": "Operational managers responsible for a growing service backlog",
+  "intent": "Choose between clearing a backlog, changing the flow of work, and adding sustainable capacity.",
+  "trigger": "A backlog-clearance plan repeatedly buys short-term help, but the queue returns after the intervention ends.",
+  "answer": "Review one queue as a flow of work rather than a single total. Establish what arrives, what is completed, what waits, and what returns for correction. Examine case age and priority rules alongside staff availability and the work required to finish a case. The initial review gives the manager a basis for choosing a clearance intervention, a change to how work flows, additional capacity, or a combination with explicit limits.",
+  "symptoms": [
+    "The headline backlog falls while the oldest cases continue to wait.",
+    "Staff start new cases faster than the service completes existing ones.",
+    "Additional temporary capacity produces an initial improvement that does not last."
+  ],
+  "initialWork": [
+    "Define one queue, its entry and completion points, and the categories that materially change effort or risk.",
+    "Reconcile a bounded period of arrivals, completions, returns, and case ages with practitioner accounts of the work.",
+    "Test alternative responses against priority rules, downstream capacity, and the conditions that would prevent the backlog recurring."
+  ],
+  "outputs": [
+    "A reconciled queue baseline showing volumes, age, throughput, and data limits.",
+    "A comparison of clearance, flow, and capacity options with assumptions exposed.",
+    "A recovery test plan with completion measures, safeguards, owners, and review conditions."
+  ],
+  "decision": "The manager can decide what the queue requires and avoid treating every waiting case as the same unit of work. The decision states whether extra capacity will resolve a temporary accumulation or merely postpone a continuing imbalance. It also identifies any change needed in upstream referrals, case preparation, or downstream decisions.",
+  "clientContribution": [
+    "A queue owner and staff able to explain how cases enter, wait, and finish.",
+    "A time-bounded extract or approved view of arrivals, completions, age, and returns.",
+    "The current priority rules, staffing arrangements, and any service-risk thresholds."
+  ],
+  "engagement": "Implementation can support a bounded recovery, revise release and allocation routines, and test changes in case preparation or decision-making. It should preserve appropriate priority and access arrangements. Buying a clearance team, changing a target, or redefining completion are different decisions and should not be presented as interchangeable ways to improve the same measure.",
+  "followOn": "Review the oldest cases, new arrivals, and completed outcomes after the intervention. Check whether the queue has moved to another stage or whether staff are holding work outside the recorded system before declaring a sustained improvement.",
+  "proof": {
+    "text": "We follow cases through a service to understand demand, waiting, handovers, and the work needed to complete them. That gives the sponsor a practical basis for deciding whether to change the flow, clear a backlog, add capacity, or investigate a constraint elsewhere.",
+    "sourceUrls": [
+      "https://redquadrant.com/service-change/service-pressure-diagnostic/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Should we clear the oldest cases first?",
+      "answer": "Case age matters, but the appropriate priority also depends on risk, need, and the service purpose. Review the rules with the accountable service owner rather than impose a universal sequence."
+    },
+    {
+      "question": "Can we start with imperfect data?",
+      "answer": "Yes, if its limitations are visible. Reconcile a useful bounded sample and improve only the information needed to choose and monitor a response."
+    },
+    {
+      "question": "Will reducing average handling time solve the queue?",
+      "answer": "It may help, but incomplete decisions or extra rework can make the whole queue worse. Measure completed service outcomes and returns as well as time spent on individual tasks."
+    }
+  ],
+  "relatedSlugs": [
+    "service-pressure-diagnostic",
+    "service-capacity-and-rota-review",
+    "service-measures-and-management-routines"
+  ]
+}

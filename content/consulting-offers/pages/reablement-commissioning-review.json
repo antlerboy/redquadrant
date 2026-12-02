@@ -1,0 +1,62 @@
+{
+  "id": "c05",
+  "family": "commissioning",
+  "slug": "reablement-commissioning-review",
+  "canonicalPath": "/offers/reablement-commissioning-review/",
+  "h1": "Review how reablement is commissioned and used",
+  "title": "Reablement commissioning review | RedQuadrant",
+  "description": "Trace one reablement pathway from referral to follow-on support. Decide whether to change capacity, access, responsibilities, or commissioning arrangements.",
+  "audience": "Reablement commissioners, service managers, and health-and-care partners",
+  "intent": "Decide which part of the reablement arrangement needs redesign before adding provision",
+  "trigger": "Reablement capacity and referral demand don't match, or people wait for the next service after support ends.",
+  "answer": "Examine a defined reablement pathway through the decisions that admit people, organise support, review progress, and arrange what follows. The initial review uses a sample of journeys and operational evidence to test why capacity is constrained or inconsistently used. It distinguishes a shortage of provision from referral, coordination, or follow-on problems. This gives commissioners a basis for choosing a capacity change, a revised pathway agreement, or further service design without assuming that more commissioned hours address the actual constraint.",
+  "symptoms": [
+    "Referral criteria are interpreted differently by neighbouring teams.",
+    "Available capacity can't be matched to the people waiting.",
+    "Support continues because the next arrangement isn't ready."
+  ],
+  "initialWork": [
+    "Agree one referral source, locality, or provider arrangement as the review boundary.",
+    "Trace a varied journey sample with referring, delivering, and follow-on teams.",
+    "Compare flow, available capacity, and decision responsibilities in a joint commissioning session."
+  ],
+  "outputs": [
+    "Reablement pathway and decision map",
+    "Constraint and capacity evidence note",
+    "Options for a bounded pathway test"
+  ],
+  "decision": "The sponsor can choose whether to change referral arrangements, deploy capacity differently, amend the commissioned model, or investigate a downstream dependency. Each option identifies the people who must agree and the evidence that would show improvement. Changes to individual support remain decisions for the responsible practitioners and organisations, not the consultancy report.",
+  "clientContribution": [
+    "Referral, capacity, and journey information with appropriate access controls",
+    "Participation from practitioners and linked services",
+    "A sponsor who can convene the organisations involved"
+  ],
+  "engagement": "A fuller engagement can test revised referral conversations, shared planning, or handover arrangements in the selected pathway. It needs practical agreements on responsibility, outcome evidence, and escalation before the test starts. Wider commissioning and workforce changes should be developed against the observed constraint and contracted separately from the initial review.",
+  "followOn": "Compare the test with the starting picture, including who receives support, delays at each step, and what happens after exit. Check whether apparent capacity gains depend on work being absorbed by families or other services.",
+  "proof": {
+    "text": "We bring commissioning and service redesign together: follow the pathway, examine the provision being purchased, and agree who can change the work. For reablement, the review connects referral, delivery, and the next support decision so the proposed arrangement can be tested as a whole.",
+    "sourceUrls": [
+      "https://redquadrant.com/service-change/joined-up-service-redesign/",
+      "https://redquadrant.com/offers/commissioning-and-public-value/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this a clinical or individual care review?",
+      "answer": "The commission examines the service arrangement and how work moves through it. The client retains responsibility for professional decisions and individual support. Any specialist clinical input needed for the review must be agreed explicitly."
+    },
+    {
+      "question": "Can we start with one discharge route?",
+      "answer": "Yes. A particular discharge route can form a useful boundary if the relevant partners participate. The report should identify where findings apply and where another referral group or locality may behave differently."
+    },
+    {
+      "question": "Will shorter support periods count as success?",
+      "answer": "Not on their own. A shorter period is useful only when the person's situation and subsequent support are understood. The measurement plan should include the experience of the service and any return or escalation after exit."
+    }
+  ],
+  "relatedSlugs": [
+    "joint-discharge-commissioning",
+    "homecare-commissioning-model-review",
+    "adult-social-care-front-door-review"
+  ]
+}

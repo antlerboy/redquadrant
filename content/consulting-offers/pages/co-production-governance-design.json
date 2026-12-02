@@ -1,0 +1,61 @@
+{
+  "id": "g21",
+  "family": "governance",
+  "slug": "co-production-governance-design",
+  "canonicalPath": "/offers/co-production-governance-design/",
+  "h1": "Agree how co-production will influence real decisions",
+  "title": "Co-production governance design | RedQuadrant",
+  "description": "Define the decisions, influence, support, and accountability needed for a co-production group to shape service work and receive a clear response.",
+  "audience": "Service sponsors, co-production leads, and groups shaping public-service change",
+  "intent": "Buy the design and test of governance connecting a co-production group to a defined service decision.",
+  "trigger": "A co-production group is active, but participants and sponsors cannot explain what it can influence or how its work reaches a decision.",
+  "answer": "Co-production governance design connects participation to the choices that shape a service. We work with participants and the sponsor to clarify the decision, what can change, how contributions will be considered, what support people need, and who remains accountable. The initial commission produces an influence agreement and a tested route from the group's work to authorisation and feedback. It doesn't make a claim that a group represents every service user or that one workshop establishes shared power across the whole organisation.",
+  "symptoms": [
+    "Participants contribute repeatedly without seeing a response to their proposals.",
+    "The sponsor describes the group as a decision-maker while retaining every material choice.",
+    "Practical support and access requirements are treated as optional extras to the project."
+  ],
+  "initialWork": [
+    "Agree a live service decision and speak with participants and sponsors about expectations, boundaries, and support.",
+    "Map how the group's contribution reaches option development, appraisal, authorisation, and implementation.",
+    "Develop an influence agreement and test it on one forthcoming decision with the relevant roles."
+  ],
+  "outputs": [
+    "An influence agreement stating what can change, who decides, and how differences will be handled.",
+    "A participation-to-decision map with support, reporting, and feedback responsibilities.",
+    "A test record identifying changes needed before the arrangement is used more widely."
+  ],
+  "decision": "Participants and sponsors can decide whether the proposed arrangement gives the group meaningful influence and whether its commitments are credible. They can identify decisions outside the group's scope and explain those limits honestly. The client can also decide what support, resources, or authorisation must be secured before describing the work publicly as co-production.",
+  "clientContribution": [
+    "Participation from the group and the people authorised to decide or implement its proposals.",
+    "Clarity about service constraints, available resources, and decisions that remain open.",
+    "An agreed budget and arrangements for accessibility, participation support, and appropriate recognition."
+  ],
+  "engagement": "A full engagement can support the group through service inquiry, option development, decision-making, and review of consequences. Governance should develop with the work and participants rather than being imposed as a fixed meeting structure. The scope must distinguish participation support from service delivery, advocacy, statutory consultation, or individual casework, with appropriate expertise and permissions for each.",
+  "followOn": "Follow-on support can examine whether influence and feedback commitments were honoured, help participants review the consequences of decisions, and adapt the arrangements as membership or work changes. Wider service redesign can be separately scoped when the group identifies a substantive change to pursue.",
+  "proof": {
+    "text": "In Birmingham, we supported people with lived experience and carers to co-lead a day-opportunities review. Group members continued into further co-production work. We connect a group’s contribution to authorisation and feedback so participants can see what they can influence and how their work will receive a response.",
+    "sourceUrls": [
+      "https://redquadrant.com/practice-evidence/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Who makes the final decision?",
+      "answer": "That must be explicit in the influence agreement and consistent with formal authority. Shared development of options doesn't automatically transfer statutory, financial, or management responsibility to a participant group."
+    },
+    {
+      "question": "Can we call an existing consultation co-production?",
+      "answer": "Use a description the actual arrangement supports. The review can identify what influence and support would need to change; it shouldn't relabel a closed decision to improve its appearance."
+    },
+    {
+      "question": "How do we include people missing from the group?",
+      "answer": "Examine who is affected, barriers to participation, and what additional inquiry or involvement is needed. An established group can contribute valuable knowledge without being treated as a complete account of everyone's experience."
+    }
+  ],
+  "relatedSlugs": [
+    "stakeholder-legitimacy-review",
+    "community-board-decision-rules",
+    "contested-evidence-decision"
+  ]
+}

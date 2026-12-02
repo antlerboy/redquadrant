@@ -1,0 +1,62 @@
+{
+  "id": "g14",
+  "family": "governance",
+  "slug": "executive-and-non-executive-role-review",
+  "canonicalPath": "/offers/executive-and-non-executive-role-review/",
+  "h1": "Clarify executive and non-executive roles through real work",
+  "title": "Executive and non-executive role review | RedQuadrant",
+  "description": "Use live decisions to clarify how executive and non-executive roles contribute, challenge, authorise, and follow through without obscuring accountability.",
+  "audience": "Board chairs, chief executives, and boards experiencing recurring role disputes",
+  "intent": "Buy a bounded inquiry and working agreement about executive and non-executive contributions to selected decisions.",
+  "trigger": "Board conversations repeatedly become disputes about whether a member is being too operational or an executive is avoiding legitimate challenge.",
+  "answer": "An executive and non-executive role review examines where recurring role tensions appear in actual decisions. We compare formal responsibilities with the information, behaviours, and expectations people encounter, then facilitate a practical agreement around selected examples. The first commission produces clearer expectations for preparation, challenge, authorisation, and follow-through. It doesn't redefine legal duties or investigate conduct. Where formal requirements are uncertain, the client obtains appropriate advice before adopting changes to roles or governance documents.",
+  "symptoms": [
+    "Executives experience detailed questions as interference while members regard them as basic oversight.",
+    "Members are invited to advise informally, then treated as responsible for delivery choices.",
+    "A difficult issue moves between board and management without a clear decision or owner."
+  ],
+  "initialWork": [
+    "Agree a small set of recurring decisions where role expectations have caused friction.",
+    "Review formal responsibilities and hold preparatory conversations about what participants need from each other.",
+    "Facilitate a session using the selected cases to agree expectations, escalation, and a review point."
+  ],
+  "outputs": [
+    "A role and decision map distinguishing contribution, challenge, authority, delivery, and review.",
+    "A working agreement for preparation, questions, information requests, and follow-through.",
+    "A record of formal ambiguities requiring governance or legal clarification before implementation."
+  ],
+  "decision": "The chair and chief executive can decide which expectations to clarify, which information arrangements to improve, and which formal responsibilities need confirmation. The board can identify a legitimate difference in perspective without labelling every disagreement a relationship failure. The result should help people exercise their roles more clearly while leaving formal accountability intact.",
+  "clientContribution": [
+    "Support from the chair and chief executive and willingness to hear different accounts.",
+    "Relevant terms of reference, role descriptions, and selected decision papers or records.",
+    "Agreement about the review's boundaries, reporting route, and handling of individual concerns."
+  ],
+  "engagement": "A full engagement can support the board and executive team through several decisions, observe working patterns, and build practical habits of challenge and response. Development should be tied to real governance work. If the inquiry reveals a conduct, employment, or legal matter, it needs to leave this developmental scope and follow the client's appropriate formal process.",
+  "followOn": "Follow-on support can review how the working agreement is used, help new members understand the expectations, and examine unresolved tensions through further cases. Separate coaching can be considered where an individual role needs focused support and the client agrees the boundaries.",
+  "proof": {
+    "text": "We combine governance work with learning through real organisational decisions. Executives and non-executives can use the same cases to examine where preparation, challenge, authorisation, and follow-through belong, then agree how they will work together.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/",
+      "https://redquadrant.com/training-and-development/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will you tell members to stay out of operations?",
+      "answer": "The right contribution depends on the decision, information, and formal responsibilities. We examine the actual work instead of imposing a slogan that can prevent useful challenge or blur delivery accountability."
+    },
+    {
+      "question": "Can this address a breakdown of trust?",
+      "answer": "It can help where participants can engage in a practical review. Serious allegations, entrenched conflict, or a formal dispute may require a different intervention and should be identified during scoping."
+    },
+    {
+      "question": "Do you assess individuals?",
+      "answer": "This first scope concerns shared role expectations and decisions. Individual appraisal or investigation isn't included and shouldn't be inferred from participation in the work."
+    }
+  ],
+  "relatedSlugs": [
+    "chair-chief-executive-working-agreement",
+    "delegated-authority-review",
+    "difficult-conversation-facilitation"
+  ]
+}

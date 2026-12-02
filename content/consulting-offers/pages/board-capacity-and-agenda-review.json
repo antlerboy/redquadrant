@@ -1,0 +1,61 @@
+{
+  "id": "g28",
+  "family": "governance",
+  "slug": "board-capacity-and-agenda-review",
+  "canonicalPath": "/offers/board-capacity-and-agenda-review/",
+  "h1": "Make room for the decisions only the board can make",
+  "title": "Board capacity and agenda review | RedQuadrant",
+  "description": "Examine how a board uses its time, which decisions wait, and what can move elsewhere, then test an agenda that fits its responsibilities and capacity.",
+  "audience": "Board chairs, secretaries, and chief executives with overloaded governance calendars",
+  "intent": "Buy a review of board workload and agenda design across a defined cycle.",
+  "trigger": "The board's calendar is full, yet strategic choices and difficult oversight questions are repeatedly deferred to make room for routine business.",
+  "answer": "A board capacity and agenda review compares the work the board must do with the time, preparation, and information available. We examine a bounded cycle, identify decisions that wait or receive insufficient attention, and test which business can be prepared or handled differently. The first commission produces a practical agenda and annual-cycle proposal. It doesn't assume that fewer meetings are better; the aim is enough time and attention for the board's actual responsibilities and the consequences of its choices.",
+  "symptoms": [
+    "Strategic items move to the end of meetings and are repeatedly postponed.",
+    "Routine reports consume attention without a clear question or required action.",
+    "Members cannot prepare adequately because pack volume and meeting frequency exceed available time."
+  ],
+  "initialWork": [
+    "Agree the board responsibilities and decisions to examine over a defined recent and forthcoming cycle.",
+    "Review agendas, papers, timing, deferrals, and preparation with the chair, members, and report owners.",
+    "Develop and test a revised allocation of business, preparation, delegation, and review with the appropriate roles."
+  ],
+  "outputs": [
+    "A board workload map showing responsibilities, decisions, timing, preparation, and recurring deferrals.",
+    "A proposed agenda and forward cycle linking board time to consequential decisions and oversight.",
+    "A change record identifying business to prepare differently, delegate, combine, stop, or retain."
+  ],
+  "decision": "The chair and board can decide how to allocate attention, which business requires a different route, and whether membership, preparation, or meeting capacity needs to change. They can see the consequences of reducing or adding meetings. Formal duties and necessary challenge remain the test; saving time is useful only if the board can still do the work for which it is accountable.",
+  "clientContribution": [
+    "Recent and planned agendas, papers, meeting records, and the board's formal responsibilities.",
+    "Time from the chair, secretary, members, and executive authors to examine practical constraints.",
+    "Authority to trial agenda changes and verify any formal requirements affecting meeting frequency or business."
+  ],
+  "engagement": "A full engagement can connect the board calendar with committees, executive decision-making, and reporting preparation. It can support a trial cycle and develop guidance for chairs and authors. The work should avoid merely moving overload to a committee or staff team; the practical capacity of every receiving role needs consideration before business is reassigned.",
+  "followOn": "Follow-on support can review how the revised agenda worked, whether important decisions received adequate attention, and whether preparation demands became manageable. A separate information or delegation review can address constraints that agenda changes alone cannot resolve.",
+  "proof": {
+    "text": "We examine what reaches a board, why it needs the board’s attention, and what happens after discussion. The resulting agenda and referral arrangements make room for consequential choices and clarify which work belongs elsewhere.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will this reduce the number of meetings?",
+      "answer": "The review may recommend fewer, more, or differently organised meetings. The judgement follows the responsibilities and decision workload rather than a preset target for the calendar."
+    },
+    {
+      "question": "Can routine business use a consent agenda?",
+      "answer": "Potentially, where formal rules and members' information needs permit it. The arrangement must preserve a clear route to question an item and avoid concealing a consequential decision as routine."
+    },
+    {
+      "question": "Do all members need to take part?",
+      "answer": "The review needs enough member experience to understand preparation and meeting demands. The sponsor can agree a proportionate sample, with any limits stated and proposed changes tested with the board."
+    }
+  ],
+  "relatedSlugs": [
+    "committee-effectiveness-review",
+    "board-information-review",
+    "strategy-to-decisions-review"
+  ]
+}

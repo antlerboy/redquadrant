@@ -1,0 +1,62 @@
+{
+  "id": "c34",
+  "family": "commissioning",
+  "slug": "commissioning-specification-co-design",
+  "canonicalPath": "/offers/commissioning-specification-co-design/",
+  "h1": "Co-design service requirements with the people who use them",
+  "title": "Commissioning specification co-design | RedQuadrant",
+  "description": "Work with people, practitioners, and providers to shape one service specification. Turn lived experience into usable requirements before procurement or redesign.",
+  "audience": "Commissioners, service-user participation leads, and service specification owners",
+  "intent": "Commission participatory authorship of service requirements for one forthcoming specification",
+  "trigger": "A service specification needs to be written, but the requirements haven't been developed with the people affected.",
+  "answer": "Co-design the requirements for one service specification with people who use the service, practitioners, and appropriate provider contributors. Start from the support people need and the situations the service must handle, then translate that knowledge into requirements a commissioner can use. The first phase produces tested content and records unresolved choices. It concerns the specification itself; designing a standing co-production group's governance is a separate purchase. The approach also differs from reviewing a substantially completed draft for clarity or measurability.",
+  "symptoms": [
+    "The proposed specification repeats existing activity without checking what people need from it.",
+    "Participants describe important requirements that disappear when the document is drafted.",
+    "A service requirement sounds plausible in a meeting but fails when tested against an ordinary or difficult situation."
+  ],
+  "initialWork": [
+    "Agree one service specification, its open requirements, and the client owner responsible for the document.",
+    "Develop needs and delivery scenarios through supported contribution from people, practitioners, and appropriate providers.",
+    "Translate those scenarios into draft requirements and test the wording and consequences with contributors."
+  ],
+  "outputs": [
+    "Co-designed service-requirements draft",
+    "Scenario tests and unresolved specification choices",
+    "Contribution-to-requirement record for the document owner"
+  ],
+  "decision": "The commissioner can decide which requirements to carry into the specification, what needs further testing, and where constraints or competing needs require an explicit choice. The record shows how contributions changed the content. It leaves formal procurement, legal review, and approval with the responsible client arrangements rather than treating participant agreement as authority to buy.",
+  "clientContribution": [
+    "A specification owner and clear boundaries on requirements still open to design",
+    "Existing service evidence and practical access to appropriate contributors",
+    "Participation support and client procurement input on how the draft will be used"
+  ],
+  "engagement": "A fuller engagement can develop the remaining specification sections, test interfaces with other provision, and prepare the content for the client's procurement and approval process. It should preserve the connection between lived experience and requirements as wording becomes more formal. Legal drafting, procurement management, and standing participation governance require explicit separate responsibilities and scope.",
+  "followOn": "After the specification is used, ask contributors and contract managers whether its requirements remain recognisable in delivery. Record ambiguities and missing situations for revision, and agree how people can contribute to later service review without assuming a permanent group must be created.",
+  "proof": {
+    "text": "In Birmingham, people with lived experience and carers co-led our review of day opportunities and contributed to commissioning plans. For a new specification, we bring participants’ experience into the actual requirements, showing what changed in the draft and which decisions remain with the authorised commissioner.",
+    "sourceUrls": [
+      "https://redquadrant.com/practice-evidence/",
+      "https://redquadrant.com/offers/commissioning-and-public-value/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Does this establish a standing co-production board?",
+      "answer": "No. The output is content for one service specification and an account of how it was developed. A standing group may be useful, but its authority, membership, support, and relationship to formal decisions are a different governance commission."
+    },
+    {
+      "question": "How is this different from a specification review?",
+      "answer": "This commission develops requirements with contributors before the content is settled. A specification review starts with a draft and tests its clarity, evidence, and delivery implications. Choose the purchase that matches the stage and the work actually needed."
+    },
+    {
+      "question": "Can providers help without writing their own preferred contract?",
+      "answer": "They can explain delivery conditions and test requirements alongside other perspectives. Agree their involvement with the client procurement lead and record contributions transparently. The commissioner owns the eventual specification and must resolve conflicting requirements through its authorised process."
+    }
+  ],
+  "relatedSlugs": [
+    "outcome-focused-service-specification",
+    "day-opportunities-commissioning-review",
+    "community-and-vcse-commissioning"
+  ]
+}

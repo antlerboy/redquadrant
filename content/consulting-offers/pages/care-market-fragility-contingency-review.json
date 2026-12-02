@@ -1,0 +1,63 @@
+{
+  "id": "c10",
+  "family": "commissioning",
+  "slug": "care-market-fragility-contingency-review",
+  "canonicalPath": "/offers/care-market-fragility-contingency-review/",
+  "h1": "Test the care continuity plan before a provider disruption",
+  "title": "Care provider disruption and continuity review | RedQuadrant",
+  "description": "Rehearse one care-market disruption against real dependencies and alternative capacity. Give the responsible sponsor a usable action and escalation account.",
+  "audience": "Adult social care commissioning and operational leaders responsible for care continuity, with authority to bring relevant partners into contingency planning.",
+  "intent": "Decide what needs to be put in place for one defined care-provider disruption scenario.",
+  "trigger": "Concern about a provider is increasing, but the plan relies on alternative capacity or information that has not been checked.",
+  "answer": "A contact list is not a continuity plan. Choose one plausible disruption and follow what would have to happen for people to continue receiving care: who knows their needs, who can contact them, which staff and records are needed, and what alternative provision is actually usable. This review tests the commissioning response and exposes decisions that need an owner. It is preparation for a defined scenario, not a prediction of insolvency or an emergency response service.",
+  "symptoms": [
+    "The plan assumes spare capacity without checking location, needs, staffing, or willingness to accept packages.",
+    "Operational, commissioning, health, and provider teams hold different parts of the information.",
+    "Escalation depends on particular people, while deputies and decision authority are unclear."
+  ],
+  "initialWork": [
+    "Agree the service segment, scenario, planning horizon, and responsible incident or continuity owner. Establish what is known, confidential, uncertain, and outside the review.",
+    "Trace care dependencies and test the availability and limits of alternative arrangements with authorised participants. Include communication, records, workforce, medication or clinical interfaces where relevant, and people funding their own care where the client’s responsibilities require it.",
+    "Rehearse the first decisions and difficult exceptions. Record gaps, owners, escalation triggers, and evidence needed to close actions; distinguish an agreed action from an action already completed."
+  ],
+  "outputs": [
+    "A restricted continuity dependency map, with the source and date of capacity assumptions.",
+    "A scenario record showing which arrangements worked in the rehearsal and which remain unverified.",
+    "An owned action and escalation account, including unresolved capacity gaps, decision authority, and a retest plan."
+  ],
+  "decision": "The responsible sponsor decides what to strengthen, what to verify, and what must be escalated now. An unresolved absence of capacity remains visible. Completion of a rehearsal is not assurance that every person can be accommodated.",
+  "clientContribution": [
+    "Name commissioning and operational owners and the route into existing incident arrangements.",
+    "Provide authorised access to relevant contingency plans, information owners, and partner contacts; keep provider-sensitive and personal information out of the initial email.",
+    "Assign legal interpretation, financial assessment, and specialist care input to the relevant qualified owners before the scenario is agreed."
+  ],
+  "engagement": "A further commission can support action closure, information agreements, or a second rehearsal. Longer-term market shaping is a separate decision. Live disruption, safeguarding concerns, or immediate risks must use the client’s established emergency and care routes without waiting for this review.",
+  "followOn": "If the rehearsal exposes structural market problems, commission a separate market-development inquiry. If the immediate weakness is unclear responsibility across partners, resolve that decision route before producing another contingency document.",
+  "proof": {
+    "text": "CQC describes sustainability pressures across adult social care markets. We work through what a defined disruption would mean for care, information, alternative provision, and the decisions commissioners must make. The statutory guidance concerns England; the applicable duties and specialist input are established for the actual scenario.",
+    "sourceUrls": [
+      "https://www.cqc.org.uk/publications/major-report/state-care/2025-2026/asc/pressures",
+      "https://www.gov.uk/government/publications/care-act-2014-supporting-implementation/care-and-support-statutory-guidance",
+      "https://redquadrant.com/commissioning/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this a provider financial-health assessment?",
+      "answer": "No. The review tests the commissioning response using agreed information. Commission specialist financial due diligence separately if that is needed. Participation in a rehearsal says nothing about a provider’s financial health."
+    },
+    {
+      "question": "Does the same legal duty apply to every care disruption?",
+      "answer": "No universal UK duty is asserted here. The statutory guidance linked here concerns England, and provider failure has specific conditions. The client’s legal and operational leads establish the applicable duties, powers, and response for the scenario."
+    },
+    {
+      "question": "What if a provider is failing now?",
+      "answer": "Use existing incident, safeguarding, care, and legal arrangements immediately. This review does not provide an on-call response. A later commission could examine the response or strengthen preparations once immediate needs are being addressed."
+    }
+  ],
+  "relatedSlugs": [
+    "adult-social-care-market-position",
+    "provider-cost-and-fee-evidence",
+    "service-decommissioning-transition-review"
+  ]
+}

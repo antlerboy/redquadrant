@@ -1,0 +1,61 @@
+{
+  "id": "g09",
+  "family": "governance",
+  "slug": "joint-decision-protocol",
+  "canonicalPath": "/offers/joint-decision-protocol/",
+  "h1": "Design a workable protocol for joint decisions",
+  "title": "Joint decision protocol | RedQuadrant",
+  "description": "Design and test how organisations make one recurring joint decision, including mandates, evidence, disagreement, escalation, and separate approvals.",
+  "audience": "Cross-agency programme sponsors, partnership managers, and organisational governance leads",
+  "intent": "Commission a practical protocol for a recurring decision that depends on more than one organisation.",
+  "trigger": "A recurring joint decision takes too long because partners use different approval cycles, evidence requirements, or interpretations of consent.",
+  "answer": "A joint decision protocol sets out how partners prepare, consider, authorise, and review one recurring class of decision. We examine their actual approval requirements and use a recent case to test a workable sequence. The first commission produces an operating protocol and a tested example, including what happens when partners disagree or cannot commit. It doesn't create legal powers or transfer responsibility; each organisation confirms its authority and obtains any necessary professional advice before adopting the arrangement.",
+  "symptoms": [
+    "One partner treats a meeting as approval while another treats it as consultation.",
+    "Papers circulate between organisations with no shared deadline or readiness test.",
+    "A single objection stops work without identifying the decision or authority needed to resolve it."
+  ],
+  "initialWork": [
+    "Define one recurring decision class and collect each partner's relevant approval and evidence requirements.",
+    "Trace a recent example to identify incompatible timetables, missing information, and ambiguous consent.",
+    "Draft and rehearse a protocol with the roles who will prepare, authorise, record, and review the decision."
+  ],
+  "outputs": [
+    "A decision sequence showing preparation, partner approvals, joint consideration, and confirmation.",
+    "An operating protocol covering mandates, evidence, dissent, escalation, records, and review.",
+    "A worked scenario recording where the proposed protocol succeeds and where further approval is needed."
+  ],
+  "decision": "Partners can decide whether to adopt the protocol, amend their own arrangements, or narrow the class of decisions it covers. They can see which delays arise from avoidable preparation failures and which reflect legitimate separate accountability. The protocol makes disagreement actionable by naming the question, responsible authority, and next step rather than treating silence as consent.",
+  "clientContribution": [
+    "Named partner representatives who can explain and validate their approval requirements.",
+    "An example of the recurring decision and the papers, timings, and records used previously.",
+    "Governance and legal input to check that the proposed operating arrangement fits existing powers."
+  ],
+  "engagement": "A fuller engagement can design connected protocols for a programme or partnership and support implementation across participating organisations. It may include shared paper requirements, calendar alignment, and decision recording. The scope should remain proportionate: a simple recurring operational choice and a major resource commitment need different safeguards and shouldn't be forced through the same route.",
+  "followOn": "Follow-on work can review the first decisions made under the protocol and adjust it using actual delays, misunderstandings, and consequences. Training for new representatives can use the worked example so the arrangement survives changes in membership.",
+  "proof": {
+    "text": "We help partners distinguish what they can decide together from what must return to each organisation. A joint protocol puts that distinction into a usable sequence, with the information, referral, escalation, and review needed for a recurring decision.",
+    "sourceUrls": [
+      "https://redquadrant.com/system-leadership/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can partners delegate decisions to the joint meeting?",
+      "answer": "That depends on their powers and formal arrangements. We can expose the practical requirement; each partner must establish what it can lawfully delegate and obtain its own approval."
+    },
+    {
+      "question": "Does every decision require unanimity?",
+      "answer": "The protocol needs an explicit rule appropriate to the decision and partners' authority. It shouldn't assume majority voting, unanimity, or consent by silence without an authorised basis."
+    },
+    {
+      "question": "What if the timetables cannot align?",
+      "answer": "The design can distinguish provisional discussion from separate approval and identify a realistic commitment date. Where timing remains incompatible, partners need to change the sequence or acknowledge the constraint."
+    }
+  ],
+  "relatedSlugs": [
+    "partnership-accountability-review",
+    "partnership-resource-decision",
+    "cross-boundary-escalation-test"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "c06",
+  "family": "commissioning",
+  "slug": "supported-living-commissioning-review",
+  "canonicalPath": "/offers/supported-living-commissioning-review/",
+  "h1": "Review a supported living commissioning arrangement",
+  "title": "Supported living commissioning review | RedQuadrant",
+  "description": "Examine one supported living arrangement through people's lives, support, housing, and costs. Identify the decisions needed before changing provision.",
+  "audience": "Supported living commissioners, adult social care leads, and housing partners",
+  "intent": "Decide whether to reshape a supported living arrangement, its commissioning, or the wider pathway",
+  "trigger": "Costs are rising while commissioners lack a shared account of how the arrangement meets people's needs.",
+  "answer": "Review a defined supported living arrangement by looking at the lives people want, the support delivered, the housing context, and the way choices are commissioned. Start with a selected scheme or group of arrangements, rather than treating all provision as interchangeable. The inquiry compares documentary assumptions with people's and practitioners' accounts. It produces options for the commissioning decision and identifies dependencies that need separate agreement, including housing, provider capacity, and the implications of changing established support.",
+  "symptoms": [
+    "Package descriptions don't explain shared and individual support clearly.",
+    "Housing and care decisions follow separate timetables.",
+    "A cost comparison ignores differences in people's circumstances and support needs."
+  ],
+  "initialWork": [
+    "Agree a scheme or arrangement sample and the specific decision under consideration.",
+    "Compare support descriptions, commissioning information, and appropriately gathered lived experience.",
+    "Map housing, provider, practitioner, and funding dependencies before testing options."
+  ],
+  "outputs": [
+    "Supported living arrangement map",
+    "Options with person-level and organisational consequences",
+    "Commissioning decision and further-evidence brief"
+  ],
+  "decision": "Commissioners can choose whether to improve the existing arrangement, develop a different model, or investigate a specific uncertainty before proceeding. The options make changes in responsibility and resource use explicit. They should not infer that similar weekly costs mean equivalent support, or treat a service-level recommendation as an individual reassessment decision.",
+  "clientContribution": [
+    "Commissioning, support, and relevant housing information",
+    "Appropriate arrangements for people and supporters to participate",
+    "Named care, housing, finance, and provider contacts"
+  ],
+  "engagement": "A further design phase can develop an agreed support model, provider arrangements, and a practical transition plan for the selected setting. It needs direct involvement from affected people and explicit responsibility for individual decisions. Procurement, property advice, and wider implementation require their own agreed scope and the client's relevant specialist input.",
+  "followOn": "Review the changed arrangement through people's experience, stability of support, provider delivery, and actual resource use. Keep a record of unintended effects, including burdens moved to families, other services, or housing partners, before extending the approach elsewhere.",
+  "proof": {
+    "text": "We review commissioning with the people receiving support, the staff delivering it, and those purchasing it. In Birmingham, people with lived experience and carers co-led our day-opportunities review. For supported living, we use that participatory approach to examine the actual arrangement and the choices it leaves people.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/commissioning-and-public-value/",
+      "https://redquadrant.com/practice-evidence/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this a package-cost reduction exercise?",
+      "answer": "The purchase is a review of the arrangement and the choices available. Costs matter, alongside what support does and who bears any consequence of a change. A saving isn't assumed, and individual decisions remain with the responsible client professionals."
+    },
+    {
+      "question": "How are people involved?",
+      "answer": "Agree accessible ways for people to describe their lives and support, including the assistance they choose. Participation needs time and a clear account of what is open to change. A workshop invitation alone isn't an adequate participation plan."
+    },
+    {
+      "question": "Can housing issues be included?",
+      "answer": "Include housing dependencies that materially affect the commissioning choice. Specialist property, tenancy, or legal questions need the appropriate advice. The review records these dependencies without presenting itself as a substitute for those disciplines."
+    }
+  ],
+  "relatedSlugs": [
+    "provider-cost-and-fee-evidence",
+    "commissioning-specification-co-design",
+    "public-value-options-review"
+  ]
+}

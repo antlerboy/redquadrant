@@ -1,0 +1,62 @@
+{
+  "id": "c14",
+  "family": "commissioning",
+  "slug": "outcome-focused-service-specification",
+  "canonicalPath": "/offers/outcome-focused-service-specification/",
+  "h1": "Review a draft service specification before procurement",
+  "title": "Draft service specification review | RedQuadrant",
+  "description": "Test a draft service specification against intended outcomes, delivery, and evidence. Resolve unclear requirements before procurement or final approval.",
+  "audience": "Commissioning leads, procurement teams, and service owners",
+  "intent": "Decide the requirements and evidence for a service specification before procurement",
+  "trigger": "A draft specification is lengthy, but bidders and commissioners could interpret success very differently.",
+  "answer": "Test one draft service specification against the work it is intended to secure. Clarify the purpose, the people served, essential requirements, and the room providers need to adapt delivery. The opening commission works through realistic situations to expose ambiguity, contradictory demands, and measures that could reward the wrong thing. It produces a specification decision and a revision brief, so procurement can proceed with a clearer account of what is being bought and how delivery will be judged.",
+  "symptoms": [
+    "The specification lists many activities without explaining the intended difference.",
+    "Proposed measures are easy to count but weak guides to quality.",
+    "Providers are asked to innovate while detailed requirements fix the delivery method."
+  ],
+  "initialWork": [
+    "Select one specification and agree the service and procurement decisions still open.",
+    "Test requirements against a small set of ordinary and difficult delivery scenarios.",
+    "Review responsibilities, measures, and evidence with commissioning, service, and procurement colleagues."
+  ],
+  "outputs": [
+    "Specification ambiguity and dependency review",
+    "Outcome-to-requirement and evidence map",
+    "Agreed revision brief with unresolved decisions"
+  ],
+  "decision": "The service owner can decide which requirements to retain, remove, clarify, or leave open to provider proposals. The record explains how the revised specification will distinguish acceptable delivery from activity alone. It also identifies requirements that need specialist advice or a further market conversation before the procurement team can complete its documents.",
+  "clientContribution": [
+    "The draft specification, intended outcomes, and known constraints",
+    "Service and procurement staff with authority to resolve requirements",
+    "Existing user-experience and provider knowledge relevant to the service"
+  ],
+  "engagement": "A next phase can develop the agreed specification, supporting measures, and practical review arrangements. Where authorised, structured market and user engagement can test whether requirements are understandable and deliverable. Tender documents, evaluation arrangements, and procurement decisions should be assigned explicitly to the responsible client team and any separately commissioned specialist support.",
+  "followOn": "After award, use early delivery evidence to test whether the specification communicates what was intended. Record recurring ambiguities and how they were resolved. Feed that learning into contract management and the next commissioning decision rather than accumulating more clauses automatically.",
+  "proof": {
+    "text": "We help commissioners connect people’s needs with service requirements, practical delivery, and learning from the work. Reviewing a specification before procurement makes it possible to test whether its outcomes, responsibilities, and evidence requirements describe an arrangement that staff and providers can operate.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/commissioning-and-public-value/",
+      "https://redquadrant.com/service-change/joined-up-service-redesign/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will fewer measures weaken accountability?",
+      "answer": "The review doesn't set a preferred number. It asks what each measure tells the commissioner, what behaviour it encourages, and what evidence is needed when delivery is disputed. A short set of meaningful measures can still need qualitative judgement and case review."
+    },
+    {
+      "question": "Can this be done before market engagement?",
+      "answer": "Yes. It can identify questions to take to the market and requirements that should remain open. The client procurement team should agree how any subsequent engagement is conducted and how its findings influence the specification."
+    },
+    {
+      "question": "Is the deliverable a legally approved tender?",
+      "answer": "The initial deliverable is a tested requirements and revision brief. Legal and procurement approval remain with the client's appropriate arrangements. A further drafting commission must state exactly which documents and specialist checks it includes."
+    }
+  ],
+  "relatedSlugs": [
+    "multi-provider-contract-interface-review",
+    "public-value-options-review",
+    "evaluation-design-and-baseline"
+  ]
+}

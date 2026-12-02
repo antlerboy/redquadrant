@@ -1,0 +1,61 @@
+{
+  "id": "g02",
+  "family": "governance",
+  "slug": "board-decision-review",
+  "canonicalPath": "/offers/board-decision-review/",
+  "h1": "Check a proposal is ready for a board decision",
+  "title": "Board decision readiness review | RedQuadrant",
+  "description": "Check one proposal is ready for the board: clarify its decision, authority, affected perspectives, and evidence questions before scheduling commitment.",
+  "audience": "Chairs, board secretaries, and sponsors preparing a consequential board paper",
+  "intent": "Decide whether a proposal is ready to enter the board decision process, needs reframing, or belongs with another authority.",
+  "trigger": "A paper is approaching the board, but members cannot identify the choice, their authority, or what they are being asked to accept.",
+  "answer": "A board decision readiness review checks whether a proposal gives members a usable question and the right basis for exercising their role. It examines the decision requested, authority, affected perspectives, unresolved judgements, and the evidence questions members need answered. The first commission recommends whether the paper is ready, needs reframing, or requires a different approval route. Where the unresolved task is analytical testing of a service business case, use the separate business-case challenge offer rather than buy both reviews.",
+  "symptoms": [
+    "The paper mixes information, consultation, and approval without a clear request to members.",
+    "Members are asked to commit something outside their verified authority or with an absent decision-maker.",
+    "A material affected perspective or unresolved judgement is missing from the proposed board discussion."
+  ],
+  "initialWork": [
+    "Agree the intended board decision and ask the client governance lead to verify the authorising route and formal limits.",
+    "Read one paper with the sponsor and selected member perspectives, identifying ambiguity in the ask, responsibility, and evidence questions.",
+    "Return a readiness brief specifying framing changes, missing perspectives, unresolved questions, and the route into the board cycle."
+  ],
+  "outputs": [
+    "A board decision brief stating the ask, authority, responsibilities, and matters retained elsewhere.",
+    "A readiness record of framing changes, missing perspectives, and evidence questions for the paper author.",
+    "A recommendation to schedule, reframe, or refer the proposal, with named preparation responsibilities."
+  ],
+  "decision": "The chair and sponsor can decide whether to schedule the paper for a consequential board decision, return it for specific changes, or seek a different authorising route. This is a preparation gate rather than a recommendation to approve the merits of the underlying investment. It helps the board exercise its judgement without accepting an ambiguous request.",
+  "clientContribution": [
+    "The complete paper, its intended board date, and the decision the sponsor wants members to make.",
+    "Access to the paper author, governance lead, and a small set of relevant member perspectives.",
+    "The client-verified approval route and a clear way to resolve missing preparation before the meeting."
+  ],
+  "engagement": "A fuller engagement can help the organisation improve decision-paper preparation through several live examples, involving board members and authors in a common readiness practice. Analytical service design, cost, benefit, and implementation testing belong in a separately scoped business-case challenge where needed. The client retains formal governance interpretation and the board retains the eventual decision.",
+  "followOn": "After the board considers the paper, a follow-on review can examine whether the decision was understood and recorded as intended. It can improve preparation for the next cycle without retrospectively treating a clear paper as proof that the substantive choice was correct.",
+  "proof": {
+    "text": "We help boards make consequential choices with a clear question, the relevant evidence, and an explicit account of authority. This readiness review checks that those elements are in place before the proposal enters the board’s decision process, and identifies what needs to return for further work.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "How does this differ from a service business-case challenge?",
+      "answer": "This purchase checks the board question, authority, perspectives, and readiness of the paper. The service business-case challenge tests the proposed service change, alternatives, whole costs, benefits, and implementation assumptions. Choose the task that remains unresolved and avoid duplicate review."
+    },
+    {
+      "question": "Will you recommend approving the proposal?",
+      "answer": "The readiness brief recommends scheduling, reframing, or referring the paper. Members judge the substantive proposal through the authorised process, using any specialist analysis or assurance that the decision requires."
+    },
+    {
+      "question": "Can this clarify legal authority?",
+      "answer": "It can identify where authority is unclear and what confirmation is needed. The client governance lead and qualified advisers verify formal powers and duties; this practical preparation review does not provide a legal opinion."
+    }
+  ],
+  "relatedSlugs": [
+    "service-business-case-challenge",
+    "contested-evidence-decision",
+    "decision-learning-review"
+  ]
+}

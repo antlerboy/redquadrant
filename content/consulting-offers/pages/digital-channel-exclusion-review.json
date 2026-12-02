@@ -1,0 +1,61 @@
+{
+  "id": "t23",
+  "family": "transformation",
+  "slug": "digital-channel-exclusion-review",
+  "canonicalPath": "/offers/digital-channel-exclusion-review/",
+  "h1": "Check who a digital service change leaves behind",
+  "title": "Digital channel and exclusion review | RedQuadrant",
+  "description": "Review one proposed or existing digital service route. Test completion, assisted access, and work transferred to people or staff before changing channels.",
+  "audience": "Service owners changing access channels or increasing digital self-service",
+  "intent": "Decide whether a digital channel change supports service completion and accessible alternatives.",
+  "trigger": "A digital take-up target is being used to justify removing another route without evidence of who can complete the service.",
+  "answer": "Review one service route through the people who need to use it and the staff who support them. Examine completion, abandonment, assisted access, and what happens when the digital route does not fit a person's circumstances. The commission tests whether the change makes the service easier to obtain or moves work to residents, carers, partners, and frontline staff. It gives the owner a decision about the channel and the support arrangements needed around it.",
+  "symptoms": [
+    "Online submissions rise but staff still re-enter information or contact people to complete it.",
+    "A service records starts and visits without knowing whether people reach the outcome.",
+    "People rely on relatives or community organisations to navigate an ostensibly self-service process."
+  ],
+  "initialWork": [
+    "Agree one service transaction and identify the groups, situations, and support routes that the review must cover.",
+    "Follow a bounded sample of completed, abandoned, and assisted attempts alongside service and support staff.",
+    "Test changes to the channel, information, exception handling, or assisted route and compare effects on completion and workload."
+  ],
+  "outputs": [
+    "An account of access and completion, including missing evidence and underrepresented experiences.",
+    "A map of work transferred to users, carers, partners, and staff.",
+    "A channel decision brief with support requirements, tests, and specialist assurance gaps."
+  ],
+  "decision": "The service owner can continue, modify, or pause the channel change and retain or improve an assisted route. The evidence should show who benefits, who needs another arrangement, and whether apparent savings depend on uncounted work. Technical accessibility assessment and formal equality or legal advice remain separately accountable specialist tasks.",
+  "clientContribution": [
+    "A service owner and access to digital, frontline, and assisted-support teams.",
+    "Approved service evidence and participants with varied needs, including people who did not complete the transaction.",
+    "Relevant accessibility, equality, data, and technology specialists to consider findings within their responsibilities."
+  ],
+  "engagement": "Implementation can redesign the route, repair the work behind it, and establish assisted and exception arrangements. It should connect digital changes to service decisions and information flows. Any specialist audit, platform replacement, or formal compliance assessment must be included explicitly or commissioned separately.",
+  "followOn": "Review completion and support demand after the change, including people who withdraw or seek help elsewhere. Keep access measures alongside digital uptake and channel cost so that a cheaper recorded transaction is not mistaken for a completed and usable service.",
+  "proof": {
+    "text": "We examine accessibility, affected groups, and the consequences of a technology change across the whole service. Following how people complete their request, including assisted and non-digital routes, makes it possible to judge who gains, who needs support, and which changes should be tested.",
+    "sourceUrls": [
+      "https://redquadrant.com/service-change/ai-enabled-service-change/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Does this certify accessibility compliance?",
+      "answer": "No. The review examines service use and exclusion. Technical accessibility testing and formal compliance advice require appropriately scoped specialist work."
+    },
+    {
+      "question": "Should every service retain every channel?",
+      "answer": "The review supports a service-specific decision. Examine people's needs, feasible support, completion, and responsibilities before setting the channel arrangement."
+    },
+    {
+      "question": "Can analytics alone answer the question?",
+      "answer": "Analytics can show recorded behaviour, but may omit people who never start or ask someone else for help. Combine it with case evidence and relevant user experience."
+    }
+  ],
+  "relatedSlugs": [
+    "customer-led-transformation",
+    "ai-enabled-service-change",
+    "repeat-contact-reduction"
+  ]
+}

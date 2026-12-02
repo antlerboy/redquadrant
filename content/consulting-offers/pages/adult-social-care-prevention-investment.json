@@ -1,0 +1,64 @@
+{
+  "id": "c03",
+  "family": "commissioning",
+  "slug": "adult-social-care-prevention-investment",
+  "canonicalPath": "/offers/adult-social-care-prevention-investment/",
+  "h1": "Test the prevention investment before promising a saving",
+  "title": "Adult social care prevention investment review | RedQuadrant",
+  "description": "Examine one prevention proposal against local need, access, existing support, and whole cost. Choose funding or a test without treating avoided demand as cash.",
+  "audience": "Adult social care commissioning sponsors, finance leads, and prevention partners deciding whether to fund or extend one intervention for a defined population.",
+  "intent": "Choose whether to fund, reshape, test, or decline one adult social care prevention investment, with an explicit account of outcomes and financial uncertainty.",
+  "trigger": "A funding decision depends on a future demand reduction, but the proposal has not shown who can use the support or how any budget effect would occur.",
+  "answer": "Put the funding choice before the promised return. Examine one intervention, the people it intends to reach, existing support, and the steps by which their experience or later service use might change. Compare investment with improving an existing service or testing a narrower idea. The sponsor receives a decision paper separating better outcomes, future workload, and expenditure. A useful prevention offer can reveal unmet need or improve lives without producing a short-term cash saving; the investment case must say which benefit it is buying.",
+  "symptoms": [
+    "The same avoided admission or future cost is claimed by several projects.",
+    "People expected to benefit cannot reach the proposed support, while evidence comes mainly from existing participants.",
+    "The business case treats reduced future demand as an immediate budget release without an agreed financial mechanism."
+  ],
+  "initialWork": [
+    "Agree one intervention, population, place, funding choice, and decision date. Map current support, eligibility, access, and what evidence is missing about people not reached.",
+    "Test the causal account with practitioners, providers, affected people, and finance: what changes, for whom, over what period, and what else could explain the result.",
+    "Compare realistic alternatives, whole costs, adverse effects, and uncertainty. Specify a proportionate first test or the evidence needed to support the funding choice."
+  ],
+  "outputs": [
+    "An investment assumptions map linking the intervention, access, intended outcomes, time horizon, and alternative explanations.",
+    "An options and whole-cost account separating service outcomes, future workload, cash effects, and resources needed to deliver.",
+    "A fund, revise, test, or decline brief with evidence limits, delivery conditions, and an agreed point for reconsidering the investment."
+  ],
+  "decision": "The sponsor decides whether the intended outcome justifies the proposed commitment and what can reasonably be learned before expansion. Finance can accept, qualify, or reject the financial treatment independently of the service case. Where evidence is weak, the decision can authorise a bounded test with explicit limits rather than turn an attractive hypothesis into a recurring savings target.",
+  "clientContribution": [
+    "Provide the sponsor, decision date, business case, population definition, and evidence about local need, access, and existing support.",
+    "Bring a finance lead able to examine whole costs, commitments, double counting, and the mechanism behind any claimed expenditure change.",
+    "Arrange proportionate provider, practitioner, and participant involvement, including how to hear people the current offer misses."
+  ],
+  "engagement": "A subsequent test agrees delivery responsibility, access, baseline evidence, participation, and review decisions before activity expands. Examine uptake and exclusion as well as outcomes among participants. Detailed economic evaluation or specialist clinical research requires suitable methods, expertise, access, and a separate scope. The client retains care, safeguarding, investment, and statutory decisions.",
+  "followOn": "Compare emerging evidence with the assumptions in the funding decision. Retain useful provision, revise the mechanism, or stop expansion where justified. Keep inconclusive results visible and revisit affordability and delivery capacity before approving a wider or recurring commitment.",
+  "proof": {
+    "text": "We examine prevention investment through local need, existing support, access, and whole cost. The Care and Support Statutory Guidance addresses prevention in England; the Magenta Book guides proportionate evaluation. We use those disciplines to make the expected benefits, financial assumptions, and first test clear before funding expands.",
+    "sourceUrls": [
+      "https://www.cqc.org.uk/publications/major-report/state-care/2025-2026/asc",
+      "https://www.gov.uk/government/publications/care-act-2014-supporting-implementation/care-and-support-statutory-guidance",
+      "https://www.gov.uk/government/publications/the-magenta-book/magenta-book-central-government-guidance-on-evaluation-html",
+      "https://redquadrant.com/commissioning/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will the review calculate a return on investment?",
+      "answer": "Where the evidence permits, it can make the calculation and its assumptions explicit. Where it doesn't, a range or testable hypothesis is more useful than a precise unsupported ratio. The treatment of cash effects needs finance agreement."
+    },
+    {
+      "question": "Can a small community scheme be included?",
+      "answer": "Yes. The inquiry should be proportionate to the funding decision and avoid imposing an evaluation burden that absorbs the scheme's delivery capacity. Existing evidence and participants' accounts can help identify a sensible first test."
+    },
+    {
+      "question": "Does prevention always reduce demand?",
+      "answer": "No such result is assumed. Better support may reveal unmet need or change when people seek help. The decision needs to consider outcomes, access, and whole cost, rather than require every useful intervention to produce a short-term saving."
+    }
+  ],
+  "relatedSlugs": [
+    "evaluation-design-and-baseline",
+    "place-based-commissioning-review",
+    "public-value-options-review"
+  ]
+}

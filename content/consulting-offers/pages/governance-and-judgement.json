@@ -1,0 +1,61 @@
+{
+  "id": "g01",
+  "family": "governance",
+  "slug": "governance-and-judgement",
+  "canonicalPath": "/offers/governance-and-judgement/",
+  "h1": "Governance, boards, and difficult judgement",
+  "title": "Governance, boards, and difficult judgement | RedQuadrant",
+  "description": "Help a board or partnership reach a usable decision when responsibility is split, evidence is contested, or important disagreements remain unresolved.",
+  "audience": "Public-service board chairs, chief executives, and partnership sponsors",
+  "intent": "Commission a facilitated working session around one consequential decision that the board cannot yet resolve.",
+  "trigger": "The same decision returns to successive meetings without a clear account of what would allow it to be made.",
+  "answer": "A board working session can help when the obstacle is the decision itself: unclear authority, incompatible assumptions, missing evidence, or disagreement about whose interests count. We frame one live choice, speak with the people who hold different parts of it, and facilitate a session that produces a usable record. The first commission ends with the decision, unresolved questions, responsibilities, and a review point. Wider governance redesign receives a separate scope rather than being assumed from the outset.",
+  "symptoms": [
+    "Members agree a broad ambition, then disagree when a real commitment is requested.",
+    "Reports describe activity while leaving the actual choice and its consequences unclear.",
+    "People outside the meeting control information or authority needed to act."
+  ],
+  "initialWork": [
+    "Agree one decision, its deadline, who can authorise it, and which documents participants need to consider.",
+    "Hold a small, agreed set of preparatory conversations to identify conflicting accounts and avoid an artificial consensus.",
+    "Facilitate a working session, then check the written decision and action record with the sponsor and participants."
+  ],
+  "outputs": [
+    "A decision brief setting out the question, options, constraints, and evidence gaps.",
+    "A record of the conclusion, dissent, conditions, and responsibilities agreed in the session.",
+    "A short review arrangement naming what will be checked, by whom, and when."
+  ],
+  "decision": "The sponsor can decide whether the board has enough authority and evidence to act, needs a specific further inquiry, or must refer the choice elsewhere. The record makes that distinction visible. It also shows which disagreements remain material, so an agreement to continue talking cannot be mistaken for authority to proceed.",
+  "clientContribution": [
+    "A named sponsor who can confirm the decision and invite the necessary participants.",
+    "Relevant papers and an honest account of constraints, including previous unsuccessful attempts.",
+    "Time for preparation, the session, factual checking, and the agreed review."
+  ],
+  "engagement": "Where one session exposes a wider problem, a full engagement can examine decision rights, board information, committee arrangements, and working relationships through several live decisions. Scope depends on what the initial work finds. The client retains responsibility for formal decisions, professional advice, and consultation, while our role is inquiry, facilitation, and practical design support.",
+  "followOn": "Follow-on support can help the board test its new arrangements, develop chairs or members through real work, and review the effects of decisions. It should have a defined purpose and end point rather than becoming a permanent parallel governance structure.",
+  "proof": {
+    "text": "We work with partnerships whose members share a decision but answer to different boards, budgets, and communities. Preparatory conversations and facilitated discussion help establish what participants can decide together, what needs another authority, and what should happen next. The team keeps a written decision and action record.",
+    "sourceUrls": [
+      "https://redquadrant.com/system-leadership/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Do all members need to agree?",
+      "answer": "The session seeks a decision people understand and can act on. It records dissent and the authority used; it doesn't manufacture unanimity or replace the organisation's formal rules."
+    },
+    {
+      "question": "Can this work before the papers are complete?",
+      "answer": "Yes, if the purpose is to identify what a defensible decision needs. We first check whether missing evidence prevents useful work or can be resolved during preparation."
+    },
+    {
+      "question": "What is excluded from the first commission?",
+      "answer": "A sustained governance review, legal advice, individual coaching, and additional sessions need separate agreement. The scope should identify those boundaries before anyone commits to the work."
+    }
+  ],
+  "relatedSlugs": [
+    "board-decision-review",
+    "partnership-accountability-review",
+    "board-effectiveness-through-live-work"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "t27",
+  "family": "transformation",
+  "slug": "lgr-transformation-capacity-review",
+  "canonicalPath": "/offers/lgr-transformation-capacity-review/",
+  "h1": "Test service cover for an LGR cutover window",
+  "title": "Local government reorganisation cutover planning | RedQuadrant",
+  "description": "Rehearse one LGR cutover window against service cover, dual running, and decision dependencies. Identify missing cover and agree acceptance or escalation actions.",
+  "audience": "Transition and service owners preparing one named LGR cutover window",
+  "intent": "Accept or escalate the service-cover and decision-dependency arrangements for one LGR cutover window.",
+  "trigger": "A cutover plan names tasks and dates, but no rehearsal has shown that service cover, dual running, and exception decisions work together.",
+  "answer": "Test one named local government reorganisation (LGR) cutover window through a practical tabletop rehearsal. Start with the service activities that must continue and trace who covers them while systems, responsibilities, or working arrangements change. Examine dual running, unavailable specialists, delayed dependencies, and decisions outside ordinary hours. The commission gives the transition owner a cover matrix, a tested dependency account, and explicit acceptance or escalation conditions. It does not reprioritise the organisation's wider transformation portfolio.",
+  "symptoms": [
+    "A specialist is assigned to cutover and ordinary service cover at the same time.",
+    "Dual-running tasks rely on information or access that another team will withdraw during the window.",
+    "The plan has contacts but does not establish who can authorise an exception when a dependency fails."
+  ],
+  "initialWork": [
+    "Agree one cutover window, its authorised continuity requirements, and the service activities and decisions that must remain covered.",
+    "Build a cover and dependency account with operational and transition owners, including dual running, handovers, fallback arrangements, and missing authority.",
+    "Rehearse ordinary and disrupted scenarios, then record demonstrated cover, gaps, exception decisions, and conditions for acceptance or escalation."
+  ],
+  "outputs": [
+    "A cutover service-cover matrix naming activities, capability, availability, backups, and unresolved gaps.",
+    "A rehearsed dependency board showing sequence, evidence, dual-running obligations, and failure consequences.",
+    "An exception and escalation plan with acceptance conditions, accountable owners, and retest requirements."
+  ],
+  "decision": "The cutover owner can accept the tested arrangements, require specific missing cover or evidence, retest a dependency, or escalate an unresolved condition to the authorised transition sponsor. The finding states what the rehearsal demonstrated and what remains assumed. It does not certify readiness for every scenario or change formal transition requirements.",
+  "clientContribution": [
+    "A cutover owner and service owners able to accept cover arrangements or escalate gaps.",
+    "The current window plan and verified continuity requirements, with relevant access, supplier, workforce, and technical dependencies.",
+    "People who would actually cover work and authorise exceptions during the window, including backup roles."
+  ],
+  "engagement": "Follow-through can support action closure and a further rehearsal of the same window. Wider service redesign, programme prioritisation, technical migration, and live cutover management need separate mandates. Specialist owners verify legal, contractual, workforce, data, and technical requirements; the review uses their confirmed constraints and retains their authority for the relevant decisions.",
+  "followOn": "Update the cover matrix when availability or a dependency changes and retest the affected scenario. After cutover, compare incidents, fallback use, and unplanned work with the rehearsal account so later windows inherit evidence rather than an untested template.",
+  "proof": {
+    "text": "We bring programme support and practical service change together around a defined delivery window. A cutover rehearsal follows the service cover, decisions, and dependencies that must work at that point, giving the sponsor an explicit account of gaps, exceptions, and escalation.",
+    "sourceUrls": [
+      "https://redquadrant.com/transformation-and-change/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this a portfolio capacity review?",
+      "answer": "No. It tests cover and decision dependencies for one named transition window. Use portfolio prioritisation when the decision concerns which change commitments can proceed across the wider programme."
+    },
+    {
+      "question": "Does a tabletop prove the live cutover is safe?",
+      "answer": "It reveals gaps and tests decisions in the selected scenarios. Responsible owners still need evidence of operational arrangements and specialist checks; a rehearsal cannot guarantee every live consequence."
+    },
+    {
+      "question": "Who supplies the continuity requirements?",
+      "answer": "The client's authorised service and transition owners, supported by relevant specialists. This review does not invent statutory requirements, prescribe an LGR timetable, or confer authority to change them."
+    }
+  ],
+  "relatedSlugs": [
+    "transformation-portfolio-prioritisation",
+    "lgr-safe-day-one-service-readiness",
+    "service-capacity-and-rota-review"
+  ]
+}

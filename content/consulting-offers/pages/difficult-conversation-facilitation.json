@@ -1,0 +1,62 @@
+{
+  "id": "g17",
+  "family": "governance",
+  "slug": "difficult-conversation-facilitation",
+  "canonicalPath": "/offers/difficult-conversation-facilitation/",
+  "h1": "Facilitate a difficult conversation that has a decision to make",
+  "title": "Difficult conversation facilitation | RedQuadrant",
+  "description": "Prepare and facilitate a consequential conversation between leaders or partners, preserving differences while clarifying the decision, commitments, and next steps.",
+  "audience": "Senior sponsors, board chairs, and partnership leads facing an avoided or repeatedly unproductive conversation",
+  "intent": "Commission independent preparation and facilitation for a specific conversation that affects a live decision.",
+  "trigger": "A necessary conversation is being avoided, repeated, or conducted indirectly, while the underlying decision and its consequences remain unresolved.",
+  "answer": "Difficult conversation facilitation gives participants a prepared setting to work on a consequential issue they haven't been able to address usefully together. We clarify the purpose and limits, hear different accounts before the meeting, and facilitate a conversation tied to a decision or workable next step. The first commission records agreements, disagreements, and responsibilities. It doesn't promise reconciliation or provide a formal mediation, investigation, grievance, or therapeutic service unless an appropriately qualified separate scope has been agreed.",
+  "symptoms": [
+    "People discuss the issue with third parties rather than with those able to change it.",
+    "Meetings repeat positions without examining the experiences or constraints behind them.",
+    "A vague agreement to improve relationships replaces the practical decision that prompted the concern."
+  ],
+  "initialWork": [
+    "Agree the issue, participants, decision purpose, sponsor, and boundaries that make facilitation appropriate.",
+    "Hold preparatory conversations to understand different accounts, readiness, risks, and any matter requiring another process.",
+    "Facilitate the discussion and check an agreed record of commitments, unresolved differences, and review arrangements."
+  ],
+  "outputs": [
+    "A conversation brief stating purpose, boundaries, participants, and the question to address.",
+    "A checked record of agreements, disagreement, responsibilities, and matters requiring another route.",
+    "A practical follow-through plan with named actions and a point to review consequences."
+  ],
+  "decision": "Participants can decide what they can commit to, what remains unresolved, and whether further work or a formal route is necessary. The sponsor can see whether the conversation has produced action rather than a temporary sense of relief. Where the issue is unsuitable for this form of facilitation, identifying that early is part of a useful initial assessment.",
+  "clientContribution": [
+    "A sponsor who can explain the practical consequence and respect the agreed process.",
+    "Participants willing to prepare and take responsibility for their own commitments.",
+    "Clear information-handling arrangements and access to formal advice or processes where needed."
+  ],
+  "engagement": "A full engagement can support a short sequence of conversations around connected decisions and help participants develop working practices they can use themselves. Scope should be reviewed if power, safety, formal allegations, or unwilling participation makes the original approach unsuitable. Independent facilitation needs credible boundaries; it cannot be used to force agreement or bypass an established process.",
+  "followOn": "Follow-on support can review agreed actions, facilitate a further decision when needed, and help participants practise clearer conversations in everyday work. A wider governance or role review may be appropriate if the recurring difficulty is produced by responsibilities and constraints rather than personal misunderstanding.",
+  "proof": {
+    "text": "We facilitate work where people hold different parts of a problem and disagree about what should happen. Preparation makes the decision and participants’ responsibilities clear, while the conversation gives those differences room to be examined and turned into a practical next step.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/",
+      "https://redquadrant.com/system-leadership/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can you make people agree?",
+      "answer": "No. Facilitation can make differences more understandable and decisions clearer, but commitments belong to participants. A record of genuine disagreement is preferable to an agreement nobody intends or has authority to honour."
+    },
+    {
+      "question": "Is this mediation?",
+      "answer": "This scope is facilitated decision work. If formal mediation is required, the purpose, qualifications, process, and information arrangements need to be established explicitly before the work starts."
+    },
+    {
+      "question": "What if the issue concerns misconduct?",
+      "answer": "That may require investigation or another formal process. Scoping should identify such matters and avoid treating a serious allegation as a relationship difficulty to be resolved informally."
+    }
+  ],
+  "relatedSlugs": [
+    "chair-chief-executive-working-agreement",
+    "contested-evidence-decision",
+    "executive-and-non-executive-role-review"
+  ]
+}

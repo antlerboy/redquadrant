@@ -1,0 +1,61 @@
+{
+  "id": "t22",
+  "family": "transformation",
+  "slug": "cross-service-handoff-redesign",
+  "canonicalPath": "/offers/cross-service-handoff-redesign/",
+  "h1": "Repair a handover between services",
+  "title": "Cross-service handover redesign | RedQuadrant",
+  "description": "Fix one handover where cases wait, return, or lose ownership. Agree information, acceptance, responsibilities, and escalation, then test the revised arrangement.",
+  "audience": "Managers of services whose interface creates delay, rejection, or repeated work",
+  "intent": "Commission a targeted repair to one service interface without buying a whole-pathway redesign.",
+  "trigger": "A recurring handover problem has been identified, but the sending and receiving teams disagree about what a complete case requires.",
+  "answer": "Repair one defined operational handover between teams or organisations. Follow cases that move smoothly and cases that are delayed, rejected, or returned. Establish what the receiving service needs, what the sending service can provide, and who owns the case while a question is resolved. The commission tests information, acceptance, ownership, and escalation in everyday work. Changing contract terms, commissioning requirements, or commercial responsibilities requires a separate commissioning decision with the authorised owners.",
+  "symptoms": [
+    "Teams keep separate waiting lists for the same case and disagree about which one counts.",
+    "A referral checklist grows while rejection and clarification continue.",
+    "People are asked to coordinate the handover themselves because no service owns the gap."
+  ],
+  "initialWork": [
+    "Choose one handover and compare an agreed sample of accepted, rejected, and delayed cases.",
+    "Work with both teams to define information, acceptance, ownership, and exception decisions.",
+    "Test the revised handover on a bounded set of cases and review delay, rework, workload, and service experience."
+  ],
+  "outputs": [
+    "A case-grounded account of why the handover fails or succeeds.",
+    "A tested interface agreement covering information, ownership, acceptance, and escalation.",
+    "A review and adoption brief showing evidence, unresolved exceptions, and responsibilities."
+  ],
+  "decision": "The two service owners can adopt the revised arrangement, change the underlying rules, or escalate a dependency they cannot resolve. The test should show whether the repair completes work sooner or simply relocates waiting. A new checklist is an output only if it helps staff make and communicate the necessary decisions.",
+  "clientContribution": [
+    "Accountable owners from both sides of the handover.",
+    "Practitioners and approved case evidence, including difficult or rejected examples.",
+    "Access to the information, professional, or commissioning owners whose rules shape acceptance."
+  ],
+  "engagement": "Wider implementation can extend the agreement, alter supporting information, and establish a joint review routine. If the test reveals several interdependent handovers or incompatible service purposes, a joined-up pathway redesign may be more appropriate. That wider remit should be agreed rather than hidden inside the original interface repair.",
+  "followOn": "Review exceptions and returns after adoption, including cases resolved through informal workarounds. Amend the agreement when the work changes, and retain a route for staff and service users to identify a new gap before it becomes another unowned queue.",
+  "proof": {
+    "text": "We follow work across team and organisational boundaries and clarify what each party needs from the other. A focused handover review brings the information, responsibilities, exceptions, and escalation into a single testable arrangement.",
+    "sourceUrls": [
+      "https://redquadrant.com/service-change/joined-up-service-redesign/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this just a referral form redesign?",
+      "answer": "The form may change, but the key decisions concern acceptance, information, ownership, and exceptions. A clearer form cannot repair incompatible service rules by itself."
+    },
+    {
+      "question": "Who owns the case while information is missing?",
+      "answer": "That must be an explicit decision of the participating service owners. The agreement should make the person's access and any risk visible during the gap."
+    },
+    {
+      "question": "When is a full pathway review needed?",
+      "answer": "When the interface cannot be repaired without changing several upstream or downstream decisions. The initial findings should show why the boundary needs to widen."
+    }
+  ],
+  "relatedSlugs": [
+    "joined-up-service-redesign",
+    "repeat-contact-reduction",
+    "systems-change"
+  ]
+}

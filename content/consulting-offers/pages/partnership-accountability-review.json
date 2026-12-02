@@ -1,0 +1,62 @@
+{
+  "id": "g07",
+  "family": "governance",
+  "slug": "partnership-accountability-review",
+  "canonicalPath": "/offers/partnership-accountability-review/",
+  "h1": "Check what happened after a partnership board decided",
+  "title": "Partnership decision follow-through review | RedQuadrant",
+  "description": "Trace recorded partnership decisions into assigned work, resources, and delivery across organisations. Identify commitments that stalled and the decisions needed next.",
+  "audience": "Partnership chairs, programme sponsors, and member organisations reviewing delivery of agreed decisions",
+  "intent": "Commission a sample-based review of whether recorded partnership decisions became assigned, resourced, and delivered commitments.",
+  "trigger": "Minutes show agreed actions, yet partners cannot demonstrate what changed in the work or explain why commitments remain open.",
+  "answer": "A partnership decision follow-through review starts after a board or partnership has recorded decisions. We trace a bounded sample into the work each organisation accepted, the resources it authorised, what was delivered, and the response to exceptions. The first commission produces a decision-to-delivery record and a corrective action brief. It tests follow-through rather than creating collective purpose or a new partnership mandate. It is a practical implementation review, not a formal audit opinion or a guarantee about all partnership activity.",
+  "symptoms": [
+    "The action log marks a decision complete when a paper was circulated, while the intended work remains undone.",
+    "An organisation accepted an action but never assigned a delivery owner or authorised the contribution.",
+    "A stalled commitment returns as a progress update without a decision to change, resource, or stop it."
+  ],
+  "initialWork": [
+    "Agree the period, decision sample, intended consequences, and evidence needed to trace each recorded commitment.",
+    "Follow sampled decisions through partner assignments, approvals, resources, delivery records, and accounts from the people doing the work.",
+    "Review exceptions with responsible partners and identify the specific decision, correction, or evidence needed for each unresolved commitment."
+  ],
+  "outputs": [
+    "A sampled decision-to-delivery trace distinguishing recorded agreement, authorised contribution, completed work, and demonstrated consequence.",
+    "An exception register showing where commitments lost an owner, resource, approval, information, or practical response.",
+    "A corrective decision brief with responsible authorities, evidence requirements, and a review point for unresolved commitments."
+  ],
+  "decision": "The partnership can decide which commitments need an owner, resource, revised scope, escalation, or a conscious decision to stop. It can distinguish work completed from activity reported and identify whether a marked-complete action produced the consequence originally intended. Findings are limited to the agreed sample; they do not establish that every partnership decision has or has not been implemented.",
+  "clientContribution": [
+    "A sponsor, recorded decisions, action log, and intended consequences for the sample.",
+    "Access to partner delivery owners and proportionate evidence of assignments, approvals, resources, work, and exceptions.",
+    "Participation from the authorities able to correct a stalled commitment or explain why it should change."
+  ],
+  "engagement": "A full engagement can help partners close selected exceptions and test a more reliable decision-to-delivery review routine over subsequent cycles. It may change how actions are accepted, assigned, evidenced, and returned for decision. If the findings reveal a missing partnership mandate, that becomes a separate system-leadership decision; the review should not duplicate that broader inquiry by default.",
+  "followOn": "Follow-on support can retest the unresolved commitments and sample newer decisions to see whether follow-through changed. The partnership keeps the trace and review questions for its own use. Formal financial, contractual, safety, or professional assurance remains separately commissioned where needed.",
+  "proof": {
+    "text": "We work with partnerships whose decisions depend on several organisations. Following a sample of recorded decisions into assignments, resources, and delivery shows which commitments became action, which remain conditional, and where a further decision is needed.",
+    "sourceUrls": [
+      "https://redquadrant.com/system-leadership/",
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "How does this differ from system leadership support?",
+      "answer": "System leadership helps partners work on a shared choice where authority and purpose need clarification. This purchase begins with decisions already recorded and traces whether organisations assigned, resourced, and delivered the commitments. A mandate gap may be referred into the existing broader offer."
+    },
+    {
+      "question": "Is an action marked complete enough evidence?",
+      "answer": "No. Compare the original commitment with the work done and its intended consequence, using proportionate records and delivery accounts. Sometimes completion was defined narrowly; record that rather than quietly changing the test after the event."
+    },
+    {
+      "question": "Does this provide an independent audit opinion?",
+      "answer": "No. It is a bounded practical implementation review with its sample and limits stated. Formal audit or specialist assurance needs a separate remit, appropriate independence, and qualified providers."
+    }
+  ],
+  "relatedSlugs": [
+    "joint-decision-protocol",
+    "partnership-resource-decision",
+    "decision-learning-review"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "c29",
+  "family": "commissioning",
+  "slug": "commissioned-programme-evaluation",
+  "canonicalPath": "/offers/commissioned-programme-evaluation/",
+  "h1": "Decide what the evidence supports before renewing a programme",
+  "title": "Programme renewal evidence and evaluability review | RedQuadrant",
+  "description": "Separate delivery activity, reported benefit, cost, and attributable effects before a programme renewal. Choose a proportionate evaluation or a narrower decision.",
+  "audience": "Commissioning sponsors, programme owners, and boards facing a renewal, extension, redesign, or stop decision.",
+  "intent": "Establish which renewal choices can be supported now and what further evaluation is worth commissioning.",
+  "trigger": "The renewal paper is due, and the available evidence describes activity or positive feedback without establishing what changed, for whom, or at what cost.",
+  "answer": "Make the decision date part of the evaluation question. This initial review examines the programme’s intended mechanism, delivery, cost, and available outcomes, then distinguishes what is known from what a further study could reasonably establish. The sponsor receives an evidence account and a method brief sized to the decision. If a credible impact estimate cannot be produced before renewal, the review says so and identifies narrower choices, such as a conditional extension with a better evidence design.",
+  "symptoms": [
+    "Participation or satisfaction is being reported as a demonstrated service outcome.",
+    "The programme changed during delivery, but the evaluation still tests its original assumptions.",
+    "A large evaluation is being requested without deciding which finding would change the renewal choice."
+  ],
+  "initialWork": [
+    "Agree the renewal choices, deadline, audiences, and degree of independence. Disclose any RedQuadrant role in designing or delivering the programme before agreeing the evaluator’s role.",
+    "Review the intended causal account, delivery records, participation and exclusion, costs, outcomes, and alternative explanations. Establish data quality, permissions, and what a baseline or comparison could support.",
+    "Produce an evaluability judgement and options for proportionate inquiry. State the time and evidence each option needs, which conclusions would remain uncertain, and how findings would enter the decision."
+  ],
+  "outputs": [
+    "An evidence map separating observed delivery, participant accounts, outcomes, and causal claims, with source limitations.",
+    "A decision-focused evaluability account: questions answerable now, questions requiring further inquiry, and claims the evidence cannot support.",
+    "An evaluation or monitoring brief with method, independence, access, milestones, intended use, and review responsibilities."
+  ],
+  "decision": "The sponsor chooses whether to commission an evaluation, obtain a narrower piece of evidence, or make a bounded renewal decision with explicit uncertainty. The review is complete when the choices and evidence requirements are clear, not when a favourable impact figure has been produced.",
+  "clientContribution": [
+    "State the renewal options, decision date, intended users, and required evaluator independence; disclose any previous delivery relationship.",
+    "Provide the commissioning purpose, delivery and cost records, existing studies, data owners, and access constraints.",
+    "Arrange the required procurement, information-governance, ethics, and specialist methodological input for any subsequent evaluation."
+  ],
+  "engagement": "A full evaluation follows only after method, independence, data access, and delivery capability have been agreed. It can investigate implementation, outcomes, value for money, and competing explanations as appropriate. An interested learning review must not be presented as independent assurance. Specialist research methods or large-scale data collection require suitable practitioners and explicit scope.",
+  "followOn": "Use the evidence brief to commission the appropriate evaluator, which need not be RedQuadrant. Where the main weakness is routine programme information, improve the monitoring and decision process rather than buying an impact study the data cannot sustain.",
+  "proof": {
+    "text": "We separate delivery activity, participant accounts, outcomes, and causal claims before recommending further evaluation. The Magenta Book guides the choice of questions, methods, and evidence. That helps the sponsor decide what can be learned before renewal and which remaining uncertainty needs a different decision or a longer study.",
+    "sourceUrls": [
+      "https://www.gov.uk/government/publications/the-magenta-book/magenta-book-central-government-guidance-on-evaluation-html",
+      "https://redquadrant.com/practice-evidence/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can you evaluate a programme you helped deliver?",
+      "answer": "Any previous role must be disclosed. A learning review may be useful, but the sponsor must decide what independence the renewal requires. Where separation is needed, use an independent evaluator and make the delivery evidence available appropriately."
+    },
+    {
+      "question": "Can the review rescue a missing baseline?",
+      "answer": "It can establish what can be recovered and whether another comparison or method is credible. It cannot turn recollection into observed baseline data. The findings must preserve that limitation."
+    },
+    {
+      "question": "What if the board needs an answer before a full evaluation is possible?",
+      "answer": "Set out the evidence available, the consequences of acting under uncertainty, and any conditions for a limited extension or further test. The board owns that decision. Do not compress a research timetable into a certainty the evidence cannot provide."
+    }
+  ],
+  "relatedSlugs": [
+    "evaluation-design-and-baseline",
+    "service-decommissioning-transition-review",
+    "public-value-options-review"
+  ]
+}

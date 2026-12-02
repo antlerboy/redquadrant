@@ -1,0 +1,62 @@
+{
+  "id": "c27",
+  "family": "commissioning",
+  "slug": "public-value-options-review",
+  "canonicalPath": "/offers/public-value-options-review/",
+  "h1": "Compare service options through public value and whole cost",
+  "title": "Public value options review | RedQuadrant",
+  "description": "Compare a defined set of service options through outcomes, access, whole cost, and delivery conditions. Give decision-makers a reasoned choice with uncertainties visible.",
+  "audience": "Public-service directors, commissioning sponsors, and decision-making boards",
+  "intent": "Choose between competing service options when cost and public value can't be reduced to one measure",
+  "trigger": "A decision paper presents financial totals but leaves material effects on people or other organisations unexplored.",
+  "answer": "Compare a defined set of service options against the purpose of the decision and the people affected. The initial commission tests what each option would change, which costs it includes, and what conditions are needed for delivery. It brings outcomes, access, resources, and uncertainty into a single reasoned comparison without pretending that every consequence has a reliable price. The result is a decision paper that shows the judgement required and the evidence that could change it.",
+  "symptoms": [
+    "Options use different baselines or omit costs outside one budget.",
+    "A preferred option depends on benefits whose mechanism is unclear.",
+    "Decision-makers receive separate financial and engagement papers that don't answer the same question."
+  ],
+  "initialWork": [
+    "Agree one service decision, the credible option set, and the criteria that matter.",
+    "Check evidence and assumptions for each option, including displaced work and access effects.",
+    "Test the comparison with finance, service, and affected-person perspectives before drafting the decision note."
+  ],
+  "outputs": [
+    "Common-baseline service options comparison",
+    "Whole-cost, consequence, and uncertainty register",
+    "Public-value decision paper with conditions"
+  ],
+  "decision": "The authorised sponsor can choose an option, narrow the field, or seek evidence on an uncertainty that could alter the choice. The paper makes trade-offs explicit and distinguishes evidence from preference. It records conditions for proceeding, consequences that remain difficult to judge, and who must own those questions during implementation.",
+  "clientContribution": [
+    "A clear decision owner and the service options under consideration",
+    "Existing financial, operational, and experience evidence",
+    "Access to people able to challenge assumptions from different positions"
+  ],
+  "engagement": "A further engagement can develop the selected option into a workable delivery plan or test an unresolved assumption before full commitment. It should retain the decision criteria and compare emerging evidence against them. Formal business-case standards, specialist economic appraisal, and approval processes need explicit agreement with the relevant client advisers and decision-makers.",
+  "followOn": "Return to the decision record after implementation and compare actual consequences with the assumptions. Check costs and benefits outside the sponsoring budget, and record what changed in the judgement. Use that learning to improve the next options decision.",
+  "proof": {
+    "text": "We compare service options through costs, consequences, and the different things people value. The work makes assumptions and disagreements visible, giving the decision-maker a practical account of the trade-offs instead of forcing unlike benefits into one unsupported score.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/commissioning-and-public-value/",
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will every public benefit be given a monetary value?",
+      "answer": "Only where a defensible method and evidence make that useful. Some consequences need a clear description, distributional evidence, or explicit judgement. An unsupported monetary figure can make a comparison less trustworthy while appearing to make it more complete."
+    },
+    {
+      "question": "Can this challenge a preferred option?",
+      "answer": "Yes, if the sponsor genuinely permits the choice to be examined. Agree that boundary at the start. Where the option is already fixed, the commission should instead test its conditions and consequences, rather than present a closed decision as an open appraisal."
+    },
+    {
+      "question": "Is this the same as the initial commissioning review?",
+      "answer": "This purchase starts with a defined option set and produces a comparative decision paper. The broader starting-point review establishes which question or commission is needed. Choose the option review when the problem is making a reasoned choice between actual alternatives."
+    }
+  ],
+  "relatedSlugs": [
+    "insourcing-outsourcing-options-review",
+    "evaluation-design-and-baseline",
+    "neighbourhood-investment-priorities"
+  ]
+}

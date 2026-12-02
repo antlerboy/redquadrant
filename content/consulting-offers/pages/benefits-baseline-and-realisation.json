@@ -1,0 +1,63 @@
+{
+  "id": "t20",
+  "family": "transformation",
+  "slug": "benefits-baseline-and-realisation",
+  "canonicalPath": "/offers/benefits-baseline-and-realisation/",
+  "h1": "Agree what counts as a programme benefit",
+  "title": "Benefits baseline and acceptance review | RedQuadrant",
+  "description": "Give one programme usable baselines and benefit acceptance rules. Separate service improvement, capacity, expenditure, and displaced cost before reporting delivery.",
+  "audience": "Programme sponsors and service and finance leads who must accept benefit claims, explain variances, and decide whether a change should continue.",
+  "intent": "Agree the operational and financial evidence required to accept, revise, or withdraw the material benefit claims of one programme.",
+  "trigger": "The programme reports benefits, but service and finance owners cannot reconcile their definitions, starting position, or effect on expenditure.",
+  "answer": "Make each material benefit claim something a named service and finance owner can test. Trace the claim to the change, establish the best available starting account, and agree the evidence and conditions needed to accept it. Separate service outcomes, usable capacity, expenditure, and work moved elsewhere. This commission produces a benefits register and review rules for one programme. It does not turn a reconstructed baseline into observed data or establish causation simply because performance improved after a change.",
+  "symptoms": [
+    "Several projects claim the same improvement, or responsibility moves between service and programme reports.",
+    "A benefit uses a new measure that cannot be compared with the starting position.",
+    "Time saved on one task is reported as a cash saving while checking, transition, and downstream work remain uncounted."
+  ],
+  "initialWork": [
+    "Select the material claims for one programme and trace definitions, ownership, expected timing, and the change supposed to produce each result.",
+    "Check baseline sources, comparability, whole costs, dependencies, double counting, and alternative explanations with service and finance owners. Label reconstructed or missing evidence.",
+    "Agree acceptance rules, collection responsibility, review points, and action when a claim is adverse, inconclusive, or unsupported. Test those rules on the available evidence."
+  ],
+  "outputs": [
+    "A benefits register recording definitions, owners, baseline sources, expected timing, comparability, and evidence limits.",
+    "A benefits chain separating service effects, capacity, expenditure, transition costs, displacement, dependencies, and duplicate claims.",
+    "An acceptance and review account stating which claims are evidenced, conditional, withdrawn, or not yet testable and what decision follows."
+  ],
+  "decision": "The sponsor and finance lead decide what may be reported as delivered, what remains a hypothesis, and what should be removed or investigated. They agree the action needed where the expected benefit has not appeared. This is operational and financial acceptance of programme claims; a separate evaluation may be needed to determine causal impact or wider value.",
+  "clientContribution": [
+    "Bring the sponsor and service and finance owners able to agree definitions, financial treatment, and acceptance authority.",
+    "Provide the business case, source measures, cost assumptions, previous baseline material, and related programmes that might claim the same benefit.",
+    "Identify who will collect, challenge, and use the evidence after the review and who can change the programme when assumptions fail."
+  ],
+  "engagement": "Further work can establish the agreed collection and review routine, support initial benefit decisions, and revise the programme when evidence challenges its assumptions. Independent evaluation, formal audit, specialist financial assurance, or causal research needs a separately agreed remit and appropriate independence. Reporting should preserve uncertainty and adverse effects as carefully as favourable findings.",
+  "followOn": "Review claims when effects should be observable and after transition costs settle. Keep source definitions and decisions so new staff can reproduce the account. Reconsider the baseline or acceptance rules when the service context changes, and withdraw comparisons that no longer support the conclusion.",
+  "proof": {
+    "text": "We work with service and finance owners to define benefits, check baselines, and agree what evidence would justify accepting a claim. The Magenta Book guides evaluation choices; the NAO’s 2025 report sets out the wider financial and service pressures. Programme reporting still needs its own traceable evidence and treatment of costs.",
+    "sourceUrls": [
+      "https://redquadrant.com/transformation-and-change/",
+      "https://www.gov.uk/government/publications/the-magenta-book/magenta-book-central-government-guidance-on-evaluation-html",
+      "https://www.nao.org.uk/reports/local-government-financial-sustainability-2025/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can we create a baseline after a change?",
+      "answer": "Sometimes historical records provide a useful starting account. Label reconstruction and limitations clearly; do not invent a precise baseline where evidence is absent."
+    },
+    {
+      "question": "Must every benefit have a monetary value?",
+      "answer": "No. Define the service outcome and its evidence directly where monetisation would obscure the decision. Financial claims still need an agreed basis and finance ownership."
+    },
+    {
+      "question": "Does this prove the programme caused an improvement?",
+      "answer": "Not automatically. Define the strength of evidence needed and consider other influences. A separate evaluation design may be needed for a causal question."
+    }
+  ],
+  "relatedSlugs": [
+    "service-business-case-challenge",
+    "transformation-portfolio-prioritisation",
+    "evaluation-design-and-baseline"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "t06",
+  "family": "transformation",
+  "slug": "ai-enabled-service-change",
+  "canonicalPath": "/service-change/ai-enabled-service-change/",
+  "h1": "Make the service decision before buying an AI pilot",
+  "title": "AI service proposal: go, revise, or stop | RedQuadrant",
+  "description": "Assess one AI service proposal against real work, human control, whole cost, and alternatives. Agree a bounded pilot decision and the assurance it still needs.",
+  "audience": "Public service owners and digital sponsors with one AI use case, a vendor proposal, or an existing pilot that lacks a clear service decision.",
+  "intent": "Choose whether to proceed with one bounded AI test, revise the proposal, or stop it.",
+  "trigger": "A demonstration is persuasive, but the owner cannot explain who will check errors, handle exceptions, or keep the service working when the tool fails.",
+  "answer": "Follow a whole service case, including the work the demonstration leaves out. This assessment compares one AI use with the current service and credible non-AI alternatives. It tests the human role, consequences of error, data readiness, accessibility, checking workload, and the route back to a working service. The buyer receives a pilot decision brief, not a technology endorsement. A pilot only proceeds after the responsible service, data, security, and other assurance owners have approved what falls within their remit.",
+  "symptoms": [
+    "The benefit is expressed as generated output or time per task, while checking and recovery work are omitted.",
+    "The proposed human check depends on knowledge or time staff do not have.",
+    "No one has defined unacceptable errors, affected groups, a fallback, or a reason to stop."
+  ],
+  "initialWork": [
+    "Specify one use case, the decision it supports, the people affected, and the current whole workflow. Compare the proposal with a simpler rule, better information, conventional automation, or leaving the work unchanged.",
+    "Walk through normal, difficult, and failed cases with practitioners and service, data, technology, commercial, and assurance owners. Identify who can detect errors, who can act, and what happens when the system is unavailable.",
+    "Design a bounded test with an appropriate baseline, representative cases, whole-cost measures, human controls, review and stop conditions, and unresolved approvals. Establish the evidence needed for a subsequent implementation decision."
+  ],
+  "outputs": [
+    "A service and data-readiness account, including the work required to check, correct, and recover from AI outputs.",
+    "An options comparison with human responsibilities, affected groups, access requirements, and unresolved specialist assurance.",
+    "A go, revise, or stop brief and pilot test design covering benefit, error, exclusion, whole cost, fallback, and decision ownership."
+  ],
+  "decision": "The accountable service sponsor chooses whether there is a worthwhile and governable test. A positive decision is conditional on identified approvals and capability; a useful result may be to reject AI or repair the existing workflow first.",
+  "clientContribution": [
+    "Bring the service owner, practitioners, vendor proposal and contract assumptions, and current workflow evidence. State the decision date and who can authorise a pilot.",
+    "Identify relevant data, technology, commercial, security, and other assurance owners early; assign their responsibilities explicitly.",
+    "Use synthetic or appropriately controlled cases. Keep personal data and supplier-confidential material out of the initial enquiry."
+  ],
+  "engagement": "A subsequent test needs agreed technical delivery, assurance, access, and operational support. Software, licences, security testing, specialist legal or data advice, and implementation are separate responsibilities unless expressly included. Measure actual checking and recovery work during the pilot; an assumed saving is not a realised benefit.",
+  "followOn": "Proceed to a limited pilot only when its conditions are met. If the main problem is unclear judgement or a broken handover, commission that service change instead. Where the organisation needs staff capability, scope learning around the live decision rather than buying a generic AI course.",
+  "proof": {
+    "text": "On SAVVI, we supported implementation and coached teams working with data across agencies. The published programme record describes that role alongside council-led work. The government AI Playbook’s principles on human control, lifecycle management, and assurance provide practical checks for an AI service proposal.",
+    "sourceUrls": [
+      "https://redquadrant.com/practice-evidence/savvi-learning-about-scale/",
+      "https://www.gov.uk/government/publications/ai-playbook-for-the-uk-government/artificial-intelligence-playbook-for-the-uk-government-html"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can you assess a proposal from a supplier already under contract?",
+      "answer": "Yes, subject to access and a scoped commission. Examine the whole workflow, promised benefit, operating costs, controls, and contract assumptions. The client’s commercial and legal owners decide what changes are permitted."
+    },
+    {
+      "question": "Does a human in the loop make the use safe?",
+      "answer": "Only if that person has the knowledge, information, authority, and time to identify a consequential error and act. The assessment tests the actual checking and escalation work instead of treating a role label as a control."
+    },
+    {
+      "question": "Is this AI, security, or legal certification?",
+      "answer": "No. It defines the service decision and the evidence and specialist approvals required. Appropriately qualified owners must undertake technical, security, legal, and data assurance within their remits."
+    }
+  ],
+  "relatedSlugs": [
+    "public-service-process-automation-review",
+    "service-business-case-challenge",
+    "digital-channel-exclusion-review"
+  ]
+}

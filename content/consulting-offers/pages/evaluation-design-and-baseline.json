@@ -1,0 +1,62 @@
+{
+  "id": "c28",
+  "family": "commissioning",
+  "slug": "evaluation-design-and-baseline",
+  "canonicalPath": "/offers/evaluation-design-and-baseline/",
+  "h1": "Design an evaluation before the programme starts",
+  "title": "Evaluation design and baseline | RedQuadrant",
+  "description": "Define the decisions an evaluation must inform. Build proportionate questions, baseline evidence, and responsibilities before a service programme begins.",
+  "audience": "Programme sponsors, commissioners, and service-change leads",
+  "intent": "Choose a proportionate evaluation design and baseline for one proposed programme",
+  "trigger": "A programme is ready to start, but nobody has agreed what evidence will support its continuation or expansion.",
+  "answer": "Design the evaluation around one programme and the decisions it must inform. Clarify what the change is expected to do, what else could explain an observed result, and which evidence can realistically be gathered before and during delivery. The first commission produces a proportionate evaluation and baseline brief with responsibilities attached. It avoids promising that every useful change can be isolated experimentally, while preventing a later success claim from resting only on attendance, activity, or a favourable closing workshop.",
+  "symptoms": [
+    "The programme has targets but no usable starting picture.",
+    "Different stakeholders mean different things by a successful outcome.",
+    "Evaluation is budgeted for the end, when relevant evidence may no longer be recoverable."
+  ],
+  "initialWork": [
+    "Agree one programme boundary and the funding or delivery decisions the evaluation will inform.",
+    "Test the proposed change mechanism, available baseline, and alternative explanations with stakeholders.",
+    "Specify proportionate evidence, collection responsibilities, and a practical review timetable for client agreement."
+  ],
+  "outputs": [
+    "Evaluation questions and change-mechanism map",
+    "Baseline and evidence collection specification",
+    "Evaluation scope, responsibilities, and decision plan"
+  ],
+  "decision": "The sponsor can approve an evaluation design, commission specialist methods where needed, or revise the programme's evidence expectations. The brief identifies which questions can be answered credibly and which will remain uncertain. It makes the collection burden and access requirements visible before the programme commits to a result it can't later demonstrate.",
+  "clientContribution": [
+    "Programme design, intended outcomes, and forthcoming decisions",
+    "Access to existing data definitions and evidence owners",
+    "Delivery, finance, and participant perspectives on practical collection"
+  ],
+  "engagement": "A full evaluation is a separate phase with its own scope, methods, access, and independence arrangements. It may follow implementation, test competing accounts, and combine quantitative and qualitative evidence where appropriate. Specialist research methods, ethical review, and formal independent assurance should be agreed explicitly rather than implied by an initial evaluation-design commission. Benefits baselining assigns what delivery teams will own and realise; this commission determines evaluation questions, method, and the strength of inference.",
+  "followOn": "Check the design early in delivery to see whether the baseline and collection arrangements work. Amend them transparently where necessary, preserving what changed and why. Avoid silently changing the success question after the programme's results become visible.",
+  "proof": {
+    "text": "We distinguish participant accounts, observed delivery, outcomes, and causal claims. Our evidence-from-practice records show why that distinction matters, including where follow-up is missing. An evaluation brief starts by agreeing the decision it must inform, what can be observed, and which conclusions the proposed evidence could sustain.",
+    "sourceUrls": [
+      "https://redquadrant.com/practice-evidence/",
+      "https://redquadrant.com/service-change/learning-and-capability-partner/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can an evaluation be useful without a control group?",
+      "answer": "It can, if the questions, methods, and limits are explicit. The design should consider alternative explanations and avoid making stronger causal claims than the evidence permits. Where specialist experimental or statistical methods are required, confirm the expertise and scope before commissioning."
+    },
+    {
+      "question": "What if the programme has already begun?",
+      "answer": "Establish which baseline evidence still exists and what can be recovered without inventing a starting position. The resulting design may answer a narrower question. State that limit and improve evidence collection for the remaining delivery period."
+    },
+    {
+      "question": "Who collects the evidence?",
+      "answer": "The design should assign that responsibility for each source, including access and quality checks. Collection can be shared between delivery teams, the client, and an evaluator, but the burden and any independence implications need to be understood before approval."
+    }
+  ],
+  "relatedSlugs": [
+    "commissioned-programme-evaluation",
+    "adult-social-care-prevention-investment",
+    "public-value-options-review"
+  ]
+}

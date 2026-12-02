@@ -1,0 +1,61 @@
+{
+  "id": "t24",
+  "family": "transformation",
+  "slug": "service-measures-and-management-routines",
+  "canonicalPath": "/offers/service-measures-and-management-routines/",
+  "h1": "Use service measures to make better daily decisions",
+  "title": "Service measures and management routines | RedQuadrant",
+  "description": "Review one service's measures and management routines. Connect demand, work, outcomes, and exceptions to decisions staff and managers can actually take.",
+  "audience": "Operational leaders with extensive reporting but weak control of service work",
+  "intent": "Choose a practical set of measures and review routines for running one service.",
+  "trigger": "Managers receive many indicators but still discover service problems through complaints, escalations, or staff workarounds.",
+  "answer": "Review the information and routines used to run one service. Start with the decisions staff and managers need to make, then examine whether existing measures help them understand demand, completion, workload, and exceptions. The commission designs a small, usable review routine and tests it in ordinary work. It should make it easier to act on a developing problem and challenge a misleading target, without creating another dashboard that nobody has authority to use.",
+  "symptoms": [
+    "A target is met while cases accumulate beyond the measured stage.",
+    "Staff maintain private lists because the official report does not help allocate or finish work.",
+    "Review meetings repeat performance figures without deciding what should change or who can act."
+  ],
+  "initialWork": [
+    "Agree one service and identify the recurring operational decisions and escalation needs.",
+    "Trace the definitions and practical use of existing measures, including gaps, gaming, and work outside the recorded system.",
+    "Test a revised review routine with a limited measure set, decision owners, and a clear route for exceptions."
+  ],
+  "outputs": [
+    "A measure-definition account linking each retained measure to a decision.",
+    "A tested service-review routine with roles, evidence, and escalation arrangements.",
+    "A list of measures to stop, repair, or add, with collection effort and limitations visible."
+  ],
+  "decision": "The service owner can adopt the routine, change a target, repair a definition, or remove reporting that does not support a useful decision. The review should expose where managers lack authority to respond to the information, since a better measure cannot by itself resolve a resource, policy, or cross-service constraint.",
+  "clientContribution": [
+    "Operational managers and practitioners who use or produce the current information.",
+    "Current reports, definitions, meeting routines, and a bounded sample of underlying records.",
+    "Authority to test the revised routine and escalate decisions beyond the service."
+  ],
+  "engagement": "Implementation can establish the routine, improve necessary data, and coach managers in using it. A reporting platform may support the arrangement but should follow the decision needs. Wider data engineering, technical dashboard development, or independent performance assurance needs a separately agreed remit.",
+  "followOn": "Review whether the new routine changes decisions and detects problems earlier in the work. Remove measures that add effort without use, check definitions against real cases, and revisit escalation when the same unresolved constraint repeatedly returns to the meeting.",
+  "proof": {
+    "text": "We connect service review with operational improvement and benefits realisation. Measures become useful when the people running the service can relate them to actual work, interpret variation, and decide what to investigate or change.",
+    "sourceUrls": [
+      "https://redquadrant.com/transformation-and-change/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "How many indicators should a service have?",
+      "answer": "Enough to support its decisions and understand important consequences. There is no useful universal number; collection effort and the ability to act both matter."
+    },
+    {
+      "question": "Do we need a new dashboard?",
+      "answer": "Not necessarily. Test the review decisions and definitions first. Existing information may be sufficient, or the test may reveal a small specific data requirement."
+    },
+    {
+      "question": "Can we remove corporate targets?",
+      "answer": "The service may not have that authority. Document the effect of a target and take a clear proposal to its owner while agreeing what the service can change locally."
+    }
+  ],
+  "relatedSlugs": [
+    "service-queue-and-backlog-review",
+    "benefits-baseline-and-realisation",
+    "policy-to-frontline-implementation-review"
+  ]
+}

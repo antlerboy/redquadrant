@@ -1,0 +1,61 @@
+{
+  "id": "t21",
+  "family": "transformation",
+  "slug": "council-operating-model-design",
+  "canonicalPath": "/organisation-design/",
+  "h1": "Design an operating model around the work",
+  "title": "Council operating model design | RedQuadrant",
+  "description": "Test an operating model for a defined council service or function. Connect purpose, decisions, work, capability, information, and resources before redrawing teams.",
+  "audience": "Council leaders changing how a service or function operates",
+  "intent": "Choose an operating arrangement that resolves a defined service problem before approving structure.",
+  "trigger": "A proposed organisation chart is moving towards approval while the work, decisions, and service interfaces remain unclear.",
+  "answer": "Design an operating arrangement for one defined service or function. Start with what it must achieve and how the work is done, then connect decisions, capability, information, resources, and management routines. Compare structural and non-structural options and test the difficult interfaces. The commission gives the sponsor an operating model that can be explained through real work, with a basis for deciding whether a new structure is needed and what implementation would involve.",
+  "symptoms": [
+    "A new structure changes reporting lines but leaves unresolved decisions and duplicate work intact.",
+    "The model assumes shared support without agreement about priorities or service expectations.",
+    "Roles are described in broad terms that do not explain who decides an exceptional case."
+  ],
+  "initialWork": [
+    "Agree a service or function boundary and the problem the operating model must resolve.",
+    "Trace representative work and decisions through capability, information, resource, and external dependencies.",
+    "Compare operating options through realistic scenarios, including exceptions, competing priorities, and service disruption."
+  ],
+  "outputs": [
+    "An operating model connecting purpose, work, decisions, capability, and information.",
+    "An options and scenario account showing trade-offs and unresolved interfaces.",
+    "A transition decision brief with sequencing, resource requirements, and tests before wider adoption."
+  ],
+  "decision": "The sponsor can choose an operating arrangement and see why each structural or process change is required. The brief distinguishes design choices from assumptions needing further evidence and identifies where a smaller change would resolve the problem. It also makes clear what cannot safely change until a dependency or specialist decision is resolved.",
+  "clientContribution": [
+    "A sponsor able to state the purpose and make design trade-offs.",
+    "Practitioners, managers, partners, and users who can test how the model would work.",
+    "Current service, role, process, information, and resource evidence, including known design constraints."
+  ],
+  "engagement": "Implementation can test the selected arrangements, develop roles and management routines, and sequence the transition. Formal workforce, legal, technology, and procurement decisions require their respective owners and established processes. A full engagement should preserve service continuity and allow the design to change when practical tests reveal a weakness.",
+  "followOn": "Review the model through actual decisions and service cases after introduction. Compare work and outcomes with the design assumptions, especially at interfaces. Adapt the arrangements before treating the organisation chart as evidence that the new way of operating has been established.",
+  "proof": {
+    "text": "We review how a service works before recommending an organisational arrangement. Following demand, decisions, information, and practical dependencies helps people choose roles and operating routines that address the service problem, then test the design before wider adoption.",
+    "sourceUrls": [
+      "https://redquadrant.com/transformation-and-change/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Does an operating model require a restructure?",
+      "answer": "No. Decisions, work allocation, information, or management routines may need to change without moving reporting lines. Test the cause before choosing a structural response."
+    },
+    {
+      "question": "Can we design a whole council at once?",
+      "answer": "A wider remit needs explicit scope and evidence. This first commission is bounded to a service or function with its important interfaces visible."
+    },
+    {
+      "question": "Will the model include detailed job descriptions?",
+      "answer": "Only if expressly scoped. Initial design establishes the work and responsibilities; workforce specialists then support formal role and employment arrangements."
+    }
+  ],
+  "relatedSlugs": [
+    "council-operating-model-design",
+    "cross-service-handoff-redesign",
+    "change-impact-and-workforce-transition"
+  ]
+}

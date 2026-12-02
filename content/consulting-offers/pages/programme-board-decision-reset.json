@@ -1,0 +1,61 @@
+{
+  "id": "g27",
+  "family": "governance",
+  "slug": "programme-board-decision-reset",
+  "canonicalPath": "/offers/programme-board-decision-reset/",
+  "h1": "Turn a programme board from updates to decisions",
+  "title": "Programme board decision reset | RedQuadrant",
+  "description": "Review the decisions a programme board must make, test its authority and information, and redesign one meeting cycle around commitments and exceptions.",
+  "audience": "Senior responsible owners, programme board chairs, and programme directors",
+  "intent": "Commission a practical reset of the decision function of one existing programme board.",
+  "trigger": "The programme board receives regular updates but cannot resolve cross-workstream choices, resource conflicts, or exceptions that threaten delivery.",
+  "answer": "A programme board decision reset examines what the board must authorise or resolve and whether its membership, information, and meeting arrangements let it do so. We use a recent cycle and selected unresolved decisions to design a practical alternative. The first commission produces a decision-focused agenda, clear asks, and an escalation route for matters outside the board's authority. It addresses governance of the programme; it isn't a full delivery recovery, benefits audit, or replacement for programme management.",
+  "symptoms": [
+    "Workstreams report progress while a shared resource conflict remains unresolved.",
+    "The board asks for another update instead of deciding a clear exception.",
+    "Attendees cannot commit the organisations or resources the programme depends on."
+  ],
+  "initialWork": [
+    "Identify the programme decisions the board owns and select recent examples that stalled or produced ambiguous commitments.",
+    "Review membership, authority, papers, agenda, records, and escalation with the sponsor and programme team.",
+    "Redesign and rehearse one meeting cycle, making the decision, evidence, recommendation, and authorising role explicit."
+  ],
+  "outputs": [
+    "A decision and authority map for the programme board and its escalation routes.",
+    "A worked meeting agenda and example papers centred on decisions, exceptions, and commitments.",
+    "A trial-cycle review plan examining action, decision clarity, and unresolved constraints."
+  ],
+  "decision": "The sponsor can decide whether the board has the right mandate and members, which papers and agenda items need to change, and which issues belong elsewhere. The programme team can see what it must prepare for a useful decision. The reset should also expose constraints the board cannot solve, rather than creating an impression that a better meeting guarantees delivery.",
+  "clientContribution": [
+    "The sponsor, board chair, programme manager, and representatives who hold relevant authority.",
+    "Recent papers, minutes, decision records, programme commitments, and unresolved exceptions.",
+    "Permission to trial practical changes and a clear route for approving mandate or membership amendments."
+  ],
+  "engagement": "A full engagement can support several cycles, improve decision preparation across workstreams, and connect board decisions to delivery follow-through. If the inquiry reveals a wider recovery problem, that needs a separately scoped programme diagnostic or delivery commission. Formal assurance, technical approval, and specialist benefits analysis should retain their proper roles rather than be folded into meeting facilitation by implication.",
+  "followOn": "Follow-on support can observe a trial meeting, review whether decisions changed the work, and help the programme team maintain the new arrangements. A targeted role or delegation review may be useful if the same authority gap continues to prevent action.",
+  "proof": {
+    "text": "We help boards make their decision role explicit. A programme-board reset connects the agenda, information, authority, and follow-through to the choices only that board can resolve, while keeping routine updates from displacing the work it needs to do.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will you take over the programme board?",
+      "answer": "The client retains chairing and decision authority unless a separate explicit role is agreed. This commission helps the board and programme team improve their own arrangements."
+    },
+    {
+      "question": "Can this fix a programme already in trouble?",
+      "answer": "It can resolve a governance problem or identify a wider need. Delivery recovery may require work on scope, resources, dependencies, service design, or technical issues beyond the board reset."
+    },
+    {
+      "question": "Should we remove progress updates?",
+      "answer": "Keep information needed to understand the situation and decide. The test is its use, not a blanket ban on reporting; routine updates can often be handled differently from consequential exceptions."
+    }
+  ],
+  "relatedSlugs": [
+    "delegated-authority-review",
+    "board-information-review",
+    "partnership-resource-decision"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "t19",
+  "family": "transformation",
+  "slug": "stalled-change-programme-recovery",
+  "canonicalPath": "/offers/stalled-change-programme-recovery/",
+  "h1": "Recover a change programme that has lost traction",
+  "title": "Stalled change programme recovery | RedQuadrant",
+  "description": "Review one stalled programme, test its remaining purpose and delivery conditions, and agree whether to recover, reshape, or stop it with accountable owners.",
+  "audience": "Programme sponsors facing repeated slippage, unresolved decisions, or weak adoption",
+  "intent": "Decide whether a stalled programme remains viable and what recovery would require.",
+  "trigger": "The programme has been replanned several times without changing the conditions that caused it to stall.",
+  "answer": "Review one programme from its current position, including what remains worth achieving. Compare delivery evidence with the original assumptions and examine decisions, dependencies, service participation, and adoption. The commission distinguishes a recoverable delivery problem from a programme whose purpose or conditions have changed. The sponsor receives a realistic choice: recover a bounded set of outcomes, reshape the programme, or stop it while protecting necessary work and learning.",
+  "symptoms": [
+    "Milestones move while the same unresolved decisions remain on the risk log.",
+    "Outputs are delivered but operational teams cannot or do not use them.",
+    "The recovery plan adds reporting without changing resources, authority, or dependencies."
+  ],
+  "initialWork": [
+    "Agree the remaining outcomes and review a bounded set of delivery evidence, decisions, and dependencies.",
+    "Compare the sponsor, delivery team, operational users, and key partners' accounts of what prevents progress.",
+    "Develop recovery, reshape, and stop options with the practical conditions and consequences of each."
+  ],
+  "outputs": [
+    "A current-state account distinguishing completed work, usable outputs, and unresolved outcomes.",
+    "A recovery-options brief with constraints, costs to complete, and adoption conditions.",
+    "A reset mandate or orderly closure brief with decision owners and immediate actions."
+  ],
+  "decision": "The sponsor can decide whether the remaining outcome justifies further effort and what must change before recommitting. A recovery decision should specify the authority, resource, and operational participation required. A stop decision should preserve services, meet existing obligations through the appropriate owners, and retain useful outputs rather than simply close the report.",
+  "clientContribution": [
+    "A sponsor willing to reconsider the existing plan and make a continuation decision.",
+    "Current delivery artefacts, decision logs, dependencies, and remaining cost assumptions.",
+    "Access to operational users and partners, including people whose concerns have not reached programme reporting."
+  ],
+  "engagement": "Recovery support can establish the revised delivery sequence, resolve priority decisions, and work with operational teams on adoption. It needs an explicit mandate and acceptance conditions. The engagement should not promise to recover dates or benefits that depend on decisions, contracts, or technology outside its control.",
+  "followOn": "Review the first recovery commitments before extending the plan. Check actual use and service effects, not only the completion of project products. If the conditions remain absent, return to the sponsor for a revised decision rather than produce another optimistic replan.",
+  "proof": {
+    "text": "We support practical change when a programme has fallen behind. The recovery review examines whether its purpose and assumptions still hold, what is preventing progress, and what a credible next phase would require from the sponsor and delivery team.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/transformation-under-pressure/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this an audit of the programme team?",
+      "answer": "The initial purchase is a decision and recovery review. Independent assurance, audit, or an investigation into conduct requires a separate remit and appropriate independence."
+    },
+    {
+      "question": "Can we retain our existing project manager?",
+      "answer": "Yes. Recovery may clarify the mandate and conditions the team needs. Replacing a person does not by itself resolve an impossible scope or missing sponsor decision."
+    },
+    {
+      "question": "What if the best option is to stop?",
+      "answer": "The report should say so, with the consequences and required closure work. The initial commission should not depend on selling a subsequent recovery engagement."
+    }
+  ],
+  "relatedSlugs": [
+    "transformation-portfolio-prioritisation",
+    "benefits-baseline-and-realisation",
+    "change-impact-and-workforce-transition"
+  ]
+}

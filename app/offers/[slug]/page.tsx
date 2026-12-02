@@ -1,6 +1,8 @@
-import Link from "next/link";
-import { notFound } from "next/navigation";
-import { buyerOffers } from "../../buyer-offers";
-export function generateStaticParams(){return buyerOffers.map(o=>({slug:o.slug}));}
-export async function generateMetadata({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const o=buyerOffers.find(x=>x.slug===slug);return {title:o?.title,description:o?.summary,alternates:{canonical:`/offers/${slug}/`},openGraph:{title:o?.title,description:o?.summary,url:`/offers/${slug}/`}};}
-export default async function Offer({params}:{params:Promise<{slug:string}>}){const {slug}=await params;const o=buyerOffers.find(x=>x.slug===slug);if(!o)notFound();return <article className="site-frame offer-page"><p><Link href="/services">Services</Link></p><h1>{o.title}</h1><p className="offer-lead">{o.pressure}</p><div className="offer-columns"><section><h2>What the work involves</h2><ul>{o.work.map(x=><li key={x}>{x}</li>)}</ul></section><section><h2>What your team receives</h2><ul>{o.outputs.map(x=><li key={x}>{x}</li>)}</ul></section></div><section><h2>{o.entryTitle}</h2><p className="offer-lead">{o.entryFee}</p><p>{o.entryScope}</p><p>Guide fees assume remote preparation and one UK working session. Travel and venue costs are agreed separately. We confirm the total price and deliverables before you commission work.</p><p><Link href={o.entryUrl}>{o.entryLabel}</Link></p></section><section><h2>Commissioning this work</h2><p><a className="rq-button" href={`mailto:benjamin.taylor@redquadrant.com?subject=${encodeURIComponent(o.title)}`}>Email Benjamin Taylor</a></p><p><Link href="/frameworks">Procurement frameworks</Link></p></section><section><h2>Related work</h2><ul>{o.links.map(([url,label])=><li key={url}><a href={url}>{label}</a></li>)}</ul><p><Link href="/toolshed">Methods and practical learning in the Tool Shed</Link></p></section></article>}
+import {notFound} from 'next/navigation';
+import {consultingOffers,offerByCanonical,metadataForOffer} from '../../consulting-offers';
+import {ConsultingOfferPage} from '../../_components/ConsultingOffer';
+type Props={params:Promise<{slug:string}>};
+export const dynamicParams=false;
+export function generateStaticParams(){return consultingOffers.filter(p=>p.canonicalPath.startsWith('/offers/')).map(p=>({slug:p.canonicalPath.split('/').filter(Boolean).at(-1)!}));}
+export async function generateMetadata({params}:Props){const {slug}=await params;const page=offerByCanonical('/offers/'+slug+'/');return page?metadataForOffer(page):{};}
+export default async function Page({params}:Props){const {slug}=await params;const page=offerByCanonical('/offers/'+slug+'/');if(!page)notFound();return <ConsultingOfferPage page={page}/>;}

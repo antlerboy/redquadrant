@@ -1,0 +1,63 @@
+{
+  "id": "g08",
+  "family": "governance",
+  "slug": "place-governance-reset",
+  "canonicalPath": "/offers/place-governance-reset/",
+  "h1": "Make place governance fit the decisions it needs to take",
+  "title": "Place governance and representation review | RedQuadrant",
+  "description": "Review overlapping place forums, membership, and decision routes around one local priority. Choose governance changes and test how community input reaches action.",
+  "audience": "Place partnership chairs, council place directors, and neighbourhood health sponsors responsible for the fit between local forums, representation, and formal authority.",
+  "intent": "Choose changes to the membership, remit, and connections of place-level forums, then test the revised arrangement against one local priority.",
+  "trigger": "Several forums cover the same place, but their boundaries, membership, and mandates leave important decisions or community perspectives without a route.",
+  "answer": "Start with the place and the forums meant to serve it. Examine how their geography, membership, remit, and connections fit one shared priority. The review identifies unnecessary overlap, missing perspectives, and decisions that have no appropriate home. Partners receive governance options and a practical test of the preferred arrangement. Where the structure is sound and the immediate need is to bring leaders together around one consequential choice, the system leadership working session is the more direct starting point.",
+  "symptoms": [
+    "Neighbourhood and wider partnership forums cover different geographies without explaining how their decisions connect.",
+    "The same representatives attend several meetings, while affected communities or essential delivery roles remain absent.",
+    "Terms of reference describe broad ambitions but leave referral, escalation, and feedback between forums unclear."
+  ],
+  "initialWork": [
+    "Agree one place priority and map existing forums, their geography, purpose, membership, mandate, and connections. Inspect how a recent decision moved between them.",
+    "Compare those arrangements with the knowledge, representation, authority, and delivery roles the priority requires. Hear missing perspectives through agreed accessible participation.",
+    "Compare options for remit, membership, referral, and feedback. Walk one forthcoming decision through the preferred arrangement and record what each authorised body would need to agree."
+  ],
+  "outputs": [
+    "A place forum and representation map showing overlap, missing perspectives, mandates, and routes into formal decisions.",
+    "A governance options account explaining changes to geography, remit, membership, referral, or feedback and the consequences of retaining current arrangements.",
+    "A tested governance-change brief with required approvals, participation support, a trial decision, and criteria for reviewing the arrangement."
+  ],
+  "decision": "Partners choose which forum arrangements to retain, connect, change, or retire and which approvals are needed. The test shows whether the chosen design gives a decision an appropriate home and a credible route to action and feedback. It cannot manufacture resources, transfer statutory powers, or resolve a substantive disagreement simply by changing membership.",
+  "clientContribution": [
+    "Bring the place sponsor and representatives able to explain each relevant forum and its formal limits; state the governance decision and date.",
+    "Provide terms of reference, membership, geographical boundaries, recent decision records, and relevant local evidence through agreed access.",
+    "Resource supported participation by affected communities and delivery roles. Record who is missing and what decisions remain open to influence."
+  ],
+  "engagement": "A further phase can support approval and a trial of revised membership, remit, referral, and feedback arrangements. Observe their use through actual decisions before adopting them more widely. Legal powers, formal consultation, pooled budgets, clinical governance, and contractual changes require the relevant authorised process and specialist advice. The client retains those decisions.",
+  "followOn": "Review whether decisions reach the appropriate authority and whether participants receive a useful response. If a sound forum still cannot resolve a particular strategic choice, use a system leadership working session. If recorded decisions are agreed but not acted on, use the partnership accountability review rather than repeat the governance design.",
+  "proof": {
+    "text": "We work with partnerships whose boards, budgets, and communities do not share the same boundaries. A place governance review examines how the forums connect and whose knowledge and authority they need. The Neighbourhood Health Framework provides a current England context; the design follows the actual place and its responsibilities.",
+    "sourceUrls": [
+      "https://www.gov.uk/government/publications/neighbourhood-health-framework/neighbourhood-health-framework",
+      "https://redquadrant.com/system-leadership/",
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "When is the system leadership working session a better choice?",
+      "answer": "Use it when the existing forum is fit for purpose and leaders need to work through one consequential shared choice. This review addresses the design and connection of place forums: membership, geography, mandate, representation, referral, and feedback."
+    },
+    {
+      "question": "Does the review assume we need a new neighbourhood board?",
+      "answer": "No. Retaining or connecting existing forums may be more useful. A new board is justified only where the options account explains the gap it fills and the authorised partners agree its remit."
+    },
+    {
+      "question": "How do community members influence the design?",
+      "answer": "Agree which choices remain open, whose experience is needed, and how participation will be supported. Record how contributions affect the options and the response. Attendance by a small group does not establish a mandate from the whole place."
+    }
+  ],
+  "relatedSlugs": [
+    "stakeholder-legitimacy-review",
+    "community-board-decision-rules",
+    "partnership-accountability-review"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "g13",
+  "family": "governance",
+  "slug": "committee-effectiveness-review",
+  "canonicalPath": "/offers/committee-effectiveness-review/",
+  "h1": "Review whether a committee is doing the job it exists for",
+  "title": "Committee effectiveness review | RedQuadrant",
+  "description": "Examine one committee's purpose, authority, papers, and decisions, then test changes that improve its contribution to the board and the work it oversees.",
+  "audience": "Committee chairs, board secretaries, and governance leads",
+  "intent": "Commission a focused review of one committee whose purpose or contribution has become unclear.",
+  "trigger": "The committee meets regularly but its recommendations, authority, and relationship with the board are difficult to explain.",
+  "answer": "A committee effectiveness review examines what one committee is meant to contribute and what it actually does through a recent cycle. We compare its remit, authority, membership, papers, discussion, decisions, and reporting with the needs of the board and the work overseen. The first commission identifies practical changes and a way to test them. It can conclude that the committee needs a clearer purpose, different information, or a changed relationship with another body; continuation in its present form isn't assumed.",
+  "symptoms": [
+    "The committee repeats a discussion already held by another group without adding useful scrutiny.",
+    "Members receive reports but cannot identify the decision or assurance they provide.",
+    "Recommendations reach the board with their significance, dissent, or required action unclear."
+  ],
+  "initialWork": [
+    "Agree the committee's intended contribution, formal remit, and the cycle or decisions to examine.",
+    "Review papers and records, speak with key participants, and observe a meeting where appropriate and authorised.",
+    "Test proposed changes with the chair, report owners, and the board or body receiving the committee's work."
+  ],
+  "outputs": [
+    "An account of the committee's actual contribution, authority, duplication, and gaps.",
+    "Proposed changes to remit, membership, papers, agenda, or board reporting, with reasons.",
+    "A trial plan and review questions for the next agreed committee cycle."
+  ],
+  "decision": "The authorising body can decide whether to adjust, combine, replace, or retain the committee and what practical changes are needed. It can distinguish a weak meeting from a remit that no longer serves the organisation. Formal changes to committee powers, constitution, or membership remain subject to the client's rules and approval process.",
+  "clientContribution": [
+    "Terms of reference, recent papers and minutes, and the wider governance structure.",
+    "Participation from the chair, members, report authors, and those receiving recommendations.",
+    "An agreed basis for observation, confidentiality, feedback, and formal approval of changes."
+  ],
+  "engagement": "A full engagement can review connected committees, redesign the flow of decisions and assurance between them, and support changes through a trial cycle. It should start from the work the organisation needs governance to do. Any proposed reduction in meetings must preserve necessary challenge and representation rather than treating fewer meetings as sufficient evidence of improvement.",
+  "followOn": "Follow-on support can observe a revised meeting, examine whether recommendations lead to action, and refine the committee's reporting. Development for chairs or members can be scoped where practical capability, rather than formal structure, is the main constraint.",
+  "proof": {
+    "text": "We examine a committee through the decisions and responsibilities it exists to support. Following its work into the wider board and management arrangements makes it possible to decide what should stay, change, move elsewhere, or stop.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can you recommend closing a committee?",
+      "answer": "The review can identify that its function is unnecessary or better located elsewhere. The authorised body decides, checking formal obligations, representation, and any consultation or specialist advice required."
+    },
+    {
+      "question": "Must you observe a meeting?",
+      "answer": "Observation can reveal how the arrangements work, but access and confidentiality need agreement. If observation isn't possible, the review states that limit and uses records and participant accounts carefully."
+    },
+    {
+      "question": "Is this a review of individual members?",
+      "answer": "The first scope concerns the committee's collective purpose and operation. Individual appraisal, conduct issues, or investigations need a different mandate and appropriate arrangements."
+    }
+  ],
+  "relatedSlugs": [
+    "board-capacity-and-agenda-review",
+    "board-information-review",
+    "board-assurance-review"
+  ]
+}

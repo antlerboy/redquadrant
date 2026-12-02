@@ -1,0 +1,61 @@
+{
+  "id": "g25",
+  "family": "governance",
+  "slug": "decision-learning-review",
+  "canonicalPath": "/offers/decision-learning-review/",
+  "h1": "Learn from a decision after its consequences appear",
+  "title": "Decision learning review | RedQuadrant",
+  "description": "Review a past decision against its assumptions, information, and consequences, then identify practical changes to future judgement and review arrangements.",
+  "audience": "Boards, executive teams, and sponsors reviewing a consequential decision",
+  "intent": "Commission a learning review of one past decision to improve how future choices are made and monitored.",
+  "trigger": "A decision has produced unexpected consequences, and the organisation needs to understand what to change without reducing the review to hindsight or blame.",
+  "answer": "A decision learning review compares what people expected at the time with what happened afterwards. We reconstruct the choice, evidence, assumptions, constraints, and authority, then examine consequences and the response to them. The first commission produces a learning record and proposed changes to decision practice. It isn't an investigation into misconduct or a formal judgement of individual performance. The scope must make that distinction credible and identify any issue that belongs in an established formal process.",
+  "symptoms": [
+    "People judge the decision using information nobody could have known at the time.",
+    "The organisation celebrates or blames an outcome without examining the original reasoning.",
+    "The same assumption fails repeatedly because no review changes how future decisions are prepared."
+  ],
+  "initialWork": [
+    "Agree the learning question, review boundary, reporting route, and any formal process that must remain separate.",
+    "Reconstruct the decision using contemporary records and participant accounts, distinguishing later knowledge from what was available then.",
+    "Facilitate a review of consequences, adaptations, and practical changes to future preparation, authority, or monitoring."
+  ],
+  "outputs": [
+    "A decision timeline separating contemporary evidence, assumptions, later events, and responses.",
+    "A learning record explaining what the decision process helped or failed to reveal.",
+    "A practical improvement plan with owners, changes to decision practice, and a review test."
+  ],
+  "decision": "The sponsor can decide what to change in the way future decisions are framed, challenged, recorded, and reviewed. It can distinguish an unforeseeable event from an ignored signal or a weak assumption. The review may also identify a current decision requiring correction, but that should be authorised explicitly rather than quietly added to a retrospective learning exercise.",
+  "clientContribution": [
+    "Contemporary decision papers, records, and an honest account of subsequent consequences.",
+    "Participation from people with different roles in the original choice and its implementation.",
+    "A sponsor who will protect the agreed learning purpose while using proper routes for formal concerns."
+  ],
+  "engagement": "A fuller engagement can review a small pattern of decisions and support changes to board papers, assumption records, challenge, and follow-through. The work should connect findings to current practice rather than produce a list of lessons that nobody uses. Where specialist outcome analysis is needed, its scope, evidence requirements, and limitations should be agreed separately.",
+  "followOn": "Follow-on support can test the revised practice on a new decision and examine whether the organisation notices and responds to changing conditions sooner. It can help establish a proportionate review habit without turning every routine choice into a retrospective exercise.",
+  "proof": {
+    "text": "We review decisions through the evidence and circumstances available at the time and the consequences that followed. The work helps people identify what their process noticed, missed, or assumed, and make specific changes to the next decision and its follow-through.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "What if the decision turned out well?",
+      "answer": "A favourable outcome can still conceal weak reasoning or good fortune. The review examines how the choice was made and monitored, rather than assuming the result proves the process was sound."
+    },
+    {
+      "question": "Is this a blame-free review?",
+      "answer": "The learning purpose and information arrangements must be clear. No promise should prevent proper handling of serious concerns, but the review shouldn't covertly become an individual investigation."
+    },
+    {
+      "question": "How long after the decision should we review?",
+      "answer": "When enough consequences are visible to address the learning question, while records and memories remain usable. Agree the timing around the decision rather than applying a fixed interval to every case."
+    }
+  ],
+  "relatedSlugs": [
+    "board-decision-review",
+    "strategy-assumptions-stress-test",
+    "board-effectiveness-through-live-work"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "c01",
+  "family": "commissioning",
+  "slug": "commissioning-and-public-value",
+  "canonicalPath": "/offers/commissioning-and-public-value/",
+  "h1": "Commissioning, social care, and public value",
+  "title": "Commissioning review for public services | RedQuadrant",
+  "description": "Scope a commissioning review around one live decision. Examine needs, provision, costs, and relationships before choosing a wider change programme.",
+  "audience": "Directors, commissioning leads, and public-service sponsors",
+  "intent": "Choose the right starting commission for a service whose outcomes and purchasing arrangements no longer align",
+  "trigger": "A contract, budget decision, or service concern requires a clearer account of what to commission next.",
+  "answer": "Start with one commissioning challenge and the decision it creates. A bounded review brings together what people need, what provision currently does, how money is committed, and where responsibility sits. It identifies which questions existing evidence can answer and which need further investigation. The result is a decision about the next piece of work: changing a relationship, investigating a market, redesigning a pathway, or proceeding with a defined purchase. A whole-system ambition still needs a workable first boundary.",
+  "symptoms": [
+    "The service specification describes activity while leaders disagree about the purpose.",
+    "Different teams hold incompatible accounts of cost, quality, and unmet need.",
+    "An approaching contract decision is driving the timetable before the problem is understood."
+  ],
+  "initialWork": [
+    "Agree one decision, its accountable sponsor, and the service or population boundary.",
+    "Examine a selected document set and compare accounts from commissioners, practitioners, and affected people.",
+    "Bring the findings to a working session that separates observed facts, assumptions, and unresolved choices."
+  ],
+  "outputs": [
+    "Commissioning question and evidence map",
+    "Options and consequences note",
+    "Decision record with a scoped next commission"
+  ],
+  "decision": "The sponsor can decide whether the immediate requirement is better evidence, a revised commissioning arrangement, a market intervention, or implementation support. The note makes the reasons, consequences, and evidence gaps visible. It also identifies what can be done by the client's own team without buying a larger consultancy programme.",
+  "clientContribution": [
+    "A sponsor able to take the commissioning decision",
+    "Existing service, spend, and user-experience evidence",
+    "Access to the people who buy, provide, and use the service"
+  ],
+  "engagement": "A wider engagement follows only after the first decision is agreed. It might include a fuller needs inquiry, provider conversations, service redesign, and tests of a different arrangement. Its scope should specify who can change the work, how people affected will participate, and how the consequences will be judged.",
+  "followOn": "The client keeps the evidence map and decision record. An optional review after its first action can check whether the original assumptions still hold and whether a different boundary or further commission is warranted.",
+  "proof": {
+    "text": "In Gateshead, we reviewed commissioning across adult and children’s services and developed recommendations with council officers. The published account records acceptance of the recommendations, development of a commissioning strategy, and an invitation to review progress. It does not establish later resident outcomes or sustained financial benefits.",
+    "sourceUrls": [
+      "https://redquadrant.com/practice-evidence/gateshead-commissioning/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this the same as a procurement exercise?",
+      "answer": "The review establishes what needs to be decided and commissioned. Procurement may follow, but the work can also lead to a change in an existing relationship, an internal service, or a shared pathway. Your procurement team retains responsibility for the buying process."
+    },
+    {
+      "question": "Can we use work we have already done?",
+      "answer": "Yes. Supply the material that informed the current position, including previous reviews and disagreements about their findings. The opening task is to judge what remains usable, rather than commission the same discovery again."
+    },
+    {
+      "question": "What should an enquiry include?",
+      "answer": "Describe the decision, who needs to make it, the service concerned, and any fixed date. Use the established RedQuadrant contact and procurement pages to discuss scope and confirm the route before committing to work."
+    }
+  ],
+  "relatedSlugs": [
+    "public-value-options-review",
+    "commissioning-operating-model",
+    "multi-provider-contract-interface-review"
+  ]
+}

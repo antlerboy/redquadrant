@@ -1,0 +1,61 @@
+{
+  "id": "g30",
+  "family": "governance",
+  "slug": "governance-of-experiments",
+  "canonicalPath": "/offers/governance-of-experiments/",
+  "h1": "Authorise a bounded test without losing accountability",
+  "title": "Governance of service experiments | RedQuadrant",
+  "description": "Set decision rights, boundaries, stop conditions, evidence, and review for a small service experiment so leaders can authorise learning responsibly.",
+  "audience": "Service sponsors, innovation leads, and boards considering a small practical test",
+  "intent": "Buy the governance design and authorisation brief for a bounded experiment before it begins.",
+  "trigger": "A team wants to test a change, but leaders cannot see the limits, risks, evidence, or conditions for stopping, adapting, or expanding it.",
+  "answer": "Governance of service experiments helps a client define the authority and boundaries for a small, time-limited test. We clarify what the team wants to learn, who may be affected, what is permitted, what must be monitored, and who can stop or change the work. The first commission produces an authorisation and review brief. It doesn't approve research, clinical activity, data use, procurement, or statutory changes; any required specialist permissions and safeguards must be established before the test starts.",
+  "symptoms": [
+    "A pilot has no explicit learning question or decision at its end.",
+    "The team treats a small budget as evidence that the consequences are also small.",
+    "Nobody is named to stop the test when conditions change or an unexpected effect appears."
+  ],
+  "initialWork": [
+    "Agree the proposed test, learning question, affected people, and the decision it is intended to inform.",
+    "Work with the team and relevant specialists to define authority, boundaries, monitoring, and stop or escalation conditions.",
+    "Prepare and rehearse the authorisation and review brief with the sponsor and roles responsible for the test."
+  ],
+  "outputs": [
+    "A test-authorisation brief stating purpose, scope, permissions, responsibilities, and limits.",
+    "A monitoring and escalation record including stop conditions and a named decision-maker.",
+    "A review plan linking evidence to decisions about stopping, adapting, repeating, or extending the work."
+  ],
+  "decision": "The sponsor can decide whether the proposed test is sufficiently bounded and authorised, needs further safeguards or evidence, or should not proceed. The team can understand what it may change without returning for every operational detail. A successful governance design also states what the test cannot establish, so a limited finding isn't used to justify an unsupported wider rollout.",
+  "clientContribution": [
+    "A sponsor with authority over the proposed test and clarity about the decision it will inform.",
+    "Operational knowledge, available evidence, and access to affected perspectives where appropriate.",
+    "Relevant legal, information, professional, research, or safety input and required formal approvals."
+  ],
+  "engagement": "A full engagement can support a small portfolio of experiments, connect learning to service and resource decisions, and develop the client's practical review habits. Each test should retain its own limits and permissions. The work must distinguish ordinary service improvement from activity requiring formal research, professional, data, or other specialist approval; labels such as pilot don't remove those requirements.",
+  "followOn": "Follow-on support can facilitate the review, examine unexpected effects, and help leaders decide what to adapt or investigate next. Scaling a change should receive a fresh assessment of evidence, resources, authority, and consequences rather than being treated as the automatic reward for completing a pilot.",
+  "proof": {
+    "text": "We help partners identify what they can test within their authority and what needs further approval. A bounded experiment then has a clear purpose, limits, responsibility, evidence, and review decision before people begin the work.",
+    "sourceUrls": [
+      "https://redquadrant.com/system-leadership/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Does a small test need governance?",
+      "answer": "It needs arrangements proportionate to the consequences, authority, and people affected. A small budget or participant number doesn't establish low risk, while routine low-consequence tests needn't acquire unnecessary bureaucracy."
+    },
+    {
+      "question": "Will you approve the experiment?",
+      "answer": "No. The client and relevant authorised specialists make approval decisions. We help clarify the question, boundaries, information, and review they need to exercise that responsibility."
+    },
+    {
+      "question": "What counts as success?",
+      "answer": "Define the learning and decision criteria before starting, including unacceptable consequences. A test that reveals an unsuitable change can still be useful if the evidence supports a clear decision not to continue."
+    }
+  ],
+  "relatedSlugs": [
+    "strategy-assumptions-stress-test",
+    "risk-escalation-review",
+    "decision-learning-review"
+  ]
+}

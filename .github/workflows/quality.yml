@@ -36,3 +36,10 @@ jobs:
           NODE_PATH: /tmp/rq-browser/node_modules
           GITHUB_PAGES_BASE_PATH: /redquadrant
         run: node tests/home-background.browser.cjs
+      - name: Check consulting pages and enquiry routes
+        env:
+          NODE_PATH: /tmp/rq-browser/node_modules
+          GITHUB_PAGES_BASE_PATH: /redquadrant
+        run: |
+          node scripts/write-offer-browser-manifest.mjs /tmp/rq-offer-checks/manifest.json
+          node tests/published-offers.browser.cjs out /tmp/rq-offer-checks/manifest.json /tmp/rq-offer-checks /services/find-what-you-need/

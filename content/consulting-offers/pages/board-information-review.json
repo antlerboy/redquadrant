@@ -1,0 +1,61 @@
+{
+  "id": "g12",
+  "family": "governance",
+  "slug": "board-information-review",
+  "canonicalPath": "/offers/board-information-review/",
+  "h1": "Give the board information it can use to decide",
+  "title": "Board information review | RedQuadrant",
+  "description": "Review a board reporting cycle against the decisions members need to make, then test clearer papers, evidence, and questions without adding another dashboard.",
+  "audience": "Board secretaries, governance directors, chairs, and executive report owners",
+  "intent": "Buy a review and practical redesign of reporting for one board cycle or priority.",
+  "trigger": "Board packs are growing, while members still ask for the information needed to understand consequences and make decisions.",
+  "answer": "A board information review starts with what members need to decide and understand, then examines whether the current reporting helps them do it. We review a bounded set of papers, speak with report authors and users, and redesign a small number of examples. The first commission gives the client a tested reporting approach and clear questions for unresolved evidence gaps. It addresses the usefulness of information, rather than assuming that shorter papers or a new dashboard will solve the problem.",
+  "symptoms": [
+    "Papers report activity and status without stating the decision or judgement required.",
+    "Members ask the same questions because the next report doesn't resolve them.",
+    "A concise dashboard hides material uncertainty, variation, or people's experience."
+  ],
+  "initialWork": [
+    "Agree one reporting cycle or priority and identify the decisions and oversight questions it must support.",
+    "Review selected papers with authors and members, tracing the evidence behind key statements and indicators.",
+    "Redesign a small set of reports and test them with the people who prepare and use the pack."
+  ],
+  "outputs": [
+    "A map linking board questions and decisions to the information currently supplied.",
+    "Worked report examples with a clear ask, evidence, consequences, uncertainty, and responsibilities.",
+    "A practical reporting guide and an agreed test for the next board cycle."
+  ],
+  "decision": "The chair and executive can decide which reports to change, combine, stop, or support with further evidence. They can identify where the problem lies in unclear board questions, poor source information, or unwillingness to expose uncertainty. That allows a targeted response instead of moving the same weak content into a more attractive template.",
+  "clientContribution": [
+    "A recent board pack, relevant minutes, and the timetable for the next reporting cycle.",
+    "Time from members, report owners, and the people who maintain the underlying information.",
+    "Authority to trial changes and agreement about which formal reporting requirements must be preserved."
+  ],
+  "engagement": "A fuller engagement can develop reporting across committees and executive teams, connect source information to board questions, and support authors through a trial cycle. The aim is an approach the client can maintain. Specialist financial, clinical, safeguarding, legal, or technical content remains the responsibility of qualified authors and reviewers; clearer presentation doesn't validate the underlying evidence.",
+  "followOn": "Follow-on support can observe how the revised reports are used, examine whether questions lead to decisions, and refine guidance for authors. If source information is inadequate, a separate data or service inquiry may be more useful than further editing of the board pack.",
+  "proof": {
+    "text": "We begin with what the board needs to decide, then work backwards to the information that would help it. Reports and discussions can then distinguish an observation, an assumption, an unresolved question, and the action being requested.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will you make all papers shorter?",
+      "answer": "Length is one consideration. Some decisions need fuller evidence or competing accounts. The test is whether members can understand and act on the paper without losing material uncertainty or context."
+    },
+    {
+      "question": "Do we need new reporting software?",
+      "answer": "The initial work uses existing arrangements and a few worked examples. Technology changes should follow a demonstrated information need and their own assessment, rather than precede the review."
+    },
+    {
+      "question": "Can we preserve statutory reporting?",
+      "answer": "Yes. The client identifies mandatory content and approval requirements. We can improve how it connects to board questions while preserving obligations and seeking specialist advice where requirements are unclear."
+    }
+  ],
+  "relatedSlugs": [
+    "board-assurance-review",
+    "board-capacity-and-agenda-review",
+    "scrutiny-evidence-review"
+  ]
+}

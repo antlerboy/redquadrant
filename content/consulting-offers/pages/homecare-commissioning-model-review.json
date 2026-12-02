@@ -1,0 +1,63 @@
+{
+  "id": "c04",
+  "family": "commissioning",
+  "slug": "homecare-commissioning-model-review",
+  "canonicalPath": "/offers/homecare-commissioning-model-review/",
+  "h1": "Test whether a homecare commissioning model can work in practice",
+  "title": "Homecare commissioning model and exception review | RedQuadrant",
+  "description": "Examine allocation, travel, exceptions, and provider capacity before recommissioning homecare. Choose a model with a workable transition and evidence test.",
+  "audience": "Adult social care commissioners and operational sponsors preparing a homecare model decision, with access to brokerage, care management, providers, and people receiving care.",
+  "intent": "Choose which homecare arrangement to develop and test before committing to procurement or wider rollout.",
+  "trigger": "The patch or preferred-provider model exists on paper, while exceptions, uncovered packages, or repeated brokerage are becoming normal work.",
+  "answer": "Start with the packages that do not fit. A proposed homecare model needs to account for travel, workforce, continuity, changing needs, and the decisions made when the usual allocation fails. This review compares the intended arrangement with a bounded sample of ordinary and exceptional packages. It gives commissioners a model choice and a test brief, including what must be true for providers and people receiving care. A new payment label alone cannot repair an allocation process that nobody can operate.",
+  "symptoms": [
+    "Packages move outside their intended patch or provider arrangement without a clear account of why.",
+    "Brokerage repeatedly searches for capacity that headline provider lists imply is available.",
+    "The next procurement is being asked to solve unresolved operational choices about visit patterns, variation, or continuity."
+  ],
+  "initialWork": [
+    "Choose one locality or arrangement and a sample of packages, including exceptions, changes, and unsuccessful allocations. Map how assessed needs become a deliverable schedule and who resolves conflicts.",
+    "Compare commissioner, brokerage, provider, worker, and care-recipient accounts using agreed accessible methods. Test travel and workforce assumptions rather than treating contracted hours as usable capacity.",
+    "Compare a small set of model options and walk through each against the same cases. Develop a controlled test and transition requirements with the sponsor and procurement lead."
+  ],
+  "outputs": [
+    "An allocation and exception map showing where the intended model gives way to actual practice.",
+    "A model options account covering continuity, capacity, cost assumptions, incentives, responsibilities, and risks to people receiving care.",
+    "A preferred-model test brief with participation, transition, evidence, stop conditions, and decisions needed before procurement."
+  ],
+  "decision": "The sponsor chooses a model to develop, a limited test, or further investigation where essential evidence is absent. The review makes the reasons and unresolved assumptions visible; it does not select a provider or certify a tariff.",
+  "clientContribution": [
+    "Provide the commissioning sponsor, brokerage and practice leads, and the decision date. State which commitments can still be changed.",
+    "Make current allocation rules, relevant contract terms, and a controlled package sample available through agreed arrangements.",
+    "Agree provider involvement with procurement colleagues, fund accessible participation, and identify who can authorise a controlled test."
+  ],
+  "engagement": "Further work can develop requirements, payment and coordination options, and the transition plan. Any procurement drafting, specialist cost analysis, legal interpretation, workforce negotiation, or implementation support needs its own agreed responsibility. Existing care continues under the client’s operational and safeguarding arrangements throughout.",
+  "followOn": "Use the preferred-model evidence to commission detailed design or procurement support. Where the main issue is one commissioner-provider relationship, a narrower relational commissioning inquiry may be sufficient. Choose that boundary before buying a whole-market redesign.",
+  "proof": {
+    "text": "We work with commissioners, providers, staff, and people receiving care to understand how an arrangement operates in practice. In a fragmented homecare market, that means following allocation and exceptions, checking usable capacity, and comparing models against the same care requirements.",
+    "sourceUrls": [
+      "https://www.cqc.org.uk/publications/major-report/state-care/2025-2026/asc/fragmentation",
+      "https://redquadrant.com/commissioning/",
+      "https://redquadrant.com/relational-commissioning/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Should we stop making exceptions?",
+      "answer": "First establish why they occur and whose needs they meet. Some reveal a defect in the intended model; others protect necessary flexibility. Test the consequences of changing an exception before removing it."
+    },
+    {
+      "question": "Will the answer be patch-based or outcomes-based commissioning?",
+      "answer": "Neither is assumed. Compare the arrangements against actual needs, travel, workforce, incentives, and the client’s ability to manage them. The output should explain the preferred choice and the conditions under which it could fail."
+    },
+    {
+      "question": "Can incumbent providers help without compromising the next competition?",
+      "answer": "Their operational knowledge matters. Agree a transparent participation approach with the procurement lead, hear more than one commercial perspective, and document how information will be used. Legal and procurement decisions remain with the client’s authorised advisers."
+    }
+  ],
+  "relatedSlugs": [
+    "provider-cost-and-fee-evidence",
+    "adult-social-care-market-position",
+    "outcome-focused-service-specification"
+  ]
+}

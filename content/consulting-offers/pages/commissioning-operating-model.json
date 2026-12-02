@@ -1,0 +1,62 @@
+{
+  "id": "c33",
+  "family": "commissioning",
+  "slug": "commissioning-operating-model",
+  "canonicalPath": "/offers/commissioning-operating-model/",
+  "h1": "Review how the commissioning function works",
+  "title": "Commissioning operating model review | RedQuadrant",
+  "description": "Follow real commissioning work across strategy, procurement, services, and contract management. Decide the responsibilities and capabilities the function needs.",
+  "audience": "Heads of commissioning, corporate directors, and procurement-and-service sponsors",
+  "intent": "Choose responsibilities and capabilities for a commissioning function before restructuring it",
+  "trigger": "A commissioning restructure is proposed while the actual work and decision interfaces remain unclear.",
+  "answer": "Review the commissioning function through a selected set of real commissions, from understanding need to reviewing delivery. Map who does the work, who decides, and how strategy, service operations, procurement, finance, and contract management connect. The first commission identifies capability gaps, duplicated activity, and responsibilities that fall between teams. It produces an operating-model decision brief before roles or reporting lines are redrawn, so a new structure is tested against the work it must enable.",
+  "symptoms": [
+    "Commissioning is used to mean strategy in one team and purchasing in another.",
+    "Contract managers inherit intentions and assumptions that were never recorded.",
+    "Senior staff repeatedly resolve handovers that the operating arrangement leaves ambiguous."
+  ],
+  "initialWork": [
+    "Select a small portfolio of commissions with different stages and levels of difficulty.",
+    "Trace work, decision authority, information, and capability across the participating functions.",
+    "Test alternative responsibility and support arrangements against the sampled commissions."
+  ],
+  "outputs": [
+    "Commissioning work and decision map",
+    "Capability, duplication, and interface review",
+    "Operating-model choices and development brief"
+  ],
+  "decision": "The sponsor can decide which responsibilities to clarify, what capability to develop, and whether a structural change is necessary. The paper identifies what each proposed arrangement would enable and what it leaves unresolved. It distinguishes a function design from a staffing establishment or job-evaluation decision, which requires separate client processes and evidence.",
+  "clientContribution": [
+    "A sponsor able to involve commissioning, services, procurement, and finance",
+    "Selected live or recent commissions and their working evidence",
+    "Staff time to explain actual practice, including exceptions and informal coordination"
+  ],
+  "engagement": "A wider phase can design and test the preferred routines, decision interfaces, information, and capability development. It should use live commissions to see whether the model helps people act. Detailed organisation design, workforce processes, technology changes, and sustained training are separately scoped rather than being assumed within the initial function review.",
+  "followOn": "Revisit new commissions after the arrangement has been tested. Check whether decisions and handovers are clearer, where senior escalation still recurs, and whether capability has grown in practice. Adjust the operating routines before treating the structure as settled.",
+  "proof": {
+    "text": "In Gateshead, we reviewed commissioning practice across adult and children’s social care and developed recommendations with council officers. The published account records their acceptance and an invitation to review progress. It documents a review and its immediate decisions, rather than later resident outcomes or sustained financial benefits.",
+    "sourceUrls": [
+      "https://redquadrant.com/practice-evidence/",
+      "https://redquadrant.com/offers/commissioning-and-public-value/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will the review produce a new organisation chart?",
+      "answer": "Only if a structural proposal is an agreed and useful next step. The opening review establishes work, responsibilities, and capability first. Some problems may be resolved through clearer decisions or routines, while others may require separately scoped organisation design."
+    },
+    {
+      "question": "Can procurement and commissioning be reviewed together?",
+      "answer": "Yes. Their interface is often material to the sampled work. Include service operations and contract management where needed, and distinguish different professional responsibilities. The objective is a workable flow of decisions, not a preferred departmental label."
+    },
+    {
+      "question": "Does this include individual competence assessment?",
+      "answer": "The review examines capability needed by the function and how work is supported. Individual assessment or formal workforce processes would require a different explicit scope. Staff participation should not be presented as a covert performance-management exercise."
+    }
+  ],
+  "relatedSlugs": [
+    "commissioning-and-public-value",
+    "care-brokerage-and-panel-review",
+    "outcome-focused-service-specification"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "c16",
+  "family": "commissioning",
+  "slug": "adult-social-care-market-position",
+  "canonicalPath": "/offers/adult-social-care-market-position/",
+  "h1": "Make the adult social care market position useful",
+  "title": "Adult social care market position review | RedQuadrant",
+  "description": "Turn a market position statement into a clear account of need, provision, and commissioning choices. Test what providers can use and what remains uncertain.",
+  "audience": "Adult social care market-shaping leads, commissioners, and strategic partners",
+  "intent": "Decide what a market position statement should communicate and which market-development action follows",
+  "trigger": "A market statement needs updating, but its current content gives providers little basis for a practical decision.",
+  "answer": "Review one market segment before rewriting the market position statement around it. Compare the account of future need with current provision, commissioning intentions, and what providers need to judge a delivery or investment choice. The first commission tests whether the evidence supports a useful signal, where uncertainty remains, and which statements depend on decisions the council hasn't made. It produces a content and action brief, rather than a polished document that conceals unresolved commissioning choices.",
+  "symptoms": [
+    "The statement describes demographics but gives little account of commissioning intentions.",
+    "Providers can't distinguish a confirmed decision from an aspiration.",
+    "Existing provision and unmet need are described in separate datasets that don't reconcile."
+  ],
+  "initialWork": [
+    "Choose one service segment and identify the provider decisions the statement should inform.",
+    "Compare current needs, provision, and commissioning evidence, recording gaps and conflicting definitions.",
+    "Test a sample section with commissioners and an agreed range of providers and service-user perspectives."
+  ],
+  "outputs": [
+    "Market statement evidence and decision map",
+    "Tested content structure for the selected segment",
+    "Market-development action and information brief"
+  ],
+  "decision": "The commissioning sponsor can decide what to publish as a supported intention, what to label as uncertain, and which market-development action to take first. The record separates communication work from unresolved funding or service-model choices. It identifies where a provider conversation or further analysis is needed before a credible statement can be completed.",
+  "clientContribution": [
+    "Current statement, needs evidence, and provision information",
+    "Clear status of commissioning and funding decisions",
+    "Access to provider and lived-experience contributors through agreed channels"
+  ],
+  "engagement": "A full engagement can develop the statement across agreed segments, convene market conversations, and connect findings to a practical commissioning programme. Its scope should include who maintains information and how changes in intentions are communicated. Publication remains a client decision after factual, commercial, and accessibility review, with uncertain forecasts identified plainly.",
+  "followOn": "Review whether providers and partners use the statement to make decisions, what questions remain unanswered, and which intentions changed. Update the underlying evidence and decision status rather than merely revising the document's date or adding more background statistics.",
+  "proof": {
+    "text": "Our Gateshead commissioning review brought adult and children’s social care officers together to assess practice and develop recommendations. The case account records a commissioning strategy and a later invitation to review progress. A useful market position draws the same connection between evidence, commissioning choices, and the action that follows.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/commissioning-and-public-value/",
+      "https://redquadrant.com/practice-evidence/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will this certify that the statement meets legal requirements?",
+      "answer": "No certification is implied. The review asks whether the content is supported and useful for commissioning and provider decisions. Any legal review or specialist requirement should be identified and arranged through the client's appropriate advisers."
+    },
+    {
+      "question": "Can one market segment be reviewed first?",
+      "answer": "Yes. That creates a practical test of the evidence structure and provider usefulness before work expands. Choose a segment with a real pending decision, and record where its approach may need adapting for other forms of support."
+    },
+    {
+      "question": "What if commissioning intentions aren't agreed?",
+      "answer": "Show that status rather than presenting an aspiration as a commitment. The review can identify the decisions required and the evidence needed for them. A statement can't credibly promise an investment or model that the responsible organisation hasn't authorised."
+    }
+  ],
+  "relatedSlugs": [
+    "care-market-fragility-contingency-review",
+    "provider-cost-and-fee-evidence",
+    "commissioning-operating-model"
+  ]
+}

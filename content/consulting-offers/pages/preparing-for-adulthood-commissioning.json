@@ -1,0 +1,62 @@
+{
+  "id": "c17",
+  "family": "commissioning",
+  "slug": "preparing-for-adulthood-commissioning",
+  "canonicalPath": "/offers/preparing-for-adulthood-commissioning/",
+  "h1": "Join up commissioning for the move into adulthood",
+  "title": "Preparing for adulthood commissioning | RedQuadrant",
+  "description": "Trace one route from children's to adult support. Identify commissioning, information, and capacity decisions early enough to shape a workable transition.",
+  "audience": "Children's and adult commissioners, transition leads, and education-and-health partners",
+  "intent": "Decide which commissioning changes are needed for one transition pathway",
+  "trigger": "Support and funding decisions cluster near a transition date despite needs being known earlier.",
+  "answer": "Review one pathway for young people moving into adult support, following the decisions that connect planning, provision, housing, education, and daily life. The first commission compares a sample of journeys with the future cohort picture and identifies where commissioning decisions arrive too late or use incompatible assumptions. It produces an agreed account of the gap and the next action. It doesn't assume that moving a budget or creating a transition meeting will by itself improve the experience.",
+  "symptoms": [
+    "Different services use different cohort lists and planning assumptions.",
+    "A support option is explored only when an existing arrangement is about to end.",
+    "Young people and families can't see who owns the next decision."
+  ],
+  "initialWork": [
+    "Agree one transition pathway, cohort boundary, and commissioning question.",
+    "Trace selected journeys with young people, families, and participating service teams.",
+    "Compare decision timing, future provision, and responsibilities in a cross-service working session."
+  ],
+  "outputs": [
+    "Transition decisions and timing map",
+    "Cohort and provision assumptions register",
+    "Prioritised commissioning and pathway action brief"
+  ],
+  "decision": "The sponsors can decide whether the immediate need is earlier joint planning, a different commissioned option, clearer responsibilities, or further cohort analysis. The paper identifies which organisations must act and when their decisions connect. It keeps individual professional and funding decisions with the responsible organisations while making their interdependence visible.",
+  "clientContribution": [
+    "Named children's and adult-service sponsors",
+    "Controlled journey and cohort information with clear definitions",
+    "Accessible participation by young people, families, and relevant partners"
+  ],
+  "engagement": "A further phase can test a revised planning route and develop the selected provision or commissioning arrangement. It should involve the people affected before options become fixed and connect future capacity decisions with actual lives and aspirations. Wider service design, specialist advice, and implementation are agreed separately, with responsibilities and evidence requirements explicit.",
+  "followOn": "Review the next group moving through the pathway, comparing decision timing, continuity, and experience with the starting sample. Look for problems shifted across age boundaries or between organisations, and update the commissioning assumptions when the cohort picture changes.",
+  "proof": {
+    "text": "We follow work across service boundaries with practitioners, providers, and the people affected. For the move into adulthood, this brings the commissioning choices, handovers, and responsibilities into view together, so partners can test a change without assuming that another service will absorb the consequences.",
+    "sourceUrls": [
+      "https://redquadrant.com/service-change/joined-up-service-redesign/",
+      "https://redquadrant.com/offers/commissioning-and-public-value/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can education and housing be included?",
+      "answer": "Include them where their decisions materially affect the selected pathway and where participation is authorised. The first boundary should remain workable. The output can identify another dependency for later work without turning the opening review into every transition issue at once."
+    },
+    {
+      "question": "Does this replace individual transition planning?",
+      "answer": "No. The commission examines how organisations plan and purchase support around a group of journeys. Individual plans, eligibility questions, and specialist responsibilities remain with the relevant practitioners and organisations. Agree a route for concerns encountered during the work."
+    },
+    {
+      "question": "What if our cohort forecasts disagree?",
+      "answer": "Compare definitions and the decisions each forecast is meant to support. Record the disagreement and its practical consequence. A useful first output may be a shared cohort definition and a plan to resolve missing information rather than a false combined total."
+    }
+  ],
+  "relatedSlugs": [
+    "leaving-care-accommodation-pathway",
+    "supported-living-commissioning-review",
+    "children-placement-sufficiency-review"
+  ]
+}

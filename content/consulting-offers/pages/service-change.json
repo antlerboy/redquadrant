@@ -1,0 +1,64 @@
+{
+  "id": "t02",
+  "family": "transformation",
+  "slug": "service-change",
+  "canonicalPath": "/service-change/",
+  "h1": "Scope the right intervention for one service change",
+  "title": "Service change intervention scoping | RedQuadrant",
+  "description": "Commission a bounded review of one service change request. Test the decision, existing evidence, and intervention options, then leave with a usable project brief.",
+  "audience": "Service sponsors whose change request is not yet ready to commission",
+  "intent": "Commission a bounded intervention-selection review that produces an agreed brief for one service change request.",
+  "trigger": "A specific change request is ready to seek support, but its brief bundles different problems, unclear evidence, and incompatible expectations.",
+  "answer": "Commission a bounded scoping review of one service change request. We examine the sponsor's decision, existing evidence, previous work, and practical conditions for action, then compare the interventions that could answer it. The commission ends with a usable brief, explicit exclusions, and a reasoned selection. It can identify that no external engagement is needed. This first step does not include a service diagnostic, a redesigned pathway, an AI pilot, or a team-learning programme.",
+  "symptoms": [
+    "The draft brief asks a supplier to investigate, design, implement, and prove benefits without a decision between stages.",
+    "Previous reviews exist, but nobody has established which questions they already answer.",
+    "The intended output alternates between a report, a technology pilot, and staff development without a shared acceptance decision."
+  ],
+  "initialWork": [
+    "Agree one service request, the authorising sponsor, and the decision the eventual engagement must support.",
+    "Review supplied evidence and hold bounded scoping discussions with the sponsor and relevant service owners to test gaps and constraints.",
+    "Compare a diagnostic, pathway redesign, AI assessment, supported team learning, and a client-led option, then produce a project brief."
+  ],
+  "outputs": [
+    "An evidence-reuse and decision map separating established findings from questions still open.",
+    "An intervention comparison recording prerequisites, exclusions, client inputs, and the reason for selection.",
+    "A commissionable brief with outputs, acceptance conditions, mobilisation needs, and a decision on whether to proceed."
+  ],
+  "decision": "The sponsor can approve the brief, obtain missing evidence, choose an internal response, or stop a poorly founded request. The selection shows why one intervention fits the decision and which later stage needs a fresh choice. The scoping commission is complete when that brief and decision are usable, even if another organisation delivers the subsequent work.",
+  "clientContribution": [
+    "An accountable sponsor with authority to define the service request and accept its brief.",
+    "Previous reviews, proposed requirements, service information, and current programme or supplier commitments.",
+    "Time from the few service, technology, or learning owners whose contributions materially affect the intervention choice."
+  ],
+  "engagement": "A later engagement uses the selected brief and its own confirmed scope, fee, dates, and client responsibilities. Existing routes include the service pressure diagnostic, joined-up service redesign, AI-enabled service change, and learning and capability partner. The Public Service Transformation Academy leads the learning route; delivery and contracting roles must be explicit.",
+  "followOn": "Use the agreed brief to mobilise the chosen work or compare suitable support. Revisit scoping only when a material decision, evidence, or access condition changes. Keep the selection record so the next team can reuse the inquiry already completed.",
+  "proof": {
+    "text": "We bring together service inquiry, redesign, technology assessment, and applied learning. A scoping review compares those routes against one service decision and produces a usable brief, including the evidence, access, responsibilities, and conditions the initial work will need.",
+    "sourceUrls": [
+      "https://redquadrant.com/service-change/service-pressure-diagnostic/",
+      "https://redquadrant.com/service-change/joined-up-service-redesign/",
+      "https://redquadrant.com/service-change/ai-enabled-service-change/",
+      "https://redquadrant.com/service-change/learning-and-capability-partner/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "What do we buy at the end of scoping?",
+      "answer": "The scoping purchase ends with a usable brief and intervention decision. A later diagnostic, redesign, assessment, or programme is a separate commission; it does not follow automatically."
+    },
+    {
+      "question": "Can we bypass this step?",
+      "answer": "Yes, if the decision, evidence, scope, and client conditions are already clear. Reuse an adequate brief and discuss the selected existing offer directly."
+    },
+    {
+      "question": "Can the recommendation be to use our own team?",
+      "answer": "Yes. The comparison includes a client-led response and can identify a specific evidence gap to resolve before any external project is justified."
+    }
+  ],
+  "relatedSlugs": [
+    "service-pressure-diagnostic",
+    "joined-up-service-redesign",
+    "ai-enabled-service-change"
+  ]
+}

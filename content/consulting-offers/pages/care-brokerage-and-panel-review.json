@@ -1,0 +1,62 @@
+{
+  "id": "c12",
+  "family": "commissioning",
+  "slug": "care-brokerage-and-panel-review",
+  "canonicalPath": "/offers/care-brokerage-and-panel-review/",
+  "h1": "Review care brokerage and funding-panel decisions",
+  "title": "Care brokerage and panel review | RedQuadrant",
+  "description": "Trace how care decisions become purchased support. Examine brokerage, panel information, exceptions, and delays before changing approval arrangements.",
+  "audience": "Commissioning heads, brokerage managers, finance leads, and service directors",
+  "intent": "Decide how to improve the interface between professional recommendations, funding decisions, and purchasing",
+  "trigger": "Repeated panel submissions and brokerage delays obscure who can resolve a package decision.",
+  "answer": "Follow a selected set of care-package decisions from the initial recommendation through approval, sourcing, and changes after purchase. The first review examines what information is needed at each point, where decisions return, and which exceptions require judgement rather than another form. It supports a decision about brokerage and panel arrangements in one service. The inquiry considers both control and delivery, so faster approval is assessed alongside the quality of the decision and the support that is actually secured.",
+  "symptoms": [
+    "The same proposal reaches a panel several times with small changes.",
+    "Practitioners and brokers disagree about when a decision is complete.",
+    "Urgent exceptions bypass arrangements that ordinary cases must repeatedly satisfy."
+  ],
+  "initialWork": [
+    "Select one service and a sample covering routine, returned, and exceptional decisions.",
+    "Trace evidence, authority, elapsed time, and work across practitioners, panels, and brokerage.",
+    "Test revised decision rules and information requirements against the sampled cases."
+  ],
+  "outputs": [
+    "Care purchasing decision-flow map",
+    "Returns and exception analysis",
+    "Panel and brokerage redesign test brief"
+  ],
+  "decision": "Leaders can decide which decisions belong where, what information is proportionate, and how exceptions should be escalated. The recommendation identifies changes that can be tested within existing authority and those needing further approval. It doesn't treat a lower number of panel meetings as proof of better control or better support.",
+  "clientContribution": [
+    "Relevant panel terms, brokerage guidance, and controlled case evidence",
+    "Practitioner, brokerage, finance, and panel participation",
+    "A sponsor able to agree and test operational decision changes"
+  ],
+  "engagement": "A fuller engagement can develop and test revised panel or brokerage routines in the selected service, including the information provided to decision-makers and the feedback returned to practitioners. It should track both delay and decision quality. Wider system changes, specialist assurance, or changes in delegated authority require separate client decisions and scope.",
+  "followOn": "Revisit the sample after the new arrangements are used. Examine repeat submissions, sourcing delays, exceptions, and the experience of practitioners and recipients. Check whether faster processing has merely moved a queue to providers or finance staff.",
+  "proof": {
+    "text": "We trace how cases and recommendations move through a service, including the information and authority needed at each decision. Bringing brokerage, practice, finance, and panel roles together helps distinguish a capacity problem from repeated checking, an unclear decision, or a purchasing constraint.",
+    "sourceUrls": [
+      "https://redquadrant.com/service-change/service-pressure-diagnostic/",
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will the review remove the panel?",
+      "answer": "That is one possible choice only if its purpose can be met more effectively elsewhere. The inquiry first examines what the panel decides, what it adds, and which cases need collective judgement. Its existence or removal isn't the measure of success."
+    },
+    {
+      "question": "Can confidential cases be used?",
+      "answer": "Use the minimum information necessary under the client's approved arrangements. Often the review can work with controlled summaries and staff explanations. Agree how case concerns are escalated without including unnecessary personal detail in working outputs."
+    },
+    {
+      "question": "Do we need to change the case-management system?",
+      "answer": "Not necessarily. A test may begin with clearer decisions or information using existing tools. If a system change is needed, establish the requirement from the work and commission the technical element separately rather than assuming software is the starting solution."
+    }
+  ],
+  "relatedSlugs": [
+    "provider-cost-and-fee-evidence",
+    "adult-social-care-front-door-review",
+    "commissioning-operating-model"
+  ]
+}
