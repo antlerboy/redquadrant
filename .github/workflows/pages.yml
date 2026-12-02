@@ -79,3 +79,28 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  verify-live:
+    name: Read back the published service pages
+    runs-on: ubuntu-latest
+    needs: deploy
+    steps:
+      - name: Check out the release
+        uses: actions/checkout@v6
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify the live release
+        env:
+          EXPECTED_RELEASE_SHA: ${{ github.sha }}
+        run: |
+          node scripts/write-offer-browser-manifest.mjs /tmp/rq-live-readback/manifest.json
+          node tests/published-offers.live.cjs /tmp/rq-live-readback/manifest.json /tmp/rq-live-readback/results.json https://redquadrant.com content/consulting-offers/pages
+      - name: Save the public readback record
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: published-service-readback
+          path: /tmp/rq-live-readback/results.json
+          if-no-files-found: error
