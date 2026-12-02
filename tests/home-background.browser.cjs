@@ -119,7 +119,7 @@ let server;
     await retrySurface.click({position:{x:5,y:5}});
     await denied.waitForFunction(() => {
       const video = document.querySelector('#home-landscape');
-      return !video.paused && video.readyState >= 2 && video.videoWidth > 0 && video.currentTime > 0;
+      return !video.paused && video.readyState >= 2 && video.videoWidth > 0 && video.currentTime > 0 && document.querySelector('.home-motion-surface').getAttribute('aria-checked') === 'true';
     });
     assert.equal(await retrySurface.getAttribute('aria-checked'), 'true');
     checks.push('Autoplay denied: truthful switch state; first background gesture retries and decodes video');
