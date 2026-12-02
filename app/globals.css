@@ -224,7 +224,7 @@ li+li{margin-top:.35em}
 .home-directory p,.home-directory li{font-size:1.05rem;line-height:1.55}
 .home-directory a{color:#78252a;text-underline-offset:.16em}
 .home-directory ul{margin:0;padding:0;list-style:none}
-.home-directory li{padding:.45rem 0;border-bottom:1px solid #ddd4cc}
+.home-directory li{padding:.45rem 0}
 .home-return{display:flex;align-items:center;gap:1rem;padding:1.25rem 0;flex-wrap:wrap}
 @media(max-width:740px){.home-directory{grid-template-columns:1fr}}
 
@@ -265,3 +265,11 @@ li+li{margin-top:.35em}
 @media(max-width:760px){.home-stage{height:auto;min-height:0}.home-stage-inner{min-height:0;padding:2.25rem 0 1.5rem;gap:1.75rem}.home-mission,.home-paths{position:static}.home-mission{width:auto;max-width:100%;margin:0}.home-paths{margin:0;align-items:start;gap:1.2rem}.home-paths .tool-shed p{margin-top:.4rem}.home-paths .tool-email{overflow-wrap:anywhere}}
 
 .footer-shed-wrap button,.footer-practice-row button{text-align:left}
+
+/* The landscape itself is the pause target; there are no playback buttons. */
+.home-motion-surface{position:absolute;inset:0}
+.home-motion-surface:focus-visible{outline-offset:-5px}
+.home-stage-shade{pointer-events:none}
+.home-stage-inner{pointer-events:none}
+.home-stage-inner :is(a,button,input,summary){pointer-events:auto}
+@media(prefers-reduced-motion:reduce){.home-motion-surface{pointer-events:none}}

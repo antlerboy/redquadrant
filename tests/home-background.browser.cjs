@@ -41,22 +41,31 @@ let server;
         await landscape.waitFor({ state: 'attached' });
         assert.equal(await page.getByRole('button', { name: /(?:play|pause) (?:background|animation)/i }).count(), 0);
         assert.equal(await page.locator('.home-motion-toggle').count(), 0);
-        assert.equal(await landscape.evaluate(video => video.controls || video.loop), false);
+        assert.equal(await landscape.evaluate(video => video.controls), false);
+        assert.equal(await landscape.evaluate(video => video.loop), true);
         assert.equal(await landscape.getAttribute('aria-hidden'), 'true');
         assert(await landscape.getAttribute('poster'));
         assert.match(await page.locator('.home-stage').evaluate(element => getComputedStyle(element).backgroundImage), /url\(/);
         if (reducedMotion === 'no-preference') {
           await page.waitForFunction(() => !document.querySelector('#home-landscape').paused, undefined, { timeout: 10000 });
-          await page.waitForFunction(() => {
-            const video = document.querySelector('#home-landscape');
-            return video.paused && !video.classList.contains('is-playing');
-          }, undefined, { timeout: 5500 });
+          // Catch the former regression: a timer stopped the video at 4.5 seconds.
+          await page.waitForTimeout(6200);
+          assert.equal(await landscape.evaluate(video => video.paused), false, 'Background must still move after six seconds');
           const seconds = await landscape.evaluate(video => video.currentTime);
-          assert(seconds > 0 && seconds < 5, `Decorative motion must end before five seconds, got ${seconds}`);
-          assert.equal(await landscape.evaluate(video => getComputedStyle(video).opacity), '0');
+          await page.waitForTimeout(300);
+          assert.notEqual(await landscape.evaluate(video => video.currentTime), seconds, 'Playback time must advance');
+          assert.equal(await landscape.evaluate(video => getComputedStyle(video).opacity), '1');
+          const surface = page.getByRole('switch', { name: 'Moving landscape background' });
+          await surface.click({ position: { x: 5, y: 5 } });
+          await page.waitForFunction(() => document.querySelector('#home-landscape').paused);
+          assert.equal(await surface.getAttribute('aria-checked'), 'false');
+          await surface.focus();
+          await page.keyboard.press('Space');
+          await page.waitForFunction(() => !document.querySelector('#home-landscape').paused);
           await page.emulateMedia({ reducedMotion: 'reduce' });
+          await page.waitForFunction(() => document.querySelector('#home-landscape').paused);
           await page.emulateMedia({ reducedMotion: 'no-preference' });
-          assert.equal(await landscape.evaluate(video => video.paused), true, 'Changing the preference must not restart finished motion');
+          await page.waitForFunction(() => !document.querySelector('#home-landscape').paused);
         } else {
           await page.waitForLoadState('networkidle');
           assert.equal(await landscape.evaluate(video => video.paused), true);
@@ -64,7 +73,14 @@ let server;
           assert.equal(await landscape.evaluate(video => getComputedStyle(video).display), 'none');
         }
         assert(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 2));
-        checks.push(`${width}px / ${reducedMotion}: no controls, still fallback, bounded motion, no overflow`);
+        assert.equal(await page.locator('.home-directory li').evaluateAll(items => items.every(item => getComputedStyle(item).borderBottomStyle === 'none')), true);
+        assert.equal(await page.locator('.home-directory a[href*="carbonreductionplan"]').count(), 0);
+        assert.equal(await page.locator('footer a[href*="carbonreductionplan"]').count(), 1);
+        const shed = page.locator('.tool-shed > a:not(.tool-email)');
+        await shed.click();
+        await page.waitForURL(/\/toolshed\/?$/);
+        assert.match(await page.locator('h1').textContent(), /Tool Shed/i);
+        checks.push(`${width}px / ${reducedMotion}: no buttons; persistent motion or reduced-motion still; background click and keyboard pause; footer carbon link; no grey list rules; Tool Shed click; no overflow`);
         await page.close();
       }
     }
