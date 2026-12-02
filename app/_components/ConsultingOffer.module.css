@@ -1,0 +1,11 @@
+.page{color:#000;text-align:left;font-family:inherit;font-style:normal;padding-block:2.5rem 4rem}
+.page :where(p,li,h1,h2,h3,nav){text-align:left;font-style:normal;overflow-wrap:anywhere}
+.page h1{max-width:30ch;font-size:clamp(2rem,4.2vw,2.65rem);line-height:1.16}
+.page p,.page li{max-width:76ch;font-size:1.075rem;line-height:1.65}
+.page section{margin-top:2.5rem;padding-top:1.25rem;border-top:1px solid var(--light-warm-grey)}
+.page h2{font-size:1.6rem;line-height:1.25}.page h3{font-size:1.2rem;line-height:1.35}
+.page li+li{margin-top:.55rem}.page a:focus-visible{outline:3px solid var(--rq-red);outline-offset:4px}
+.lead{font-size:1.2rem!important;line-height:1.65}.family{color:var(--rq-red);font-weight:700}.faq{margin-top:1.5rem}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}.grid article{padding-top:1rem;border-top:3px solid var(--rq-red)}.grid p{font-size:1rem}
+.finder{margin-top:1.5rem}.finder label{display:block;margin:.75rem 0;font-weight:700}.finder input[type=search]{display:block;width:min(100%,42rem);padding:.75rem;border:1px solid var(--warm-dark-grey);font:inherit;background:#fff;color:#000}.finder fieldset{margin:1rem 0;padding:1rem;border:1px solid var(--light-warm-grey)}.finder fieldset label{display:inline-flex;align-items:start;gap:.5rem;margin:.5rem 1.25rem .5rem 0;font-weight:400}.finder h4{margin:0 0 .5rem;font-size:1.15rem;text-transform:none;letter-spacing:normal;line-height:1.35}.finder input:focus-visible{outline:3px solid var(--rq-red);outline-offset:3px}
+@media(max-width:760px){.page{padding-top:1.5rem}.page h1{max-width:100%}.grid{grid-template-columns:1fr}.page p,.page li{font-size:1.05rem}}

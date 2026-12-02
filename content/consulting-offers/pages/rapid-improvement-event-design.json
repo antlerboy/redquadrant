@@ -1,0 +1,61 @@
+{
+  "id": "t30",
+  "family": "transformation",
+  "slug": "rapid-improvement-event-design",
+  "canonicalPath": "/offers/rapid-improvement-event-design/",
+  "h1": "Run an improvement event that changes the work",
+  "title": "Rapid improvement event design and support | RedQuadrant",
+  "description": "Design a bounded improvement event around one operational problem. Prepare evidence, secure decision authority, test changes, and agree follow-through.",
+  "audience": "Operational sponsors considering a focused improvement event for one service problem",
+  "intent": "Commission a prepared event that makes and tests practical changes, with follow-through.",
+  "trigger": "A workshop is planned, but participants lack the evidence, authority, or implementation time to change the work.",
+  "answer": "Design an improvement event around one operational problem that participants have authority to change. Preparation establishes the evidence, scope, people, and decisions needed. The event then develops and tests practical changes rather than ending with an unowned list of ideas. The commission includes a clear follow-through arrangement so the sponsor can decide what to adopt, what requires further testing, and what cannot be resolved within the event's boundary.",
+  "symptoms": [
+    "Previous workshops produced actions that did not enter ordinary management or delivery routines.",
+    "Participants are asked to redesign work without the people who make its key decisions.",
+    "The event boundary is so broad that every action depends on another programme."
+  ],
+  "initialWork": [
+    "Choose one manageable operational problem and check whether a focused event is an appropriate intervention.",
+    "Prepare a case-grounded baseline, participants, decision authority, and practical testing arrangements.",
+    "Facilitate the event and initial test, recording decisions, changes made, unresolved dependencies, and follow-through owners."
+  ],
+  "outputs": [
+    "A prepared event brief with evidence, authority, boundary, and intended decisions.",
+    "A tested change record showing what happened and what remains a proposal.",
+    "An adoption and follow-through plan integrated with the service's management routine."
+  ],
+  "decision": "The sponsor can adopt a demonstrated change, continue a test, or commission a different kind of inquiry where the problem exceeds the event's scope. The event should provide a practical decision rather than imply that a fixed format can resolve every service pressure. Conditions that prevented action need to be recorded and owned.",
+  "clientContribution": [
+    "A sponsor able to authorise changes within the chosen boundary.",
+    "Practitioners, affected partners, and relevant user evidence, with time for preparation and follow-through.",
+    "Access to the work, information, and practical setting needed for a bounded test."
+  ],
+  "engagement": "Wider support can help implement changes, resolve dependencies, or develop internal facilitators through practice. A sequence of events should follow actual service decisions, not become a programme of workshops for its own sake. Technical, workforce, or policy changes need their appropriate owners and may require separately scoped work.",
+  "followOn": "Review the changed work after the event and compare it with the baseline. Confirm whether the service has retained the new routine, whether staff added informal work to make it function, and whether the intended effect reached the people using the service.",
+  "proof": {
+    "text": "We run rapid improvement work around a defined service problem, with preparation and follow-through. The event brings people who can change the work together to test practical changes, record what happened, and decide what can be adopted or needs further work.",
+    "sourceUrls": [
+      "https://redquadrant.com/transformation-and-change/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can the event be a single day?",
+      "answer": "The format should follow the problem and decisions. Preparation and follow-through remain necessary even where the facilitated session is short; confirm the full scope rather than count workshop days alone."
+    },
+    {
+      "question": "What if the cause is not understood?",
+      "answer": "A diagnostic may be the better first commission. An event can investigate some questions, but it should not force a solution before the evidence is sufficient."
+    },
+    {
+      "question": "Can our staff facilitate future events?",
+      "answer": "That can be a separately agreed capability objective. Practise with feedback and review the quality of decisions and changes, rather than assume observation alone transfers the skill."
+    }
+  ],
+  "relatedSlugs": [
+    "service-pressure-diagnostic",
+    "service-measures-and-management-routines",
+    "transformation-learning-transfer"
+  ]
+}

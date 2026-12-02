@@ -1,0 +1,62 @@
+{
+  "id": "c18",
+  "family": "commissioning",
+  "slug": "children-placement-sufficiency-review",
+  "canonicalPath": "/offers/children-placement-sufficiency-review/",
+  "h1": "Test the placement sufficiency plan against actual need",
+  "title": "Children's placement sufficiency review | RedQuadrant",
+  "description": "Examine one children's placement segment through needs, availability, decisions, and cost. Choose a credible next step for local provision and commissioning.",
+  "audience": "Children's commissioners, placement leads, and directors of children's services",
+  "intent": "Choose the next provision or commissioning action for a defined placement gap",
+  "trigger": "A sufficiency plan lists ambitions while urgent placements continue to be purchased through difficult searches.",
+  "answer": "Review one part of the placement picture where the council faces a real choice about provision or commissioning. Compare the needs described in planning evidence with the places that can actually be used and the decisions made during recent searches. The opening commission distinguishes a shortage of places from mismatches in support, location, timing, or purchasing arrangements. It gives leaders a grounded next decision without assuming that an overall capacity number describes the options available to an individual child.",
+  "symptoms": [
+    "Headline capacity appears adequate while placement searches repeatedly fail.",
+    "Plans use categories that conceal materially different support needs.",
+    "Urgent purchases dominate while development proposals lack a clear decision basis."
+  ],
+  "initialWork": [
+    "Choose one placement segment and the development or purchasing decision to inform.",
+    "Review a controlled sample of searches alongside needs, availability, and cost evidence.",
+    "Test the apparent gap and credible responses with commissioning, placement, and service leaders."
+  ],
+  "outputs": [
+    "Placement need-and-availability comparison",
+    "Search-friction and assumptions note",
+    "Prioritised sufficiency action and evidence brief"
+  ],
+  "decision": "The sponsor can decide whether to develop provision, change a purchasing arrangement, improve matching information, or investigate a particular group further. Each option identifies the capacity, partnership, and resource conditions required. The review should show what is unknown and avoid presenting a consultancy model as a substitute for professional decisions about individual children.",
+  "clientContribution": [
+    "Placement strategy, market information, and appropriately controlled search evidence",
+    "Commissioning and operational staff able to explain placement decisions",
+    "Agreed arrangements for relevant young-person and family perspectives"
+  ],
+  "engagement": "A wider engagement can develop the selected commissioning option, test provider interest, and build a practical delivery or procurement brief. It should consider the support around a placement and the effect on connected services. Specialist children's-service, financial, property, or procurement input must be explicitly agreed, with the client retaining its responsibilities for individual placement decisions.",
+  "followOn": "Compare subsequent searches and placements with the original assumptions. Review whether the intended group can use the new provision, what remains difficult to find, and whether changes have created new pressure in another segment or locality.",
+  "proof": {
+    "text": "Our children’s services work covers commissioning, sufficiency, placement markets, and care-leaver pathways. We compare a placement plan with the needs it must meet, the provision available, and the commissioning choices still open. The scope identifies the local evidence and specialist contributions needed for that decision.",
+    "sourceUrls": [
+      "https://redquadrant.com/services/",
+      "https://redquadrant.com/offers/commissioning-and-public-value/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will the review produce a complete sufficiency strategy?",
+      "answer": "The opening purchase tests one defined gap and the decision it creates. A complete strategy would require an agreed wider population, evidence base, and scope. Starting with the most consequential uncertainty can make that later work more useful."
+    },
+    {
+      "question": "Can provider capacity figures be used as they stand?",
+      "answer": "Use them as a source to test. A place listed as available may not meet the needs, timing, or conditions of a particular search. The review should distinguish nominal capacity from provision the commissioning team can actually use."
+    },
+    {
+      "question": "Is this a placement brokerage service?",
+      "answer": "No. It examines the arrangement behind repeated searches and strategic choices. Finding or authorising an individual placement remains with the client's service. Any operational brokerage support would need a separate, explicit commission and capability check."
+    }
+  ],
+  "relatedSlugs": [
+    "children-placement-capacity-purchasing",
+    "preparing-for-adulthood-commissioning",
+    "provider-cost-and-fee-evidence"
+  ]
+}

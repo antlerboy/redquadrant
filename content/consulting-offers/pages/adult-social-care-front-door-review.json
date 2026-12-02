@@ -1,0 +1,62 @@
+{
+  "id": "c02",
+  "family": "commissioning",
+  "slug": "adult-social-care-front-door-review",
+  "canonicalPath": "/offers/adult-social-care-front-door-review/",
+  "h1": "Find what is creating pressure at the adult social care front door",
+  "title": "Adult social care access and repeat-contact review | RedQuadrant",
+  "description": "Follow real enquiries through one adult social care access route. Decide what needs capacity, a clearer decision, or a change beyond the front door.",
+  "audience": "Directors and heads of adult social care, access managers, and improvement sponsors who can authorise work across an entry route and its receiving teams.",
+  "intent": "Choose the next change to one adult social care access route, using evidence about what happens after contact.",
+  "trigger": "The dashboard counts contacts and referrals, but staff cannot explain why people return, wait, or leave without useful help.",
+  "answer": "A lower contact count can hide a harder journey. Before changing staffing or introducing a new access tool, follow a varied sample of enquiries from first contact to the next meaningful outcome. This review gives the service owner a choice about one route: add capacity, repair a decision or handover, test a different conversation, or investigate a constraint elsewhere. It includes enquiries that receive information or no further action, so apparently completed contacts do not disappear from the inquiry.",
+  "symptoms": [
+    "Residents or carers repeat their story, and staff repeat checks already completed elsewhere.",
+    "The access team and receiving services disagree about what a useful referral contains.",
+    "A proposed saving or digital change assumes contacts can be removed without checking what people still need."
+  ],
+  "initialWork": [
+    "Agree the decision, the entry route, and a sample covering different needs, outcomes, repeat contacts, and routes back into the service. Record who and what the sample misses.",
+    "Trace the work with access staff and receiving teams. Compare recorded outcomes with what can reasonably be learned about the person’s next step; agree lawful access and any supported participation before collecting evidence.",
+    "Test competing explanations with the sponsor. Select one change small enough to observe, with a baseline, measures of waiting and repeat work, and checks for people who might lose access."
+  ],
+  "outputs": [
+    "An enquiry-to-outcome map, with sample boundaries, unresolved cases, and the work created at each handover.",
+    "A pressure account separating demand, avoidable repeat work, capacity, and constraints outside the access team.",
+    "A decision brief for one test: owner, participating teams, measures, safeguards, review point, and conditions for stopping or extending it."
+  ],
+  "decision": "The service sponsor chooses a bounded test or commissions a defined piece of additional evidence. Acceptance means each recommendation can be traced to observed work and its limits; it does not depend on a promised whole-service saving.",
+  "clientContribution": [
+    "Name the service sponsor, operational lead, and receiving teams needed to trace one access route. State the decision date and who can authorise a test.",
+    "Provide controlled access to a proportionate case sample, contact definitions, waiting information, complaints, and previous improvement work.",
+    "Agree staff time and any supported participation. Keep identifiable case records out of the initial enquiry."
+  ],
+  "engagement": "A follow-through commission can support the agreed test and examine whether it improves the person’s next step as well as the team’s workload. Wider pathway, commissioning, workforce, or technology changes follow a separate decision. The client retains care decisions and statutory responsibilities; any clinical, legal, data, or safeguarding input needed for the change is explicitly assigned.",
+  "followOn": "If the evidence points to a provider relationship or a homecare arrangement, take that finding into a specific commissioning review. If managers need to learn how to run the inquiry themselves, consider an applied team learning route with the PSTA. Neither is a condition of buying the initial review.",
+  "proof": {
+    "text": "CQC’s 2025/26 account describes delays in access and assessment. We follow enquiries beyond the first contact, working with commissioners and receiving teams to see what help people reach, where work repeats, and which change is worth testing.",
+    "sourceUrls": [
+      "https://www.cqc.org.uk/publications/major-report/state-care/2025-2026/asc",
+      "https://redquadrant.com/commissioning/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can this establish whether we need more staff?",
+      "answer": "It can show where capacity appears insufficient and what further measurement is needed. A short sample will not establish a precise establishment figure for every season or type of need. Test changes against the work and access consequences before making a staffing decision."
+    },
+    {
+      "question": "What if most contacts end with information or no further action?",
+      "answer": "Include a proportion of those contacts. Check what the recorded outcome means and whether people return or reach useful support. Do not assume that a closed contact is either success or failure without examining the circumstances."
+    },
+    {
+      "question": "What should we send with an enquiry?",
+      "answer": "Send the route, the pressure you need to understand, the decision date, the sponsor, and what evidence already exists. Keep personal case information in your controlled systems. Scope and access arrangements are agreed before work starts."
+    }
+  ],
+  "relatedSlugs": [
+    "adult-social-care-prevention-investment",
+    "joint-discharge-commissioning",
+    "commissioning-and-public-value"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "g05",
+  "family": "governance",
+  "slug": "risk-escalation-review",
+  "canonicalPath": "/offers/risk-escalation-review/",
+  "h1": "Test whether serious concerns reach the right decision-maker",
+  "title": "Risk escalation review | RedQuadrant",
+  "description": "Trace how a concern becomes a senior decision, identify delays or missing authority, and test clearer escalation arrangements against real examples.",
+  "audience": "Chief executives, risk leads, and directors concerned about delayed escalation",
+  "intent": "Commission a practical review of escalation from a defined operational area to its authorising body.",
+  "trigger": "A serious concern reached senior leaders late, or a team repeatedly escalates the same problem without receiving a usable decision.",
+  "answer": "A risk escalation review follows selected concerns from the point at which someone noticed a problem to the person or body able to act. It examines thresholds, information, authority, feedback, and the conditions that make people raise or withhold concerns. We test the current route with recent examples and a practical scenario. The initial work produces a revised route for the client to authorise, including urgent exceptions and a way to check that escalation leads to action.",
+  "symptoms": [
+    "Frontline concerns are repeatedly summarised until their consequences disappear from the report.",
+    "The same risk appears at several meetings without a named decision-maker.",
+    "Staff receive no explanation of what happened after they raised an issue."
+  ],
+  "initialWork": [
+    "Agree one escalation route, any immediate safeguarding or operational boundaries, and a small set of recent examples.",
+    "Trace how information, interpretation, and responsibility changed at each handover, including the response to the originator.",
+    "Run a scenario with the relevant roles and refine thresholds, actions, timing, and feedback requirements."
+  ],
+  "outputs": [
+    "A map of the route showing where concerns waited, changed meaning, or lost ownership.",
+    "A proposed escalation protocol with thresholds, urgent exceptions, authority, and response expectations.",
+    "A scenario record and review measures that test whether decisions follow escalation."
+  ],
+  "decision": "Leaders can decide which concerns need a different route, where authority or response capacity is missing, and how to distinguish routine management from exceptional escalation. The result should make it easier to act on a concern and explain the action taken. It cannot guarantee that every future concern will be recognised or reported.",
+  "clientContribution": [
+    "An accountable sponsor and a safe route for handling concerns disclosed during the work.",
+    "Access to selected records and contributors without collecting unnecessary personal information.",
+    "Participation from the roles that raise, receive, assess, decide, and feed back on concerns."
+  ],
+  "engagement": "A full engagement can support several connected escalation routes, manager practice, board reporting, and the trial of revised arrangements. Where culture or fear affects reporting, it may need facilitated conversations and leadership action alongside process changes. Formal investigations, whistleblowing case handling, and specialist safeguarding reviews require separate arrangements and appropriately qualified people.",
+  "followOn": "Follow-on support can sample subsequent escalations, check the quality and timeliness of responses, and revisit thresholds when circumstances change. It can also help managers practise difficult escalation decisions without using identifiable personal cases unnecessarily.",
+  "proof": {
+    "text": "We connect operational concerns to the people with authority to act. Working through examples of escalation shows what information travels, where a concern waits, and whether responsibility is clear when the usual route fails.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this an investigation into an incident?",
+      "answer": "The first scope examines how the route works. An incident investigation has different evidence, independence, confidentiality, and professional requirements and must be commissioned explicitly if needed."
+    },
+    {
+      "question": "Will you interview people confidentially?",
+      "answer": "Agree information handling and the limits of confidentiality before interviews. Immediate concerns must follow the agreed client route; no blanket promise of secrecy should prevent necessary action."
+    },
+    {
+      "question": "Can this include the board?",
+      "answer": "Yes, when the board is part of the selected route. The review tests whether the board receives the question it needs to decide and whether its response reaches the people expected to act."
+    }
+  ],
+  "relatedSlugs": [
+    "board-assurance-review",
+    "cross-boundary-escalation-test",
+    "delegated-authority-review"
+  ]
+}

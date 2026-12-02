@@ -1,0 +1,62 @@
+{
+  "id": "c15",
+  "family": "commissioning",
+  "slug": "provider-cost-and-fee-evidence",
+  "canonicalPath": "/offers/provider-cost-and-fee-evidence/",
+  "h1": "Build a shared evidence base for provider fee decisions",
+  "title": "Provider cost and fee evidence review | RedQuadrant",
+  "description": "Examine one provider fee decision through delivery requirements, cost assumptions, and uncertainty. Establish usable evidence before negotiating a new arrangement.",
+  "audience": "Commissioning directors, market leads, and finance partners",
+  "intent": "Decide what evidence is needed to support a defined provider fee or payment-model choice",
+  "trigger": "Fee discussions have stalled because the parties use incompatible assumptions about the work and its costs.",
+  "answer": "Review the evidence behind one provider fee or payment-model decision. Establish what service is being costed, which delivery assumptions differ, and how costs change when requirements or volumes change. The initial commission produces a common comparison framework and identifies the information still needed. It doesn't assert that a single rate is fair for every arrangement or turn incomplete provider returns into a precise conclusion about what the whole market can afford to deliver.",
+  "symptoms": [
+    "The same cost label means different things in council and provider returns.",
+    "Proposed rates are compared without matching service requirements.",
+    "Negotiations revisit totals because underlying staffing or utilisation assumptions remain unclear."
+  ],
+  "initialWork": [
+    "Define one fee decision and the relevant service, provider segment, and delivery requirements.",
+    "Review available cost information with finance colleagues and agreed provider contributors.",
+    "Test the comparison framework against selected examples and record uncertainty and missing evidence."
+  ],
+  "outputs": [
+    "Provider cost definitions and assumptions register",
+    "Comparable scenario framework",
+    "Fee-decision evidence and further-work note"
+  ],
+  "decision": "The commissioner can decide whether current evidence is sufficient for the next negotiation or payment-model choice, and what further analysis would materially change it. The note distinguishes observed costs from assumptions and proposed allowances. It leaves fee setting and commercial commitments with the authorised client decision-makers and identifies any specialist financial assurance required.",
+  "clientContribution": [
+    "The proposed fee decision, service requirements, and existing cost material",
+    "A finance lead able to challenge assumptions and definitions",
+    "Agreed provider participation and secure handling of commercial evidence"
+  ],
+  "engagement": "A further phase can develop the agreed scenarios, gather proportionate missing evidence, and test consequences of alternative payment arrangements. It should connect cost analysis with quality, capacity, and continuity. Specialist accounting, formal assurance, negotiation authority, and any market-wide fee-setting exercise need explicit agreement rather than being assumed within the initial evidence review.",
+  "followOn": "Compare the assumptions with delivery after a fee or model change. Review volumes, capacity, and requirements that moved materially, and agree how evidence will be updated. Do not treat the initial model as a permanent description of providers' costs.",
+  "proof": {
+    "text": "We examine provider costs alongside service requirements, market conditions, and the work being purchased. Commissioners and finance colleagues can then see which assumptions are supported, which need further evidence, and how different payment choices would affect delivery.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/commissioning-and-public-value/",
+      "https://redquadrant.com/service-change/service-pressure-diagnostic/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Does this establish a fair cost of care?",
+      "answer": "The review establishes definitions, evidence, and assumptions for the specified decision. Any formal or specialist exercise must be scoped on its own terms with the appropriate expertise. No universal rate or statutory assurance is implied by this offer."
+    },
+    {
+      "question": "Will providers' detailed costs be published?",
+      "answer": "Commercial working evidence should remain within the client's agreed access arrangements. Decide in advance what can be shared and in what form. An aggregated public summary requires its own disclosure check and should not identify an individual provider through inference."
+    },
+    {
+      "question": "Can we start when provider information is incomplete?",
+      "answer": "Yes. The first task may be to identify which missing information matters and which assumptions can be tested another way. The output should show that uncertainty rather than fill gaps with invented averages or unverified industry benchmarks."
+    }
+  ],
+  "relatedSlugs": [
+    "homecare-commissioning-model-review",
+    "care-market-fragility-contingency-review",
+    "supported-living-commissioning-review"
+  ]
+}

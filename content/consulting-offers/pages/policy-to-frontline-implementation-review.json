@@ -1,0 +1,61 @@
+{
+  "id": "t33",
+  "family": "transformation",
+  "slug": "policy-to-frontline-implementation-review",
+  "canonicalPath": "/offers/policy-to-frontline-implementation-review/",
+  "h1": "Find where a policy becomes unworkable in practice",
+  "title": "Policy-to-frontline implementation review | RedQuadrant",
+  "description": "Trace one policy or procedure into frontline decisions. Identify conflicting rules, hidden work, and service consequences, then agree changes with accountable owners.",
+  "audience": "Policy and service owners whose intended change is not working in frontline practice",
+  "intent": "Decide whether to change a policy, its interpretation, or the operating arrangements around it.",
+  "trigger": "Staff rely on workarounds to deliver an approved policy, while managers describe the problem as inconsistent compliance.",
+  "answer": "Follow one policy or procedure into the decisions staff make in ordinary and difficult cases. Compare the intended purpose with the rules, information, resources, and measures that shape implementation. The commission distinguishes unclear guidance from conflicting requirements, missing capability, and a design that cannot work as intended. It gives accountable owners a grounded choice about changing the rule, its interpretation, the service arrangements, or the support around it.",
+  "symptoms": [
+    "Staff maintain informal exceptions because the published procedure does not fit recurring cases.",
+    "Two policies require incompatible actions from the same practitioner.",
+    "Managers ask for compliance without providing the information, authority, or time the procedure assumes."
+  ],
+  "initialWork": [
+    "Agree one policy and the implementation decision, including the owner able to change or interpret it.",
+    "Trace representative and exceptional cases with frontline staff, managers, and affected people, comparing intended and actual decisions.",
+    "Test alternative guidance or operating changes and identify matters requiring formal policy or specialist approval."
+  ],
+  "outputs": [
+    "A policy-to-practice account linking rules, decisions, workarounds, and service consequences.",
+    "A comparison of rule, guidance, capability, and operating options with constraints visible.",
+    "A change and approval brief naming the owners, test conditions, and evidence for adoption."
+  ],
+  "decision": "The policy and service owners can decide what should change and who has authority to change it. The account should avoid treating every workaround as misconduct or every difference as useful discretion. It identifies where a local repair is possible and where a wider legal, professional, financial, or political decision is required.",
+  "clientContribution": [
+    "The policy owner, service sponsor, and staff who apply the procedure.",
+    "Current policy, guidance, measures, and approved case evidence, including difficult examples.",
+    "Relevant specialist owners able to distinguish changeable local arrangements from externally imposed requirements."
+  ],
+  "engagement": "Implementation can test revised guidance, decisions, information, and management support. Formal policy approval and any legal or professional interpretation remain with the responsible owners. The work should preserve a route for staff and people affected to report consequences that were not anticipated in the revised design.",
+  "followOn": "Review actual cases after the change and compare service consequences with the intended purpose. Check whether workarounds disappear, become legitimate choices, or move elsewhere. Amend the guidance and supporting arrangements where experience reveals a further conflict or an unanticipated effect.",
+  "proof": {
+    "text": "We follow a policy into the work people do to apply it. Comparing ordinary and difficult cases reveals where the wording, interpretation, authority, or operating arrangement gets in the way, giving the owner a practical basis for deciding what should change.",
+    "sourceUrls": [
+      "https://redquadrant.com/transformation-and-change/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this a compliance investigation?",
+      "answer": "No. This remit examines how a policy operates. A formal investigation, audit, or legal interpretation requires a separate remit, authority, and suitable specialist input."
+    },
+    {
+      "question": "Can frontline staff challenge the policy?",
+      "answer": "Their evidence is necessary to understand implementation. The accountable owner decides what can change and which matters require a formal approval or wider authority."
+    },
+    {
+      "question": "What if the rule cannot change?",
+      "answer": "Identify the constraint accurately and examine legitimate choices in information, sequencing, capability, or support. Do not propose a local workaround that exceeds the service's authority."
+    }
+  ],
+  "relatedSlugs": [
+    "systems-change",
+    "service-measures-and-management-routines",
+    "change-impact-and-workforce-transition"
+  ]
+}

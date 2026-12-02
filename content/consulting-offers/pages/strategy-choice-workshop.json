@@ -1,0 +1,61 @@
+{
+  "id": "g10",
+  "family": "governance",
+  "slug": "strategy-choice-workshop",
+  "canonicalPath": "/offers/strategy-choice-workshop/",
+  "h1": "Choose between competing strategic directions",
+  "title": "Strategy choice workshop | RedQuadrant",
+  "description": "Work through a real strategic choice, test what each option requires and gives up, and leave with a clear decision record or a focused evidence request.",
+  "audience": "Chief executives, boards, and executive teams facing competing strategic directions",
+  "intent": "Buy preparation and facilitation for one strategic choice that cannot be resolved by adding every priority to the plan.",
+  "trigger": "The strategy lists several ambitions that compete for the same capacity, and leaders need to decide what to pursue, defer, or stop.",
+  "answer": "A strategy choice workshop helps leaders compare a small number of credible directions before committing people and resources. Preparation makes the options, constraints, assumptions, and consequences explicit. The facilitated session then tests what each direction would require and what the organisation would give up. The initial commission ends with a decision record, conditions, or a specific further evidence request. It doesn't promise consensus, produce a complete strategy, or substitute a generic ambition-setting exercise for the actual choice.",
+  "symptoms": [
+    "The plan contains more priorities than the organisation can credibly resource.",
+    "Different leaders support the same wording while expecting incompatible action.",
+    "A favoured direction has never been compared with the consequences of continuing current work."
+  ],
+  "initialWork": [
+    "Agree one strategic choice, the decision authority, the real constraints, and a manageable set of alternatives.",
+    "Prepare an option brief with contributors, making assumptions and trade-offs visible without pretending uncertain forecasts are facts.",
+    "Facilitate the choice and write down commitments, deferred questions, dissent, and the conditions for revisiting it."
+  ],
+  "outputs": [
+    "A strategic choice brief setting out alternatives, requirements, trade-offs, and uncertainties.",
+    "A decision record explaining what was selected, rejected, deferred, and why.",
+    "A short action and review schedule linking the choice to the next commitments."
+  ],
+  "decision": "The authorising group can select a direction, narrow the options, or request a particular piece of evidence before commitment. It can also decide that an ambition cannot be pursued with current capacity. The value lies in making the consequence explicit, including the work that must stop or change, rather than adding another priority to an already crowded plan.",
+  "clientContribution": [
+    "A sponsor and participants with authority over the strategic choice and affected resources.",
+    "Available evidence about demand, performance, commitments, capacity, and external conditions.",
+    "Willingness to consider alternatives and state what the organisation cannot do simultaneously."
+  ],
+  "engagement": "A full engagement can develop options, involve affected stakeholders, and connect the selected direction to an operating and delivery approach. That work needs its own scope and access to relevant evidence. Where the choice involves specialist market, financial, legal, or technical questions, appropriate analysis should be commissioned rather than inferred from a facilitated conversation alone.",
+  "followOn": "Follow-on support can test the chosen direction against emerging evidence, examine whether resource decisions match it, and help leaders communicate the practical implications. A later review can distinguish a changed situation from a failure to implement the original choice.",
+  "proof": {
+    "text": "We prepare consequential choices so leaders can examine the alternatives, evidence, and trade-offs directly. The work turns competing ambitions into a decision about direction and commitment, with a record of the assumptions and conditions that should be revisited.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will the workshop produce our strategy?",
+      "answer": "It produces a record of one strategic choice and its implications. A complete strategy requires further decisions, evidence, and involvement, which can be separately scoped where needed."
+    },
+    {
+      "question": "What if leaders already prefer an option?",
+      "answer": "A preferred option can be tested, provided alternatives and disconfirming evidence remain open for examination. If approval is predetermined, the session should be described accurately as implementation planning."
+    },
+    {
+      "question": "Can we include external stakeholders?",
+      "answer": "Yes, where their knowledge, authority, or experience is needed. Agree their role beforehand and distinguish contributing to the inquiry from holding the authority to make the organisation's decision."
+    }
+  ],
+  "relatedSlugs": [
+    "strategy-assumptions-stress-test",
+    "strategy-to-decisions-review",
+    "board-decision-review"
+  ]
+}

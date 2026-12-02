@@ -1,0 +1,61 @@
+{
+  "id": "t09",
+  "family": "transformation",
+  "slug": "systems-change",
+  "canonicalPath": "/systems-change/",
+  "h1": "Investigate a problem that keeps returning across organisations",
+  "title": "Systems change diagnostic | RedQuadrant",
+  "description": "Investigate one recurring problem that crosses organisational boundaries. Compare perspectives, constraints, and incentives, then agree feasible tests.",
+  "audience": "Public-service sponsors facing a recurring problem no single organisation can resolve",
+  "intent": "Commission a cross-boundary inquiry and select experiments within real authority.",
+  "trigger": "Each organisation has improved its own part, but the shared problem returns or appears elsewhere.",
+  "answer": "Investigate one named problem with the people who create, experience, and manage it across organisational boundaries. Compare their accounts and examine the rules, measures, resources, and relationships that keep the pattern going. The work turns competing explanations into questions that can be tested. It produces a small set of feasible changes, with owners and review conditions, while distinguishing local choices from decisions that need a wider sponsor or a different boundary.",
+  "symptoms": [
+    "A referral meets one organisation's rules but is repeatedly rejected by the next.",
+    "Partners agree a common ambition while their measures reward incompatible actions.",
+    "A local fix improves one team's position and recreates the difficulty for another."
+  ],
+  "initialWork": [
+    "Agree one recurring pattern, a sponsoring decision, and whose experience must be represented.",
+    "Compare cases and perspectives, tracing how constraints and responses reproduce the difficulty.",
+    "Design a small portfolio of bounded tests with owners, review dates, and signals of harm or displacement."
+  ],
+  "outputs": [
+    "A map of perspectives, dependencies, and constraints grounded in the inquiry evidence.",
+    "A tested account of the recurring pattern, with uncertainty and disputed interpretations retained.",
+    "An experiment and decision record showing what can change now and what needs wider authority."
+  ],
+  "decision": "The group can choose where to intervene without pretending there is one uncontested account of the problem. The sponsor can authorise local tests, seek a wider decision, change the inquiry boundary, or stop a proposal that only moves the problem. Each choice has an owner and an observable consequence to review.",
+  "clientContribution": [
+    "A sponsor able to convene the relevant organisations and act on decisions within their authority.",
+    "People with different operational and lived perspectives, including those affected by proposed changes.",
+    "Relevant cases, agreements, measures, and permission for the bounded inquiry and tests."
+  ],
+  "engagement": "Full change support can help participants run experiments, compare consequences, and adapt their working arrangements. It needs continuing access to decisions and a shared way to review evidence. A facilitated agreement is useful only if the organisations can change the rules, resources, or routines that sustain the problem.",
+  "followOn": "Review experiments together and revise the account when the system responds differently from expectations. Keep track of effects outside the sponsoring organisations and retain a route for people who experience a change to challenge the group's interpretation.",
+  "proof": {
+    "text": "Our system leadership work combines focused conversations, inquiry into the wider situation, and facilitated work with the people who hold different parts of a problem. We preserve different perspectives, identify decisions and escalation routes, and agree practical actions with a way to review what they change.",
+    "sourceUrls": [
+      "https://redquadrant.com/system-leadership/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Do we need agreement on the cause before starting?",
+      "answer": "No. Different explanations are part of the inquiry. The useful agreement is about the problem to investigate, access to evidence, and how decisions about tests will be made."
+    },
+    {
+      "question": "Can a workshop solve the problem?",
+      "answer": "A workshop can expose differences and agree tests. Changing the pattern usually requires action in ordinary work and a review of what happened."
+    },
+    {
+      "question": "What if nobody has authority over the whole system?",
+      "answer": "Identify what each participant can change, where joint decisions are possible, and which constraints need another sponsor. Avoid assigning a collective action that nobody can authorise."
+    }
+  ],
+  "relatedSlugs": [
+    "joined-up-service-redesign",
+    "policy-to-frontline-implementation-review",
+    "transformation-under-pressure"
+  ]
+}

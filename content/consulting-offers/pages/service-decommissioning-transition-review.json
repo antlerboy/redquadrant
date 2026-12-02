@@ -1,0 +1,62 @@
+{
+  "id": "c31",
+  "family": "commissioning",
+  "slug": "service-decommissioning-transition-review",
+  "canonicalPath": "/offers/service-decommissioning-transition-review/",
+  "h1": "Test the consequences before decommissioning a service",
+  "title": "Service decommissioning and transition | RedQuadrant",
+  "description": "Examine what stopping or replacing one service would change for people, partners, and resources. Establish transition conditions before a final commissioning decision.",
+  "audience": "Service directors, commissioners, and accountable change sponsors",
+  "intent": "Decide whether a proposed service exit or replacement has a credible transition path",
+  "trigger": "A budget or contract proposal assumes a service can stop before its dependencies and replacement arrangements are understood.",
+  "answer": "Test one proposed service exit or replacement through the work and support that must continue. Identify who uses the service, what other arrangements depend on it, and which tasks or costs move if it stops. The first review compares the proposed transition with actual delivery and the experience of people affected. It gives the sponsor conditions for a final decision, including gaps that must be resolved. It doesn't treat a contract end date as evidence that a safe, workable handover exists.",
+  "symptoms": [
+    "The saving assumes activity disappears when the contract ends.",
+    "Replacement capacity is described but not confirmed as usable.",
+    "Staff and partner organisations hold different assumptions about the handover."
+  ],
+  "initialWork": [
+    "Define one service exit or replacement proposal and the decision still open.",
+    "Map users, work, information, resource commitments, and connected service dependencies.",
+    "Test a transition scenario with affected-person, delivery, commissioner, and relevant specialist input."
+  ],
+  "outputs": [
+    "Service exit consequence and dependency map",
+    "Transition readiness and evidence-gap register",
+    "Proceed, revise, or defer decision conditions"
+  ],
+  "decision": "The authorised sponsor can decide whether the transition is ready, which conditions must be met, or whether the proposal needs revision or further review. The paper distinguishes costs removed from costs transferred and identifies responsibility for continued support. It doesn't replace the client's formal consultation, legal, workforce, or individual decision processes.",
+  "clientContribution": [
+    "The proposal, contract or funding timetable, and confirmed decision boundaries",
+    "Current service, resource, and dependency information",
+    "Access to affected people, providers, partners, and relevant client specialists"
+  ],
+  "engagement": "If the proposal proceeds, a further engagement can develop and support the transition plan, test handovers, and track unresolved dependencies. It needs explicit owners and a route for exceptions before implementation. Formal legal advice, communications, procurement, workforce processes, and operational care decisions require the client's agreed arrangements and any separately commissioned expertise.",
+  "followOn": "Review the position after the handover, including people who lost contact, delayed work, and costs appearing elsewhere. Compare the actual outcome with the decision conditions. Keep a route for addressing consequences that emerge after the original service has ended.",
+  "proof": {
+    "text": "We compare service choices through their consequences for people, work, and whole cost. Before an exit or replacement proceeds, we trace where support and responsibility would move, test the transition assumptions, and identify decisions that must be resolved while the existing service is still operating.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/commissioning-and-public-value/",
+      "https://redquadrant.com/service-change/service-pressure-diagnostic/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can the review challenge the exit proposal?",
+      "answer": "The sponsor must state what is open. If the decision can change, the review should test whether exit remains credible. If it is fixed, commission a transition review that is explicit about the boundary, rather than implying a consultation on a choice already made."
+    },
+    {
+      "question": "Is a replacement contract enough?",
+      "answer": "It is part of the evidence, alongside usable capacity, information, handovers, and individual arrangements. The review should test the route from the old service into the replacement and identify what happens when an ordinary case doesn't fit."
+    },
+    {
+      "question": "Will this confirm the legal process?",
+      "answer": "No legal assurance is implied by this scope. The review identifies where specialist advice or formal client processes are needed. Those should be arranged explicitly before a final decision or implementation, using the client's responsible advisers."
+    }
+  ],
+  "relatedSlugs": [
+    "commissioned-programme-evaluation",
+    "care-market-fragility-contingency-review",
+    "leaving-care-accommodation-pathway"
+  ]
+}

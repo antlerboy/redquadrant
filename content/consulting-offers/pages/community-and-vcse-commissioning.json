@@ -1,0 +1,62 @@
+{
+  "id": "c24",
+  "family": "commissioning",
+  "slug": "community-and-vcse-commissioning",
+  "canonicalPath": "/offers/community-and-vcse-commissioning/",
+  "h1": "Review how community and voluntary-sector work is funded",
+  "title": "Community and VCSE commissioning review | RedQuadrant",
+  "description": "Examine one community funding arrangement through purpose, access, provider capacity, and reporting. Decide what to change before the next funding round.",
+  "audience": "Council commissioners, community partnership leads, and voluntary-sector funding sponsors",
+  "intent": "Choose a workable funding and accountability arrangement for a defined community purpose",
+  "trigger": "A funding round is approaching while small organisations face fragmented requirements and unclear expectations.",
+  "answer": "Review one community funding arrangement or portfolio around the purpose it is meant to serve. Compare how organisations access funding, what delivery requires, and what commissioners need to know afterwards. The opening commission examines a selected set of awards and contributor experiences, including organisations that find the current route difficult. It supports a decision about the next arrangement and its reporting burden, rather than assuming that a different funding label will improve relationships, reach, or accountability.",
+  "symptoms": [
+    "Small awards generate several incompatible reports for different funders.",
+    "Established organisations navigate the process while other local groups remain absent.",
+    "Funders ask for outcomes that can't reasonably be attributed to a short award."
+  ],
+  "initialWork": [
+    "Define one funding purpose, portfolio boundary, and forthcoming decision.",
+    "Trace a sample from application through delivery and review with funders and community organisations.",
+    "Compare alternative requirements and reporting arrangements against practical capacity and decision needs."
+  ],
+  "outputs": [
+    "Community funding journey and burden map",
+    "Purpose-to-evidence requirements note",
+    "Funding arrangement options and revision brief"
+  ],
+  "decision": "The sponsor can decide which requirements to retain, simplify, or redesign and which funding arrangement merits further development. The paper distinguishes useful accountability from information collected without a decision in mind. It identifies where financial, legal, or procurement advice is needed before a revised route can be authorised and offered to applicants.",
+  "clientContribution": [
+    "Funding documents, award information, and current reporting requirements",
+    "Participation by a range of funded and potential community organisations",
+    "Commissioning, finance, and relevant specialist colleagues"
+  ],
+  "engagement": "The next phase can co-design and test a revised funding journey, proportionate evidence, and review conversations. It should check accessibility and the effect on organisations with limited administrative capacity. Drafting grant or contract documents and selecting a formal route require explicit specialist input and the client's approval through its established processes.",
+  "followOn": "Review the next round through applicant reach, delivery experience, and the decisions made from reported evidence. Ask what the funder stopped collecting as well as what it added. Adjust requirements where they consume capacity without improving judgement.",
+  "proof": {
+    "text": "We help councils gather evidence, hear affected people, and compare community and cultural options. A funding review connects that work with the purpose of the support, the resources available, and proportionate accountability, so the chosen arrangement can be used by both funders and community organisations.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/commissioning-and-public-value/",
+      "https://redquadrant.com/services/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will this decide between a grant and a contract?",
+      "answer": "It can clarify the purpose, relationship, and requirements that inform that choice. The formal classification and route need the client's relevant specialist advice. The review should not present a preferred label as permission to bypass the organisation's decision process."
+    },
+    {
+      "question": "Can organisations challenge the reporting burden?",
+      "answer": "They should be able to explain what each requirement costs and what it helps them or the funder understand. That doesn't remove accountability. It gives the commissioner evidence for choosing proportionate requirements tied to real decisions."
+    },
+    {
+      "question": "How do we avoid hearing only from usual applicants?",
+      "answer": "Use several appropriate local routes and record who is missing. Include the experience of organisations that chose not to apply or could not complete the process. Agree how they can contribute without having to prepare another substantial submission."
+    }
+  ],
+  "relatedSlugs": [
+    "neighbourhood-investment-priorities",
+    "social-value-delivery-review",
+    "commissioning-specification-co-design"
+  ]
+}

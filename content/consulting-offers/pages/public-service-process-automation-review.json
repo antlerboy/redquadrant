@@ -1,0 +1,61 @@
+{
+  "id": "t32",
+  "family": "transformation",
+  "slug": "public-service-process-automation-review",
+  "canonicalPath": "/offers/public-service-process-automation-review/",
+  "h1": "Check whether a service task should be automated",
+  "title": "Public service process automation review | RedQuadrant",
+  "description": "Examine one repetitive service task before buying automation. Test whether to remove, simplify, automate, or retain it, including exceptions and checking work.",
+  "audience": "Service owners considering automation of a repetitive administrative task",
+  "intent": "Choose whether to remove, simplify, automate, or retain one task before technology procurement.",
+  "trigger": "A repetitive task looks suitable for automation, but its purpose, exceptions, and workarounds have not been examined.",
+  "answer": "Review one proposed automation target through the service work it supports. Establish why the task exists, what information it uses, how exceptions are handled, and what checking or correction automation would create. Compare removing or simplifying the task with conventional automation and retaining human work. The commission gives the service owner a decision about the task and a practical requirement if automation is justified; it does not begin with a preferred product.",
+  "symptoms": [
+    "Staff copy information between systems because the upstream process has never been challenged.",
+    "A pilot demonstrates the routine case but omits exceptions that staff handle informally.",
+    "Estimated time savings exclude monitoring, correction, maintenance, and work transferred to other teams."
+  ],
+  "initialWork": [
+    "Choose one task and trace its purpose, inputs, outputs, dependencies, and actual variations.",
+    "Compare removal, simplification, conventional automation, and retained human work using representative cases.",
+    "Define the preferred option's service requirements, exception ownership, support needs, and test evidence before a technical decision."
+  ],
+  "outputs": [
+    "A task and exception account showing why the work exists and who relies on it.",
+    "An options comparison including whole operating effort and maintenance assumptions.",
+    "A service requirement and pilot brief, or a documented decision to simplify, remove, or retain the task."
+  ],
+  "decision": "The service owner can choose whether technology is needed and what the service requires from it. The account should show when apparently repetitive work includes judgement or protects an important outcome. It should also identify information or process repairs that are necessary before automation could operate reliably, rather than automate a weak arrangement unchanged.",
+  "clientContribution": [
+    "Staff who perform the task and understand unusual cases and informal fixes.",
+    "A service owner and approved examples covering ordinary work, exceptions, and failures.",
+    "Technology, data, security, and supplier owners where the preferred option needs specialist assessment."
+  ],
+  "engagement": "Implementation can test the chosen service change and work with the agreed technical provider on a bounded pilot. Software development, licences, security testing, procurement, and ongoing support require explicit scope and ownership. If the option involves AI judgement or uncertain outputs, use the separate AI-enabled service assessment and its assurance requirements.",
+  "followOn": "Review the whole task after the change, including monitoring, corrections, exceptions, maintenance, and service effects. Compare actual effort and expenditure with the original assumptions, and preserve an accountable route for work the automated process cannot handle.",
+  "proof": {
+    "text": "Before automating a task, we examine its purpose, dependencies, exceptions, and the work that would remain. Teams can then compare removal, simplification, automation, and retention against service needs and the practical consequences of each choice.",
+    "sourceUrls": [
+      "https://redquadrant.com/service-change/ai-enabled-service-change/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this an AI assessment?",
+      "answer": "The focus is a repetitive task and the choice of response, including conventional automation. A proposal using AI judgement needs the separate use-case assessment and relevant specialist assurance."
+    },
+    {
+      "question": "Can removing the task be the recommendation?",
+      "answer": "Yes, if the evidence and accountable owner support it. Automating unnecessary work can preserve its cost and dependencies in a harder-to-change form."
+    },
+    {
+      "question": "Does this include building an automation?",
+      "answer": "No, unless separately commissioned. The initial purchase defines the service decision and requirements so a technical proposal can be assessed against the real work."
+    }
+  ],
+  "relatedSlugs": [
+    "ai-enabled-service-change",
+    "service-pressure-diagnostic",
+    "service-business-case-challenge"
+  ]
+}

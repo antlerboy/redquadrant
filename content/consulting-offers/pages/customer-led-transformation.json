@@ -1,0 +1,61 @@
+{
+  "id": "t08",
+  "family": "transformation",
+  "slug": "customer-led-transformation",
+  "canonicalPath": "/customer-led-transformation/",
+  "h1": "Follow the service from the resident's point of view",
+  "title": "Customer-led service transformation | RedQuadrant",
+  "description": "Follow one service from a person's first request to the outcome they need. Identify work, delays, and decisions that create avoidable difficulty or contact.",
+  "audience": "Service leaders whose internal performance picture differs from residents' experience",
+  "intent": "Understand one whole service experience before deciding which internal changes matter.",
+  "trigger": "Internal targets look acceptable while people still chase, repeat information, or cannot get a completed service.",
+  "answer": "Follow a defined service from the person's first request to the outcome they were trying to achieve. Compare what the person was told with what staff could see and do at each stage. A bounded sample of cases can reveal delays, repeated work, and decisions hidden by departmental measures. The commission gives the service a shared account of the experience and a small set of changes worth testing, rather than a map of the formal process alone.",
+  "symptoms": [
+    "A completed call is counted as success even though the underlying request remains unresolved.",
+    "Residents maintain their own record because different teams hold incompatible information.",
+    "Staff spend time explaining delays that the service has no clear owner for resolving."
+  ],
+  "initialWork": [
+    "Select one recurring service purpose and agree a sample that includes straightforward and difficult experiences.",
+    "Reconstruct the service with people using it and the staff handling the work, checking records against their accounts.",
+    "Identify changes to information, decisions, access, or handovers and agree how to test their effects on completion and workload."
+  ],
+  "outputs": [
+    "A case-grounded account of the experience and the work it creates.",
+    "A map connecting demand, decisions, delay, and the outcome the person sought.",
+    "A prioritised test brief with owners and measures of service completion and experience."
+  ],
+  "decision": "The sponsor can choose changes that address the person's purpose and see which internal performance assumptions need revising. The evidence may support redesign, a specific operational repair, or further inquiry. A finding that the service needs more contact is possible where people currently cannot obtain help or understand a decision.",
+  "clientContribution": [
+    "A service boundary expressed in terms of what a person is trying to achieve.",
+    "Approved access to case evidence and participants with varied service experiences.",
+    "Frontline and management time to explain the difference between the intended and actual service."
+  ],
+  "engagement": "A wider engagement can test a revised pathway, change management information, and support staff to resolve cases differently. It should retain the connection between the person's experience and the work behind it. A new website or customer interface alone will not resolve decisions and handovers that remain unchanged.",
+  "followOn": "Track whether people reach their intended outcome with less avoidable effort and whether staff workload changes as expected. Revisit a small sample after implementation, including exceptions and people who withdrew before completion, to test the original account.",
+  "proof": {
+    "text": "At Westminster, we helped change the mix of face-to-face, online, and assisted access. The historic account reports improved access and lower costs; it is provider-reported, without an independent benefits calculation or long-term follow-up. It raises practical questions about whose access improves, who needs support, and where costs fall.",
+    "sourceUrls": [
+      "https://redquadrant.com/practice-evidence/westminster-channel-change/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this a customer satisfaction survey?",
+      "answer": "A survey may contribute evidence, but the commission follows the work and decisions behind the experience. Satisfaction alone does not explain why the service succeeds or fails."
+    },
+    {
+      "question": "Will the work reduce all contact?",
+      "answer": "No. Some contact helps people obtain a service or make a sound decision. Distinguish useful contact from chasing and correction before setting a reduction target."
+    },
+    {
+      "question": "Can we use existing research?",
+      "answer": "Yes. Use relevant research, complaints, and case records first, then fill gaps that change the decision. Avoid repeating engagement merely to produce a new report."
+    }
+  ],
+  "relatedSlugs": [
+    "repeat-contact-reduction",
+    "cross-service-handoff-redesign",
+    "digital-channel-exclusion-review"
+  ]
+}

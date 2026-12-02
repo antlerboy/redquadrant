@@ -1,0 +1,62 @@
+{
+  "id": "c11",
+  "family": "commissioning",
+  "slug": "in-house-care-provider-review",
+  "canonicalPath": "/offers/in-house-care-provider-review/",
+  "h1": "Review the future model for an in-house care service",
+  "title": "In-house care provider review | RedQuadrant",
+  "description": "Compare the purpose, demand, delivery, and costs of one in-house care service. Decide whether to improve the current model or develop an alternative.",
+  "audience": "Adult social care directors, in-house service heads, and commissioning leads",
+  "intent": "Choose a future operating model for one council-provided care service",
+  "trigger": "An in-house service faces a strategic review, but comparisons with external provision omit important differences.",
+  "answer": "Review one in-house care service through the purpose it serves, the people using it, and the work required to deliver it. The opening commission examines demand, capacity, cost, quality evidence, and relationships with the wider commissioned offer. It compares credible options without assuming that ownership alone explains performance. The output is a decision about the model to develop, with the evidence needed to distinguish improving the existing service from changing its role, scale, or delivery arrangement.",
+  "symptoms": [
+    "Internal and external costs are compared on different bases.",
+    "The service's current role differs from the reason it was established.",
+    "Staffing and property discussions move ahead without a shared service purpose."
+  ],
+  "initialWork": [
+    "Define one service, the review question, and the options genuinely open to the sponsor.",
+    "Compare delivery, demand, resource use, and user experience using a selected evidence sample.",
+    "Test alternative roles and operating arrangements with service, commissioning, and finance leads."
+  ],
+  "outputs": [
+    "In-house service purpose and operating picture",
+    "Comparable options and cost assumptions",
+    "Preferred-model decision and design brief"
+  ],
+  "decision": "The sponsor can decide whether to improve the present model, refocus the service, or investigate an alternative delivery arrangement. The paper records what each option needs to work and what remains unknown. It keeps the model choice separate from subsequent staffing, property, procurement, or individual support decisions that require their own process and expertise.",
+  "clientContribution": [
+    "Service plans, relevant financial information, and demand evidence",
+    "Participation by staff, commissioners, and people using the service",
+    "A sponsor who can clarify options and bring specialist colleagues into the review"
+  ],
+  "engagement": "The full design phase can turn the selected option into a workable service model, resource plan, and transition approach. It should test the effect on connected provision and explain how delivery will be managed. Detailed workforce, property, financial, or procurement work must be expressly commissioned with the relevant client and specialist responsibilities agreed.",
+  "followOn": "Review whether the chosen model performs its intended role after implementation. Compare actual resource use and experience with the decision assumptions, and investigate displaced demand or work before extending the model to another service.",
+  "proof": {
+    "text": "We compare provision, cost, capacity, and operating arrangements before recommending a delivery model. The review follows the work and the people who depend on it, allowing the council to weigh practical alternatives and understand what a change would require.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/commissioning-and-public-value/",
+      "https://redquadrant.com/offers/transformation-under-pressure/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is externalisation the expected recommendation?",
+      "answer": "No delivery arrangement is selected in advance. The review should compare viable options against the service's purpose, evidence, and practical constraints. An improvement to the current model can be the appropriate decision if the evidence supports it."
+    },
+    {
+      "question": "Can we compare unit costs?",
+      "answer": "Yes, when the units and included costs are meaningful. Explain differences in the people supported, service responsibilities, overhead treatment, and unused capacity. A simple rate comparison can otherwise conceal the very choices the review needs to examine."
+    },
+    {
+      "question": "Will staff be involved before options are final?",
+      "answer": "Their knowledge of the work is needed to test the operating picture. Agree participation and communication with the client. The consultancy review doesn't replace the organisation's responsibilities for formal decisions or processes affecting staff."
+    }
+  ],
+  "relatedSlugs": [
+    "insourcing-outsourcing-options-review",
+    "supported-living-commissioning-review",
+    "public-value-options-review"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "c08",
+  "family": "commissioning",
+  "slug": "unpaid-carers-support-commissioning",
+  "canonicalPath": "/offers/unpaid-carers-support-commissioning/",
+  "h1": "Review the support commissioned for unpaid carers",
+  "title": "Unpaid carers support commissioning | RedQuadrant",
+  "description": "Examine how unpaid carers find and use commissioned support. Choose changes to reach, referral, provision, or partnership responsibilities in one locality.",
+  "audience": "Carers commissioners, adult social care leads, and health-and-community partners",
+  "intent": "Decide what to recommission or change in a local carers support offer",
+  "trigger": "A support contract is due for review, but commissioners can't explain who reaches it or who is missing.",
+  "answer": "Review one locality's carers support arrangement from the point at which someone first recognises a need for help. Examine routes into support, what people can use, and the work required to navigate different organisations. The first commission compares the current offer with the experience of a varied group of carers and relevant service evidence. It identifies whether the immediate purchasing decision concerns provision itself, access, referral relationships, or a gap that the existing contract can't address.",
+  "symptoms": [
+    "Referrals grow while participation remains concentrated in a familiar group.",
+    "Health, council, and community teams describe different routes to help.",
+    "Reports count contacts without showing whether support was usable."
+  ],
+  "initialWork": [
+    "Agree one locality or support arrangement and the recommissioning decision it faces.",
+    "Trace selected routes into support with carers, referring teams, and the provider.",
+    "Compare who is reached, practical barriers, and the responsibilities attached to different options."
+  ],
+  "outputs": [
+    "Carers support access and provision map",
+    "Reach and missing-perspectives note",
+    "Recommissioning choices and test brief"
+  ],
+  "decision": "The commissioner can decide whether to amend the service offer, invest in a different access route, change referral agreements, or investigate an underserved group before choosing a model. The paper makes the intended reach explicit and identifies which partners must change their work for the preferred option to be credible.",
+  "clientContribution": [
+    "Current contract, referral, and participation information",
+    "Accessible ways for carers to contribute without excessive burden",
+    "Commissioner, provider, and partner staff able to explain the existing arrangement"
+  ],
+  "engagement": "A wider engagement can develop and test changes to the support offer with carers and delivery partners. It should examine whether people can use support around caring, work, travel, and other commitments. Recommissioning then translates tested requirements into an agreed delivery arrangement, with responsibilities for access, review, and adaptation.",
+  "followOn": "Review participation and experience after the change, including those who decline or leave support. Check whether better referral numbers translate into something useful, and whether a new barrier has appeared elsewhere in the route.",
+  "proof": {
+    "text": "We examine what people need alongside the support commissioners buy and the routes between services. A carers review follows those routes with carers, practitioners, and providers, so a change to one offer takes account of the help available elsewhere and people who are currently missed.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/commissioning-and-public-value/",
+      "https://redquadrant.com/service-change/joined-up-service-redesign/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can a small provider participate without preparing a large evidence pack?",
+      "answer": "Yes. Agree a proportionate evidence request around the actual decision. Existing records, staff knowledge, and carers' accounts may be enough to identify the first questions. Do not turn the review into an unfunded reporting exercise for the provider."
+    },
+    {
+      "question": "How do we hear from carers who don't use the service?",
+      "answer": "Work through several appropriate routes and record the limits of who is reached. A provider's existing participant list won't answer that question alone. The initial phase should establish a practical, consent-based way to widen participation."
+    },
+    {
+      "question": "Does the review assess individual entitlement?",
+      "answer": "No. It examines commissioned support and how people encounter it. Individual decisions and any specialist advice remain with the responsible organisations. The scope should explain how concerns encountered during the review are handled."
+    }
+  ],
+  "relatedSlugs": [
+    "adult-social-care-prevention-investment",
+    "community-and-vcse-commissioning",
+    "commissioning-specification-co-design"
+  ]
+}

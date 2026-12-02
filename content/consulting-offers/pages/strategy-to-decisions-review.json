@@ -1,0 +1,61 @@
+{
+  "id": "g11",
+  "family": "governance",
+  "slug": "strategy-to-decisions-review",
+  "canonicalPath": "/offers/strategy-to-decisions-review/",
+  "h1": "Find out whether daily decisions follow your strategy",
+  "title": "Strategy to decisions review | RedQuadrant",
+  "description": "Compare an agreed strategy with real resource and service decisions, identify contradictions, and choose practical changes to priorities or decision rules.",
+  "audience": "Chief executives, strategy directors, and executive teams with an agreed but weakly implemented strategy",
+  "intent": "Commission a review of the connection between an existing strategy and a defined set of operational or resource decisions.",
+  "trigger": "The organisation has an approved strategy, but budgets, approvals, and working priorities appear to be following a different logic.",
+  "answer": "A strategy to decisions review examines whether an agreed direction actually shapes choices about work, people, money, and service. We sample recent decisions in a defined area, compare their reasoning with the strategy, and explore the constraints behind any mismatch. The first commission produces a practical account of the contradictions and a small set of changes. It can reveal an implementation problem, an unrealistic strategy, or a changed situation; those require different decisions rather than the same call for better communication.",
+  "symptoms": [
+    "Every new proposal claims strategic alignment despite competing for the same capacity.",
+    "Budget decisions preserve existing activity while the strategy promises a different direction.",
+    "Managers cannot explain which trade-off the strategy helps them make."
+  ],
+  "initialWork": [
+    "Agree the strategic commitments to test and select a bounded sample of recent decisions.",
+    "Examine papers and speak with decision-makers about the reasons, constraints, and consequences in each case.",
+    "Work with the sponsor to distinguish implementation gaps, conflicting instructions, and strategy assumptions that need reconsideration."
+  ],
+  "outputs": [
+    "A decision sample connecting actual choices to stated strategic commitments and constraints.",
+    "A contradiction map showing where priorities, measures, resources, or authority pull in different directions.",
+    "A proposed set of changes to decision rules, resource commitments, or the strategy itself."
+  ],
+  "decision": "Leaders can decide whether to change implementation arrangements, revise an unaffordable or ambiguous strategic commitment, or remove competing instructions. The review makes those alternatives visible rather than assuming staff resistance. It also identifies where the organisation has made a sensible local adaptation that should inform the strategy instead of being corrected automatically.",
+  "clientContribution": [
+    "The approved strategy and the most relevant commitments, measures, and resource plans.",
+    "A representative sample of decision papers and access to the people responsible for them.",
+    "A sponsor able to consider changes to priorities, instructions, or the strategy when evidence warrants it."
+  ],
+  "engagement": "A full engagement can connect strategy, resource allocation, management information, and review across a wider part of the organisation. It should work through real choices and leave usable decision practices with managers. Rewriting the strategy document may be necessary, but only after understanding how commitments and constraints operate; a new document alone doesn't resolve contradictory decisions.",
+  "followOn": "Follow-on support can test revised decision rules on new proposals, review whether resources move in the intended direction, and help teams interpret genuine exceptions. A later sample can show whether the organisation's behaviour has changed beyond the wording of reports.",
+  "proof": {
+    "text": "We follow operational and resource decisions to see how an organisation’s stated priorities are used in practice. Working with the people making those choices reveals where the strategy helps, where instructions conflict, and what needs to change in the way decisions are supported.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this an implementation audit?",
+      "answer": "It is a practical inquiry into selected decisions, not a formal audit opinion. The sample and its limits are recorded so findings aren't presented as a complete assessment of the organisation."
+    },
+    {
+      "question": "What if the strategy is too vague to test?",
+      "answer": "That is a useful finding. We can help the sponsor clarify the trade-offs and commitments needed for a test, or separately scope work to make the strategic choices explicit."
+    },
+    {
+      "question": "Do you need all our decision papers?",
+      "answer": "No. Start with an agreed sample in one area and collect only what is needed. The selection should include difficult or contradictory cases rather than only examples chosen to demonstrate success."
+    }
+  ],
+  "relatedSlugs": [
+    "strategy-choice-workshop",
+    "board-information-review",
+    "board-capacity-and-agenda-review"
+  ]
+}

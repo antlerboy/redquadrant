@@ -1,0 +1,63 @@
+{
+  "id": "t25",
+  "family": "transformation",
+  "slug": "lgr-safe-day-one-service-readiness",
+  "canonicalPath": "/offers/lgr-safe-day-one-service-readiness/",
+  "h1": "Rehearse one service through LGR day one",
+  "title": "Local government reorganisation: service continuity | RedQuadrant",
+  "description": "Test real service cases, decisions, records, and supplier dependencies through an authorised LGR transition. Give the service owner an evidenced readiness account.",
+  "audience": "LGR transition directors and accountable service owners with an authorised transition stage and a defined continuity decision.",
+  "intent": "Decide which service continuity arrangements are evidenced, which remain unverified, and what needs an authorised transition decision.",
+  "trigger": "Programme milestones are green, but nobody has followed a difficult service case through the proposed day-one arrangements.",
+  "answer": "For local government reorganisation (LGR), take a case that must still work when responsibilities change. Trace the decision, staff role, record, supplier, escalation, and contingency it depends on. This review gives a service owner a readiness account grounded in rehearsed work. The scope follows the area’s current authorised position: some places are implementing, while others are still considering proposals. No common implementation date or transfer model is assumed. In an area without an authorised transition, the appropriate commission may be a dependency inquiry rather than day-one assurance.",
+  "symptoms": [
+    "A service depends on a person, agreement, system, or supplier whose day-one ownership remains unclear.",
+    "A plan records tasks completed without testing their combined effect on a service case.",
+    "Ambitions for the future model obscure the minimum arrangements needed for continuity."
+  ],
+  "initialWork": [
+    "Confirm the area’s current decision and legal position with the transition sponsor. Agree one service boundary, the authorised scenario, the critical activities, and the decisions this review must support.",
+    "Rehearse representative and exceptional cases with service, transition, information, workforce, and supplier owners as relevant. Inspect supporting arrangements and distinguish a document, an assurance statement, and an observed working test.",
+    "Record continuity-critical gaps, dependencies, fallback choices, and escalation. Agree who can verify action closure and when the service should be retested."
+  ],
+  "outputs": [
+    "A service continuity account linking tested cases to people, information, authority, suppliers, and the evidence available.",
+    "A prioritised gap and decision register separating day-one necessities from later transformation.",
+    "A day-one operating and contingency brief with owners, unresolved approvals, verification requirements, and a retest route."
+  ],
+  "decision": "The accountable owner decides which gaps must close or be escalated before the relevant transition point. The account states exactly what was tested and what was not. It does not issue blanket readiness or legal compliance certification for a whole council.",
+  "clientContribution": [
+    "Provide the transition sponsor, accountable service owner, and current authorised timetable and scenario. State the continuity decision needed.",
+    "Make the relevant transfer and continuity arrangements available and involve essential workforce, information, and supplier dependency owners.",
+    "Identify the legal, statutory, contractual, data, and technical owners who can verify their areas; keep confidential transfer records out of the first enquiry."
+  ],
+  "engagement": "Follow-through can support action closure, a further rehearsal, or an operational issue review. Formal transfer arrangements and statutory decisions remain with the relevant authorities and advisers. Future service redesign is a separate scope so its ambition does not displace the continuity work.",
+  "followOn": "Where the need is for managers to practise continuity judgement rather than for an external service review, consider the PSTA LGR Academy. Where the transition is not yet authorised, scope evidence and options work to the actual decision stage. Do not sell implementation assurance before there is an implementation to assure.",
+  "proof": {
+    "text": "We help councils plan service transfers and rehearse what must work when responsibilities change. The starting point is the area’s authorised stage and the service owner’s continuity decision. Current government announcements and implementation guidance help establish that boundary before a case is rehearsed.",
+    "sourceUrls": [
+      "https://www.gov.uk/guidance/local-government-reorganisation-list-of-programme-announcements",
+      "https://www.gov.uk/government/publications/local-government-reorganisation-implementation-guidance",
+      "https://redquadrant.com/lgrhub/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Does every LGR area need this review now?",
+      "answer": "No. Confirm the current decision stage and the service question. An area considering options may need dependency and proposal evidence; an authorised transition may need operating tests. Current government announcements and local decisions must be checked when scoping."
+    },
+    {
+      "question": "Does a green programme report demonstrate service readiness?",
+      "answer": "It is evidence to examine. Rehearse how connected arrangements handle a real service case and an exception. A completed task can still leave an untested handover."
+    },
+    {
+      "question": "Does this provide statutory transition assurance?",
+      "answer": "It provides a scoped service-operating review. Legal duties, transfer instruments, statutory decisions, contractual changes, and technical approvals require the responsible authorities and specialists. The findings identify where their verification remains necessary."
+    }
+  ],
+  "relatedSlugs": [
+    "lgr-day-two-service-integration",
+    "lgr-transformation-capacity-review",
+    "cross-service-handoff-redesign"
+  ]
+}

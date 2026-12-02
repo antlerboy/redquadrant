@@ -1,0 +1,61 @@
+{
+  "id": "g29",
+  "family": "governance",
+  "slug": "policy-exception-decision-framework",
+  "canonicalPath": "/offers/policy-exception-decision-framework/",
+  "h1": "Make policy exceptions explicit and reviewable",
+  "title": "Policy exception decision framework | RedQuadrant",
+  "description": "Design a practical route for one class of policy exception, clarifying authority, evidence, fairness, records, escalation, and learning from repeated cases.",
+  "audience": "Service directors, policy owners, and governance leads handling recurring exceptions",
+  "intent": "Commission a decision route for a recurring class of exceptions where existing policy doesn't fit the circumstances.",
+  "trigger": "Staff repeatedly seek informal exceptions or apply workarounds, and leaders cannot see who authorises them or what repeated cases reveal about the policy.",
+  "answer": "A policy exception decision framework examines one recurring class of cases where a policy and practical circumstances don't fit. We clarify what discretion exists, who can exercise it, what evidence is needed, and how decisions are recorded and reviewed. The first commission produces a proposed route and worked examples for the client to authorise. It doesn't create discretion where law or formal powers prevent it, and it doesn't provide legal advice or decide individual entitlement, eligibility, or complaints.",
+  "symptoms": [
+    "Staff use informal workarounds because no authorised exception route is understood.",
+    "Similar cases receive different responses without an explanation of the relevant difference.",
+    "Repeated exceptions are approved individually but never prompt a review of the policy itself."
+  ],
+  "initialWork": [
+    "Agree one exception class and ask the client to verify the policy, formal discretion, and professional boundaries.",
+    "Review a small, appropriately anonymised sample to understand reasons, evidence, authority, and consequences.",
+    "Develop and test a proposed route with operational, policy, governance, and relevant specialist roles."
+  ],
+  "outputs": [
+    "An exception decision map showing available discretion, authority, evidence, and escalation.",
+    "Worked synthetic or permission-cleared examples illustrating the proposed route and its limits.",
+    "A record and review approach linking repeated exceptions to possible policy changes."
+  ],
+  "decision": "The policy owner can decide whether to adopt the proposed route, clarify discretion, or review a policy that repeatedly fails to fit legitimate circumstances. Decision-makers can see what evidence and authority they need and when they must escalate. The framework should expose inconsistent treatment for examination without pretending that every difference in outcome is unjustified or unlawful.",
+  "clientContribution": [
+    "A policy owner and verified advice about formal discretion and any non-negotiable requirements.",
+    "A minimal, appropriately handled sample of cases or permission to use synthetic examples.",
+    "Operational participation and authority to test and approve the proposed decision route."
+  ],
+  "engagement": "A full engagement can support policy review, staff practice, information changes, and a trial of the exception route. It should examine effects on people using the service and the staff making decisions. Legal interpretation, individual case determination, statutory assessment, and complaint or appeal handling remain separate responsibilities with the appropriate qualified roles and formal processes.",
+  "followOn": "Follow-on support can review a sample of decisions, check whether records explain the relevant reasoning, and identify patterns that should change the policy or service design. Further staff development can use synthetic cases to practise discretion without exposing personal information.",
+  "proof": {
+    "text": "We work through actual decisions to clarify authority, evidence, and escalation. For policy exceptions, that creates a visible route for considering the circumstances, recording the reason, and reviewing repeated exceptions that may reveal a problem with the policy itself.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can any policy have an exception route?",
+      "answer": "No. The client must establish what law, powers, contracts, and professional duties allow. The work can identify a practical need but cannot authorise discretion that doesn't exist."
+    },
+    {
+      "question": "Will you decide live cases?",
+      "answer": "That isn't part of this scope. The client retains individual case decisions and any required professional assessment. Examples can inform design using appropriate anonymisation and access limits."
+    },
+    {
+      "question": "Is consistency the same as identical treatment?",
+      "answer": "Relevant differences may justify different decisions. The route should make the reasons and authority clear, so the client can examine whether differences are appropriate rather than relying on unexplained variation."
+    }
+  ],
+  "relatedSlugs": [
+    "delegated-authority-review",
+    "ethics-and-public-value-deliberation",
+    "decision-learning-review"
+  ]
+}

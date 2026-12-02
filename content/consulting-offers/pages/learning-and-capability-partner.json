@@ -1,0 +1,61 @@
+{
+  "id": "t07",
+  "family": "transformation",
+  "slug": "learning-and-capability-partner",
+  "canonicalPath": "/service-change/learning-and-capability-partner/",
+  "h1": "Help a sponsored team apply learning to real change",
+  "title": "Learning and capability partner | RedQuadrant",
+  "description": "Commission supported team learning around a real service change. Agree application time, sponsor decisions, evidence, and what the team will carry forward.",
+  "audience": "Sponsors able to give a team time and authority to test a service change",
+  "intent": "Commission a learning programme in which a sponsored team applies and reviews a real change.",
+  "trigger": "People have attended development programmes, but the sponsor cannot show what they were able to apply at work.",
+  "answer": "Commission learning around a real piece of work and the decisions needed to change it. Participants practise, test changes, receive feedback, and review consequences with their sponsor. The Public Service Transformation Academy leads the learning design; any RedQuadrant implementation contribution is scoped separately. The programme needs protected application time and access to decisions. Its evidence should show what participants did, what changed, and what cannot yet be concluded about the result.",
+  "symptoms": [
+    "Participants return from training to routines and permissions that prevent application.",
+    "A sponsor asks for impact but has not agreed what change the team is allowed to try.",
+    "Course completion is treated as evidence that service performance improved."
+  ],
+  "initialWork": [
+    "Select one real change and agree the sponsoring decision, team participation, and application time.",
+    "Establish a practical starting account of the work and evidence the team can collect without creating a separate research project.",
+    "Agree practice, feedback, sponsor reviews, and a continuation decision with the learning lead."
+  ],
+  "outputs": [
+    "A practical inquiry and test plan connected to the team's work.",
+    "A record of application, decisions, consequences, and sponsor reviews.",
+    "Reusable tools and a continuation plan showing who will support the next phase."
+  ],
+  "decision": "The sponsor can decide whether this team has the conditions to benefit from supported learning and what they must provide to make application possible. At review, the evidence supports a decision about continuation, a further shared problem, or an internal learning routine. Attendance alone does not settle any of those questions.",
+  "clientContribution": [
+    "A named sponsor prepared to remove obstacles and review decisions with the team.",
+    "Protected time for practice, application, and honest discussion of results.",
+    "Access to relevant service information and permission for the agreed bounded tests."
+  ],
+  "engagement": "The full programme combines learning with application and review. It can sit alongside an existing delivery programme if roles are clear and the team is not given two incompatible sets of priorities. Confirm the contracting organisation, facilitators, delivery mode, and any separately commissioned implementation support before mobilisation.",
+  "followOn": "Continue through a client-led learning routine, a further sponsored problem, or a separately scoped in-house programme. Keep examples of failed tests and unresolved constraints alongside successful applications so the organisation can learn from the actual work.",
+  "proof": {
+    "text": "The Public Service Transformation Academy works with a team on a change in its own service, with time to test ideas between sessions. A senior sponsor makes time for the work and reviews the decisions the team needs help with. The team keeps its test plan, decisions, and findings, including what did not improve. David Mason is the contact for this route.",
+    "sourceUrls": [
+      "https://publicservicetransformation.org/learning-and-capability/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Who should receive the enquiry?",
+      "answer": "Use the existing learning-offer route to the Public Service Transformation Academy. Confirm delivery and contracting roles rather than assuming every joint offer is contracted through RedQuadrant."
+    },
+    {
+      "question": "Does it include accreditation or apprenticeship funding?",
+      "answer": "Those arrangements require separate verification. They should not be inferred from a commissioned team-learning programme."
+    },
+    {
+      "question": "What if the sponsor cannot protect application time?",
+      "answer": "Resolve that before commissioning. Practice without access to the work or decisions is unlikely to produce evidence of applied change."
+    }
+  ],
+  "relatedSlugs": [
+    "transformation-learning-transfer",
+    "rapid-improvement-event-design",
+    "service-change"
+  ]
+}

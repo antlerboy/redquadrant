@@ -1,0 +1,61 @@
+{
+  "id": "g16",
+  "family": "governance",
+  "slug": "board-induction-decision-practice",
+  "canonicalPath": "/offers/board-induction-decision-practice/",
+  "h1": "Help new board members practise the decisions they will face",
+  "title": "Board induction through decision practice | RedQuadrant",
+  "description": "Give new board members practical rehearsal of their role using realistic decisions, reporting, challenge, and escalation alongside the client's formal induction.",
+  "audience": "Board chairs, governance teams, and sponsors onboarding new members",
+  "intent": "Buy a practical induction session that connects formal responsibilities to the board's actual decision work.",
+  "trigger": "New members have received documents and presentations but haven't practised how to question a paper, recognise a decision, or use the board's authority.",
+  "answer": "Board induction through decision practice uses a carefully chosen, anonymised example to help new members understand how the board works. Participants practise reading a paper, asking useful questions, recognising uncertainty, and distinguishing the board's decision from management action. Preparation connects the exercise to the client's formal responsibilities and arrangements. The first commission leaves a reusable scenario and learning record. It complements formal induction and specialist briefings; it doesn't certify competence or provide a substitute for legal advice about duties.",
+  "symptoms": [
+    "Members know the committee names but cannot explain where a difficult choice should go.",
+    "The induction is mostly presentation with little opportunity to practise challenge.",
+    "New members wait several meetings before understanding what the board expects from them."
+  ],
+  "initialWork": [
+    "Agree the audience, formal induction already provided, and the decisions members need to understand first.",
+    "Develop a realistic scenario using synthetic or permission-cleared material and check it with the governance lead.",
+    "Facilitate practice and reflection, recording questions that require further specialist or organisational briefing."
+  ],
+  "outputs": [
+    "A practical decision scenario with papers, roles, prompts, and a facilitator's guide.",
+    "A participant record of role questions, learning points, and useful board practices.",
+    "An induction gap list connecting unresolved questions to the appropriate internal or specialist source."
+  ],
+  "decision": "The chair and governance lead can decide whether new members are ready for the practical work expected of them and which further briefings or support are needed. Participants can identify where to ask for clarification rather than guessing. The exercise provides evidence of questions and practice, not a formal judgement that a person is fully competent or fit for office.",
+  "clientContribution": [
+    "A governance sponsor and a clear account of the board's formal roles and decision arrangements.",
+    "Relevant induction material and a suitable example or permission to use a synthetic scenario.",
+    "Participation from new members and an experienced member who can connect practice to local arrangements."
+  ],
+  "engagement": "A full engagement can build a sequence of board practice sessions around the organisation's live priorities and member development needs. It can include chairing, scrutiny of evidence, handling disagreement, and reviewing decisions. Formal requirements and specialist topics should remain connected to qualified sources, with the client's governance team owning the induction record and ongoing support.",
+  "followOn": "Follow-on support can revisit questions after members have attended several meetings, adapt the scenario for future appointments, and help the board develop shared practices. Individual coaching or a wider effectiveness review should be commissioned separately where the need goes beyond induction.",
+  "proof": {
+    "text": "We teach and coach through the work people need to do. For a new board member, rehearsing a realistic decision connects formal responsibilities with the questions, evidence, and conversations they will meet in the boardroom.",
+    "sourceUrls": [
+      "https://redquadrant.com/training-and-development/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can we use a confidential board paper?",
+      "answer": "Only with an agreed purpose, access, and permission. A synthetic or sufficiently anonymised case is often more suitable for practice and avoids exposing information participants don't need."
+    },
+    {
+      "question": "Does this cover legal duties?",
+      "answer": "The exercise can connect to the client's verified briefing on duties. Specialist legal interpretation belongs with qualified advisers, and this session doesn't replace that part of induction."
+    },
+    {
+      "question": "Can experienced members join?",
+      "answer": "Yes, where it helps establish shared expectations and brings practical knowledge. The design should still give new members space to ask basic questions without treating unfamiliarity as a failure."
+    }
+  ],
+  "relatedSlugs": [
+    "executive-and-non-executive-role-review",
+    "board-information-review",
+    "board-effectiveness-through-live-work"
+  ]
+}

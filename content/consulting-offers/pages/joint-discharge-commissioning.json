@@ -1,0 +1,62 @@
+{
+  "id": "c23",
+  "family": "commissioning",
+  "slug": "joint-discharge-commissioning",
+  "canonicalPath": "/offers/joint-discharge-commissioning/",
+  "h1": "Review joint commissioning around discharge support",
+  "title": "Joint discharge commissioning review | RedQuadrant",
+  "description": "Examine one discharge support pathway across health, council, and providers. Resolve commissioning, capacity, and handover choices before buying more provision.",
+  "audience": "Health-and-care commissioners, discharge sponsors, and community-service leaders",
+  "intent": "Decide which joint commissioning change would address a defined discharge support constraint",
+  "trigger": "Each organisation reports its activity, but leaders can't explain why people still wait for support.",
+  "answer": "Review one discharge support pathway through the decisions that connect readiness, available support, purchasing, and the handover into community services. The initial inquiry traces a sample and compares accounts across organisations, including what people and carers experience. It identifies whether the commissioning choice concerns capacity, the type of provision, coordination, or an unresolved responsibility. The review gives the partnership a bounded next decision without assuming that another block of capacity will remove a constraint elsewhere in the pathway.",
+  "symptoms": [
+    "Capacity is reported as available but can't be matched to the people waiting.",
+    "Discharge, brokerage, and provider teams use incompatible definitions of readiness.",
+    "Delays recur at the same handover despite repeated escalation meetings."
+  ],
+  "initialWork": [
+    "Agree one discharge route and the joint decision the participating sponsors can make.",
+    "Trace a controlled sample through readiness, commissioning, delivery, and initial follow-up.",
+    "Compare capacity assumptions, responsibilities, and information with the organisations doing the work."
+  ],
+  "outputs": [
+    "Joint discharge decision-and-support map",
+    "Constraint and usable-capacity note",
+    "Commissioning options and shared test brief"
+  ],
+  "decision": "The partnership can decide whether to change a commissioning arrangement, test a handover agreement, redeploy capacity, or investigate a particular unresolved dependency. The record names who can commit each organisation and what would count as an acceptable test. It leaves clinical and individual-care decisions with the relevant professionals and service owners.",
+  "clientContribution": [
+    "Authorised sponsors from the organisations needed for the chosen route",
+    "Appropriate pathway, capacity, and purchasing evidence",
+    "Practitioner, provider, and patient-or-carer perspectives through agreed arrangements"
+  ],
+  "engagement": "A fuller commission can develop and test the selected arrangement in a bounded part of the pathway. It needs shared definitions, operational authority, and review of outcomes beyond the point of discharge. Wider system redesign, clinical assurance, contracting, and technology work require separately agreed responsibilities and scope rather than being assumed in the opening inquiry.",
+  "followOn": "Review what happened after people reached community support, as well as elapsed time before discharge. Check returns, breakdowns, and pressures transferred to carers or other services. Extend the arrangement only after the partners understand those consequences.",
+  "proof": {
+    "text": "We work across organisational boundaries to clarify responsibilities, information, and commissioning arrangements. Following a discharge-support pathway makes the practical dependencies visible: what needs to happen next, who can authorise it, and which change can be tested with the services involved.",
+    "sourceUrls": [
+      "https://redquadrant.com/service-change/joined-up-service-redesign/",
+      "https://redquadrant.com/offers/commissioning-and-public-value/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can the review start with only one organisation?",
+      "answer": "It can map that organisation's work and decisions, but a joint test requires the relevant partners' participation. Be explicit about that limitation. An internal review can't establish another organisation's capacity or commit it to a new working arrangement."
+    },
+    {
+      "question": "Does reducing discharge delay prove the model works?",
+      "answer": "It answers only part of the question. The review should also examine whether support is suitable and sustained, and what happens next. A faster handover that creates breakdowns or unrecorded work elsewhere needs to be understood before expansion."
+    },
+    {
+      "question": "Will this recommend a particular discharge model?",
+      "answer": "The starting purchase investigates the selected route and compares practical choices. It should not import a preferred model without testing its fit. Specialist clinical input is agreed where needed, and the client retains responsibility for clinical and care decisions."
+    }
+  ],
+  "relatedSlugs": [
+    "reablement-commissioning-review",
+    "homecare-commissioning-model-review",
+    "place-based-commissioning-review"
+  ]
+}

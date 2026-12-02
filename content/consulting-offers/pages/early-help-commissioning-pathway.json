@@ -1,0 +1,62 @@
+{
+  "id": "c20",
+  "family": "commissioning",
+  "slug": "early-help-commissioning-pathway",
+  "canonicalPath": "/offers/early-help-commissioning-pathway/",
+  "h1": "Review how early help is commissioned across agencies",
+  "title": "Early help commissioning pathway review | RedQuadrant",
+  "description": "Examine one early help pathway across services and providers. Identify the commissioning choices behind gaps, repeated referrals, and uncertain responsibility.",
+  "audience": "Early help commissioners, children's-service leaders, and local partnership sponsors",
+  "intent": "Decide which commissioning or partnership change to test in one early help pathway",
+  "trigger": "Several organisations offer support, but families encounter repeated referrals or no clear owner of the next step.",
+  "answer": "Follow a defined early help pathway through the support families can actually reach. Compare the commissioned offer with referral decisions, practitioner relationships, and families' experience of moving between organisations. The first review identifies where provision is missing, where arrangements overlap, and where responsibility is unclear. It supports a choice about one commissioning or working arrangement, rather than assuming that a new hub, referral form, or partnership meeting will resolve every gap in the local offer.",
+  "symptoms": [
+    "Families are redirected between services with different entry expectations.",
+    "Funding streams support overlapping activity without shared outcome questions.",
+    "Practitioners rely on personal contacts to secure help outside the formal route."
+  ],
+  "initialWork": [
+    "Agree one family-support pathway, place, and decision with the partnership sponsor.",
+    "Trace a selected journey sample and map the commissioned provision around it.",
+    "Test gaps, overlaps, and responsibility choices with families and participating delivery organisations."
+  ],
+  "outputs": [
+    "Early help journey and provision map",
+    "Commissioning gaps and dependencies note",
+    "Cross-agency test and decision brief"
+  ],
+  "decision": "The partnership can decide whether to change a referral agreement, reshape provision, align a funding decision, or investigate a missing form of support. The paper identifies who has authority to act and which organisations aren't yet committed. It distinguishes a shared intention from an agreed delivery arrangement with resources and accountable owners.",
+  "clientContribution": [
+    "An authorised partnership sponsor and participating service leads",
+    "Existing commissioning, pathway, and activity information",
+    "Appropriate arrangements for families and practitioners to contribute"
+  ],
+  "engagement": "The next phase can develop and test one revised pathway or commissioning arrangement with the organisations that deliver it. It needs clear responsibilities, escalation, and a proportionate account of family experience. Wider programme redesign, specialist children's-service advice, and changes to funding agreements require separately agreed scope and the client's established decisions.",
+  "followOn": "Review whether families obtain useful support, whether referrals repeat, and what work has shifted between agencies. Include practitioners' exceptions and families who disengage. Use those findings to decide whether the change can extend or needs a different boundary.",
+  "proof": {
+    "text": "We bring people, providers, practitioners, and commissioning roles together around work that crosses organisational boundaries. Following one early-help pathway shows where information, responsibility, and purchasing arrangements help families receive support and where an agreed change needs a different authority.",
+    "sourceUrls": [
+      "https://redquadrant.com/service-change/joined-up-service-redesign/",
+      "https://redquadrant.com/offers/commissioning-and-public-value/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Must every local agency join the first review?",
+      "answer": "No. Select a boundary that includes the organisations necessary for the chosen pathway and decision. Record important absences and dependencies. A manageable review with real authority can be more useful than a broad meeting unable to change any organisation's work."
+    },
+    {
+      "question": "Can this justify a new hub?",
+      "answer": "It can test whether a hub addresses the observed problem and what it would need to do. The review may find that responsibility, access, or a provision gap matters more than location. A hub is an option to examine, not the assumed output."
+    },
+    {
+      "question": "How are concerns about a family handled?",
+      "answer": "The client must agree the appropriate route before inquiry begins. The review concerns commissioning and pathways; it doesn't take over operational responsibility for families. Use minimised information and the client's approved safeguarding and professional arrangements."
+    }
+  ],
+  "relatedSlugs": [
+    "children-short-breaks-commissioning",
+    "place-based-commissioning-review",
+    "commissioning-specification-co-design"
+  ]
+}

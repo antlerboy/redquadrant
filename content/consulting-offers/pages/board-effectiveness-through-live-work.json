@@ -1,0 +1,62 @@
+{
+  "id": "g33",
+  "family": "governance",
+  "slug": "board-effectiveness-through-live-work",
+  "canonicalPath": "/offers/board-effectiveness-through-live-work/",
+  "h1": "Develop board effectiveness through the work in front of it",
+  "title": "Board effectiveness through live work | RedQuadrant",
+  "description": "Develop a board through a short sequence of real decisions, combining observation, practical feedback, and tested changes to its collective working habits.",
+  "audience": "Board chairs and chief executives seeking applied collective development",
+  "intent": "Commission a short developmental engagement using live board work rather than an isolated training day.",
+  "trigger": "The board understands general good practice but struggles to apply it consistently when real decisions, disagreement, and time pressure arrive.",
+  "answer": "Board effectiveness through live work develops collective practice around the decisions the board already needs to make. We agree a small set of development questions, observe or examine selected work, and help members test changes in preparation, challenge, decision-making, and follow-through. The initial commission is a bounded diagnostic and development plan; a full engagement follows an agreed sequence of live work and review. It doesn't provide a formal accreditation, individual appraisal, or guarantee that a development programme will resolve structural or conduct problems.",
+  "symptoms": [
+    "Members can describe good governance but return to unhelpful habits under pressure.",
+    "Development days produce intentions without a practical test in subsequent meetings.",
+    "The board cannot see whether changes to its behaviour improve the quality of decisions or follow-through."
+  ],
+  "initialWork": [
+    "Agree the board's development questions, the decisions to use, and the boundaries for observation and feedback.",
+    "Review selected papers and records, gather member perspectives, and observe authorised live work where useful.",
+    "Develop a short practice plan with specific changes, responsibilities, and evidence for reviewing their use."
+  ],
+  "outputs": [
+    "A collective-practice baseline based on selected work, with its limits stated.",
+    "A development plan linking each proposed change to a real board task and test.",
+    "A review record showing what members tried, what happened, and what to adapt next."
+  ],
+  "decision": "The chair and board can decide which collective practices to develop, which structural or information constraints need separate action, and whether a further engagement is justified. They can distinguish an aspiration to behave differently from an observable change in how a decision was prepared or made. The baseline is developmental evidence, not a comprehensive rating of the board or its members.",
+  "clientContribution": [
+    "A chair and board willing to examine their own practice and receive specific feedback.",
+    "Permission to access selected work and clear information-handling and reporting arrangements.",
+    "Member preparation, participation in practical tests, and time to review consequences between sessions."
+  ],
+  "engagement": "A full engagement can combine facilitated reflection, practical rehearsal, observation, and feedback across an agreed sequence of board decisions. It should build the board's ability to review and improve its own work. Separate governance redesign, individual coaching, formal appraisal, or investigation may be needed where the developmental inquiry reveals issues beyond collective practice; each requires its own mandate and boundaries.",
+  "followOn": "Follow-on support can help the board maintain its review habit, bring new members into established practices, or examine a later difficult decision. Continued support should have a defined learning purpose and taper when the board can perform the review and adaptation itself.",
+  "proof": {
+    "text": "We develop capability through the organisational work people have in front of them. For a board, a sequence of preparation, observation, practice, and review connects learning to its actual decisions and gives members a way to examine what changed.",
+    "sourceUrls": [
+      "https://redquadrant.com/training-and-development/",
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this a formal board effectiveness evaluation?",
+      "answer": "This page describes a developmental engagement. If a formal evaluation or external standard is required, its criteria, independence, reporting, and assessor qualifications must be established in a separate scope."
+    },
+    {
+      "question": "Can it include individual coaching?",
+      "answer": "Potentially, with separate agreement about purpose, confidentiality, information sharing, and who commissions it. Collective board development shouldn't silently become an assessment of individual members."
+    },
+    {
+      "question": "How will we know it helped?",
+      "answer": "Agree observable practices and review them in real work: clearer decisions, explicit dissent, useful challenge, or completed follow-through. These are locally assessed changes, not proof that the programme caused wider organisational outcomes."
+    }
+  ],
+  "relatedSlugs": [
+    "board-induction-decision-practice",
+    "chair-chief-executive-working-agreement",
+    "decision-learning-review"
+  ]
+}

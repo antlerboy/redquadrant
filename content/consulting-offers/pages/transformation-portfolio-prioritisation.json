@@ -1,0 +1,61 @@
+{
+  "id": "t18",
+  "family": "transformation",
+  "slug": "transformation-portfolio-prioritisation",
+  "canonicalPath": "/offers/transformation-portfolio-prioritisation/",
+  "h1": "Choose which change work can actually proceed",
+  "title": "Transformation portfolio prioritisation | RedQuadrant",
+  "description": "Compare a bounded change portfolio against service need, benefits, dependencies, and scarce delivery capacity. Decide what to start, sequence, pause, or stop.",
+  "audience": "Executive sponsors with more change commitments than the organisation can deliver",
+  "intent": "Make explicit portfolio choices under a real constraint on delivery capacity.",
+  "trigger": "Every project is described as a priority, while the same service specialists are needed by several programmes at once.",
+  "answer": "Review a defined set of change commitments against the decisions they support and the capacity they require. Establish what each initiative is intended to change, how its benefit would be recognised, and which people or dependencies determine whether it can proceed. The commission gives the sponsor a sequenced portfolio and explicit choices about starting, continuing, pausing, or stopping work. A scoring exercise is useful only if it changes those commitments.",
+  "symptoms": [
+    "Projects appear deliverable separately but their combined demand on operational staff is unknown.",
+    "Initiatives continue because they have a sponsor or a sunk cost rather than a current purpose.",
+    "Dependencies are reported as risks without an owner able to resolve the conflict."
+  ],
+  "initialWork": [
+    "Agree the portfolio boundary and collect concise accounts of purpose, decisions, benefits, stage, and remaining work.",
+    "Map shared people, service disruption, approvals, and dependencies across the selected initiatives.",
+    "Work through start, sequence, pause, and stop choices with accountable sponsors, testing the effect on the remaining portfolio."
+  ],
+  "outputs": [
+    "A reconciled portfolio account with benefits and assumptions distinguished.",
+    "A capacity and dependency map showing the constraints on delivery.",
+    "A recorded portfolio decision and sequence with owners, conditions, and review triggers."
+  ],
+  "decision": "The executive group can make a feasible commitment rather than endorse a longer list of priorities. It can protect essential work, release capacity by stopping or pausing an initiative, and require evidence before another stage begins. The decision should identify the consequences of stopping as carefully as the claimed benefits of continuing.",
+  "clientContribution": [
+    "Sponsors with authority to change project commitments and resolve conflicts.",
+    "Current briefs, benefit assumptions, resource plans, and evidence of delivery status.",
+    "Service and delivery leads who understand the practical effect of concurrent change."
+  ],
+  "engagement": "Implementation can reset the portfolio governance, update project mandates, and establish a routine for new proposals and changed conditions. It should keep information proportionate to the decision. A new reporting tool is optional; the immediate requirement is a shared account of commitments and authority to change them.",
+  "followOn": "Review the sequence when a material dependency, benefit, or resource assumption changes. Check whether paused work has actually stopped consuming staff time and whether the released capacity reaches the initiatives the sponsors chose to protect.",
+  "proof": {
+    "text": "We help sponsors connect change ambitions to the people and conditions needed to deliver them. A portfolio review makes competing commitments, dependencies, and capacity constraints visible, so leaders can choose what proceeds, what waits, and what must stop.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/transformation-under-pressure/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can a weighted score choose the portfolio?",
+      "answer": "It can reveal assumptions and differences, but sponsors must resolve trade-offs and constraints. A high score does not create delivery capacity or remove a dependency."
+    },
+    {
+      "question": "Should sunk cost count against stopping?",
+      "answer": "Understand the consequences, obligations, and recoverable value. The decision concerns future effort and outcomes; past expenditure alone does not establish that continuation is worthwhile."
+    },
+    {
+      "question": "Can this work use our current programme office?",
+      "answer": "Yes. Reuse its evidence and routines where they support the decision. The review should help the organisation make choices, not create a parallel programme office."
+    }
+  ],
+  "relatedSlugs": [
+    "stalled-change-programme-recovery",
+    "benefits-baseline-and-realisation",
+    "lgr-transformation-capacity-review"
+  ]
+}

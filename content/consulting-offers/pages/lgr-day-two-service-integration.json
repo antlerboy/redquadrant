@@ -1,0 +1,64 @@
+{
+  "id": "t26",
+  "family": "transformation",
+  "slug": "lgr-day-two-service-integration",
+  "canonicalPath": "/offers/lgr-day-two-service-integration/",
+  "h1": "Choose how inherited services should work together after LGR",
+  "title": "Local government reorganisation integration | RedQuadrant",
+  "description": "Compare inherited service arrangements before choosing a common model after LGR. Test what to standardise, retain, or sequence while protecting continuity.",
+  "audience": "Authorised LGR transition sponsors and new council service directors responsible for integrating one service and its inherited arrangements.",
+  "intent": "Choose and test the operating arrangement and adoption sequence for one inherited service, once the transition remit allows that decision.",
+  "trigger": "A common process or system is being selected before anyone has compared the decisions, exceptions, local needs, and dependencies in the inherited services.",
+  "answer": "Start with how inherited services actually work after local government reorganisation (LGR). Follow comparable cases, examine decisions and exceptions, and distinguish useful local variation from avoidable inconsistency. The director receives options for a common or differentiated service arrangement and a bounded test of the preferred choice. The scope follows the area’s authorised stage; it does not assume that a proposal has become an implementation decision. Day-one continuity, the service integration choice, and technical migration are separate decisions with different evidence and owners.",
+  "symptoms": [
+    "The largest predecessor’s process becomes the default without comparison with the work or needs elsewhere.",
+    "A common system is being procured before common decisions, definitions, and exceptions are understood.",
+    "Staff preserve parallel workarounds because the new arrangement removes useful local flexibility or leaves ownership unclear."
+  ],
+  "initialWork": [
+    "Confirm the sponsor’s authorised stage and scope. Choose one service and comparable cases across inherited arrangements, including exceptions and people who may be disadvantaged by standardisation.",
+    "Compare purpose, demand, decisions, access, capability, information, suppliers, and costs. Identify dependencies that require formal policy, workforce, technology, or contractual decisions.",
+    "Compare common and differentiated options, test the preferred arrangement in a bounded setting, and develop adoption steps with continuity checks and a review decision."
+  ],
+  "outputs": [
+    "A comparative service account showing inherited arrangements, useful variation, avoidable inconsistency, and evidence limits.",
+    "A service integration options and test record with the preferred arrangement, exceptions, dependencies, and observed consequences.",
+    "A phased adoption brief stating what can change now, required approvals, continuity and capability conditions, and the next decision."
+  ],
+  "decision": "The authorised director chooses what to integrate, what to retain, and which changes can proceed in which order. The account explains the service reason for standardisation and identifies where a common process would remove useful adaptation. Unresolved policy, workforce, technical, or contractual dependencies remain decisions for their accountable owners rather than assumed implementation tasks.",
+  "clientContribution": [
+    "Provide the transition or service sponsor, the authorised remit, and practitioners from each relevant inherited arrangement.",
+    "Arrange controlled access to comparable case, process, performance, cost, and information evidence, including known weaknesses in comparability.",
+    "Bring owners of policy, workforce, technology, supplier, and continuity dependencies who can explain authority and conditions for change."
+  ],
+  "engagement": "A further phase can extend the tested service arrangement, develop capability, align management routines, and sequence systems or policy changes. Continue checking service access and continuity across the inherited areas. Procurement, employment processes, legal harmonisation, and detailed migration require explicit specialist scope and the organisation’s normal authority; the service review does not certify those processes.",
+  "followOn": "Compare experience and outcomes across the inherited areas after each adoption step. Investigate new exceptions and workarounds before expanding the model. If the principal unresolved decision is now technology migration or workforce change, commission that work against the agreed service design rather than reopen the whole integration inquiry.",
+  "proof": {
+    "text": "We help councils examine inherited service arrangements and decide how they should work together. Our LGR Hub describes post-vesting business-support baselining and service-design work. An integration review compares useful local variation with avoidable inconsistency, with the scope and sequence set by the authorised transition position.",
+    "sourceUrls": [
+      "https://www.gov.uk/guidance/local-government-reorganisation-list-of-programme-announcements",
+      "https://www.gov.uk/government/publications/local-government-reorganisation-implementation-guidance",
+      "https://redquadrant.com/lgrhub/",
+      "https://redquadrant.com/service-change/joined-up-service-redesign/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Should every inherited service use one process?",
+      "answer": "Use the service purpose, evidence, and practical dependencies to decide. Some variation is wasteful; some is a useful response to different needs or conditions."
+    },
+    {
+      "question": "Can integration start before day one?",
+      "answer": "Preparation may be possible within the authorised transition remit. Keep continuity requirements and the authority for future design decisions explicit."
+    },
+    {
+      "question": "Does this replace a systems migration?",
+      "answer": "No. It establishes the service design and sequence that should inform technology decisions. Detailed migration and technical implementation need their own scope and owners."
+    }
+  ],
+  "relatedSlugs": [
+    "lgr-safe-day-one-service-readiness",
+    "council-operating-model-design",
+    "lgr-transformation-capacity-review"
+  ]
+}

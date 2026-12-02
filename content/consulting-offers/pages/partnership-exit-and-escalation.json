@@ -1,0 +1,61 @@
+{
+  "id": "g23",
+  "family": "governance",
+  "slug": "partnership-exit-and-escalation",
+  "canonicalPath": "/offers/partnership-exit-and-escalation/",
+  "h1": "Prepare for a partner changing or withdrawing its commitment",
+  "title": "Partnership exit and escalation planning | RedQuadrant",
+  "description": "Work through what happens when a partner cannot maintain a commitment, including early warning, decision routes, continuity, and responsibilities for next steps.",
+  "audience": "Partnership chairs, programme sponsors, and member organisations facing a changed commitment",
+  "intent": "Buy a facilitated continuity and decision plan when a partner's participation or contribution may change.",
+  "trigger": "A partner may reduce or end its contribution, but the partnership has no shared account of the consequences or the decisions required.",
+  "answer": "Partnership exit and escalation planning examines the practical consequences of a changed contribution before the partnership drifts into an unmanaged gap. We clarify the commitment at risk, affected work and people, decision authority, dependencies, and continuity choices. The first commission produces a scenario and action record for partners to consider through their own governance. It doesn't interpret contractual exit rights, negotiate a legal settlement, or authorise termination; those matters need qualified advice and explicit instructions from the relevant organisations.",
+  "symptoms": [
+    "A partner signals reduced capacity informally while the shared plan assumes its contribution continues.",
+    "Participants disagree about which work depends on the contribution and who would take responsibility.",
+    "The partnership avoids discussing withdrawal because it fears damaging the relationship."
+  ],
+  "initialWork": [
+    "Agree the contribution or commitment at risk and distinguish confirmed facts from possible scenarios.",
+    "Map affected work, service dependencies, information, resources, and decisions with the relevant partners.",
+    "Facilitate a session on continuity options, escalation, communication, and the approvals each organisation must seek."
+  ],
+  "outputs": [
+    "A dependency and consequence map for the changed or withdrawn contribution.",
+    "A scenario record with continuity options, constraints, unresolved questions, and responsible authorities.",
+    "An agreed next-action plan covering approvals, specialist advice, communication, and review."
+  ],
+  "decision": "Partners can decide which continuity options to investigate, what must be escalated, and who is authorised to make each commitment. They can distinguish work that should stop from work that needs another arrangement. The process makes the practical choices visible without pretending that facilitation can settle legal rights, funding liabilities, or obligations to affected people.",
+  "clientContribution": [
+    "Relevant partners and a sponsor able to convene a candid, authorised conversation.",
+    "A clear record of the contribution, dependencies, and any confirmed change in circumstances.",
+    "Access to legal, financial, operational, or service specialists where consequences require their judgement."
+  ],
+  "engagement": "A full engagement can support the partnership through a managed transition, review its future purpose, and help establish revised working arrangements. It may include stakeholder inquiry and practical implementation support. Legal notices, contractual negotiations, expenditure, data transfers, staffing changes, or changes to service access remain separate authorised actions with their own specialist requirements and decision records.",
+  "followOn": "Follow-on support can check continuity actions, review the partnership after the change, and improve early-warning and escalation arrangements for future commitments. If the partnership remains viable, a refreshed accountability review can help it avoid building the next plan on contributions nobody has authorised.",
+  "proof": {
+    "text": "We help partnerships work through choices that cross separate budgets and authorities. When a contribution may change, we trace what depends on it, what continuity requires, and which decisions partners can authorise, so the remaining commitments can be made explicit.",
+    "sourceUrls": [
+      "https://redquadrant.com/system-leadership/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will you negotiate the exit terms?",
+      "answer": "That isn't included. The work clarifies practical consequences and decisions; legal negotiation or representation requires qualified advisers and a separate explicit mandate from the relevant organisation."
+    },
+    {
+      "question": "Can we do this before a partner decides?",
+      "answer": "Yes, using clearly labelled scenarios and agreed information handling. A possibility should not be reported as a confirmed withdrawal, and partners need clarity about who can see the discussion."
+    },
+    {
+      "question": "What if continuity risks are urgent?",
+      "answer": "Use the established urgent operational route immediately. The facilitated plan can support subsequent decisions, but it shouldn't delay action by the people responsible for service continuity or safety."
+    }
+  ],
+  "relatedSlugs": [
+    "partnership-accountability-review",
+    "joint-decision-protocol",
+    "partnership-resource-decision"
+  ]
+}

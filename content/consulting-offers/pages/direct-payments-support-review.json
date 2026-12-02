@@ -1,0 +1,62 @@
+{
+  "id": "c09",
+  "family": "commissioning",
+  "slug": "direct-payments-support-review",
+  "canonicalPath": "/offers/direct-payments-support-review/",
+  "h1": "Review the support around direct payments",
+  "title": "Direct payments support review | RedQuadrant",
+  "description": "Trace how people set up, use, and manage direct payments. Decide which support, information, or administrative arrangements need to change in one service.",
+  "audience": "Adult social care commissioners, direct payments leads, and support-provider managers",
+  "intent": "Choose changes to the commissioned support and administration around direct payments",
+  "trigger": "Take-up, unresolved queries, or administration pressures suggest that the support arrangement is difficult to use.",
+  "answer": "Examine the practical route from an agreed direct payment to support that a person can organise and sustain. The first commission follows a sample through information, setup, ongoing questions, monitoring, and changes in circumstances. It identifies where a commissioned support service, council process, or interface between them creates avoidable work. The review supports a decision about the support arrangement and its responsibilities; it doesn't assume that a target for take-up explains what people need or why they choose differently.",
+  "symptoms": [
+    "People receive inconsistent explanations of what happens after agreement.",
+    "Council and support-provider teams refer the same query back to each other.",
+    "Routine administration absorbs time needed for more difficult situations."
+  ],
+  "initialWork": [
+    "Select one direct payments route and a varied sample of setup and ongoing-support experiences.",
+    "Trace information and administrative work across the council and its support provider.",
+    "Compare the existing support specification with the questions people and staff actually encounter."
+  ],
+  "outputs": [
+    "Direct payments support journey",
+    "Responsibility and recurring-friction register",
+    "Support specification and process-change options"
+  ],
+  "decision": "The commissioner can choose a clearer division of responsibilities, revise the support purchase, or test a change in information and administration. The decision should identify which issues require specialist advice and which can be resolved operationally. It doesn't replace the client's responsibility for individual decisions, financial controls, or relevant professional guidance.",
+  "clientContribution": [
+    "The support specification and current guidance used by staff and recipients",
+    "Controlled access to a suitable sample of queries and journeys",
+    "Council, provider, and recipient participation with agreed support"
+  ],
+  "engagement": "A further engagement can co-design clearer information, test a revised support route, and develop practical working agreements between teams. It should observe whether the changes reduce effort for recipients as well as the organisation. Any system change, specialist employment guidance, or wider procurement needs an explicitly agreed scope and the appropriate expertise.",
+  "followOn": "Review a fresh sample after implementation, including difficult cases and people who stopped using the arrangement. Check whether recurring questions have changed and whether staff can resolve exceptions without moving the burden to the recipient.",
+  "proof": {
+    "text": "We compare the support people are meant to receive with what happens when they try to use it. Tracing a direct-payment journey brings administration, advice, handovers, and purchasing into one account, making it easier to decide which part of the support arrangement needs to change.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/commissioning-and-public-value/",
+      "https://redquadrant.com/service-change/service-pressure-diagnostic/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will this review individual spending decisions?",
+      "answer": "The initial purchase examines the support and administrative arrangement. Any individual concerns encountered need a clear route back to the responsible client team. Agree beforehand what information is necessary and avoid collecting personal records that don't answer the review question."
+    },
+    {
+      "question": "Can the support provider help define the scope?",
+      "answer": "Yes. Providers often see difficulties that council performance reports miss. Include recipient perspectives and council operational knowledge as well, so the review doesn't mistake one organisation's part of the work for the whole journey."
+    },
+    {
+      "question": "Does low take-up prove the current model is failing?",
+      "answer": "No. It is a prompt to investigate, alongside people's preferences, local information, and the support available. The review should test explanations rather than treat a comparative percentage as a ready-made diagnosis."
+    }
+  ],
+  "relatedSlugs": [
+    "adult-social-care-front-door-review",
+    "outcome-focused-service-specification",
+    "commissioning-specification-co-design"
+  ]
+}

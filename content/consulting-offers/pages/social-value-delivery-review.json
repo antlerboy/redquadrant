@@ -1,0 +1,62 @@
+{
+  "id": "c30",
+  "family": "commissioning",
+  "slug": "social-value-delivery-review",
+  "canonicalPath": "/offers/social-value-delivery-review/",
+  "h1": "Review what social value commitments are delivering",
+  "title": "Social value delivery review | RedQuadrant",
+  "description": "Trace social value commitments in one contract or programme into delivery and evidence. Decide which measures, responsibilities, or review arrangements need changing.",
+  "audience": "Commissioning leads, contract managers, and social-value programme sponsors",
+  "intent": "Decide how to improve delivery and review of agreed social value commitments",
+  "trigger": "A contract contains social value promises, but routine reporting doesn't show what has actually happened.",
+  "answer": "Review a defined set of social value commitments in one contract or programme. Compare the original intention with delivery activity, who benefits, and the evidence used to report achievement. The initial commission tests whether responsibilities and measures support a practical conversation about results. It identifies what to retain, clarify, or change through the appropriate client process. It doesn't assume that a calculated monetary equivalent demonstrates a benefit, or that a supplier's reported total answers the commissioner's local priorities.",
+  "symptoms": [
+    "The same activity appears in several reported commitments.",
+    "Headline totals can't be traced to a delivery record or beneficiary group.",
+    "Contract meetings review submissions but don't resolve missed commitments."
+  ],
+  "initialWork": [
+    "Select one contract or programme and the commitments material to the review decision.",
+    "Trace a sample from promise through delivery, evidence, and reported achievement.",
+    "Test measures and responsibilities with commissioner, supplier, and relevant beneficiary perspectives."
+  ],
+  "outputs": [
+    "Commitment-to-delivery evidence map",
+    "Measurement and responsibility gaps note",
+    "Social value review and action brief"
+  ],
+  "decision": "The sponsor can decide which claims are supported, what further evidence to request, and which review arrangements need improvement. The record distinguishes a delivery problem from a measurement problem and identifies changes requiring contractual or specialist agreement. It doesn't retrospectively authorise altered commitments or certify compliance with an unexamined policy framework.",
+  "clientContribution": [
+    "The agreed commitments, contract context, and reported evidence",
+    "A contract manager and supplier representative able to explain delivery",
+    "Access to appropriate local or beneficiary perspectives"
+  ],
+  "engagement": "A further phase can help the parties establish clearer evidence routines, delivery responsibilities, and proportionate review. It should connect commitments to the service context and identify practical corrective action. Contract variation, policy interpretation, formal verification, or specialist valuation methods require separately agreed scope and the client's relevant advice and authority.",
+  "followOn": "Review the next reporting period against the agreed changes and trace selected claims again. Check whether evidence became more useful to decisions and whether promised activity reached the intended people. Keep unresolved delivery issues visible rather than absorbing them into a revised headline total.",
+  "proof": {
+    "text": "We connect commissioning commitments with what happens in delivery and the evidence available to the people making decisions. A social value review follows each material commitment into action, checks who benefits, and distinguishes recorded activity from an outcome that still needs to be demonstrated.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/commissioning-and-public-value/",
+      "https://redquadrant.com/practice-evidence/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will this validate a monetary social value total?",
+      "answer": "The first review examines what sits behind the total and whether it answers the commissioning question. Specialist valuation or formal verification needs a defined method and appropriate expertise. A large number should remain traceable to activity, assumptions, and the people affected."
+    },
+    {
+      "question": "Can missed commitments be changed?",
+      "answer": "The review can identify the problem and options, but it can't authorise a contract change. Use the client's appropriate commercial and legal arrangements. Record the distinction between clarifying evidence and changing what the parties agreed to deliver."
+    },
+    {
+      "question": "Does this cover current procurement policy?",
+      "answer": "No specific policy interpretation is included in this scope. If the decision requires current legal or policy advice, identify it before commissioning and arrange the appropriate review. This page concerns delivery and evidence within an agreed arrangement."
+    }
+  ],
+  "relatedSlugs": [
+    "multi-provider-contract-interface-review",
+    "outcome-focused-service-specification",
+    "community-and-vcse-commissioning"
+  ]
+}

@@ -1,0 +1,63 @@
+{
+  "id": "c32",
+  "family": "commissioning",
+  "slug": "insourcing-outsourcing-options-review",
+  "canonicalPath": "/offers/insourcing-outsourcing-options-review/",
+  "h1": "Compare insourcing, outsourcing, and partnership options",
+  "title": "Insourcing and outsourcing options review | RedQuadrant",
+  "description": "Compare delivery arrangements for one public service on a common basis. Examine control, capability, whole cost, and transition before choosing a model.",
+  "audience": "Service directors, commissioning sponsors, and finance-and-procurement leads",
+  "intent": "Choose which delivery arrangement to develop for one service",
+  "trigger": "A contract expiry or service concern has reopened the question of who should deliver the work.",
+  "answer": "Compare credible delivery arrangements for one public service, including improving the present model. Establish what the service needs to achieve, the capabilities it requires, and which decisions the organisation wants to retain or share. The initial review tests internal, external, and partnership choices against a common evidence base. It includes transition and client-side management work, so the comparison doesn't make an option look cheaper by leaving necessary activity or responsibilities outside its cost boundary.",
+  "symptoms": [
+    "Ownership preferences precede a clear account of the required service.",
+    "Internal and external options carry different assumptions about overheads and risk.",
+    "Transition is treated as a project detail rather than part of the choice."
+  ],
+  "initialWork": [
+    "Agree one service, the credible delivery options, and the sponsor's decision criteria.",
+    "Build a common comparison of capability, control, resources, dependencies, and transition conditions.",
+    "Test the options with operational, commissioning, finance, and procurement colleagues and relevant user evidence."
+  ],
+  "outputs": [
+    "Delivery requirement and capability map",
+    "Common-basis sourcing options comparison",
+    "Preferred-arrangement decision and design conditions"
+  ],
+  "decision": "The sponsor can choose an arrangement for further design, rule out an option that lacks a workable condition, or seek evidence on a material uncertainty. The record separates the model judgement from contractual, workforce, property, and procurement decisions. It explains what the client must still be able to do under each arrangement.",
+  "clientContribution": [
+    "Current service and contract information with an agreed decision boundary",
+    "Comparable financial and operational evidence",
+    "Authorised service, finance, procurement, and relevant specialist contributors"
+  ],
+  "engagement": "The next phase can develop the selected operating arrangement, business case, client capability, and transition plan. It should test whether the required people and information will be available when needed. Formal legal structures, workforce processes, procurement, and investment approvals require separately agreed specialist input and the client's established decision process.",
+  "followOn": "Compare the arrangement in operation with the assumptions that justified it, including client management costs and transition effects. Revisit retained responsibilities and unresolved dependencies before extending the arrangement to another service or approving a further term.",
+  "proof": {
+    "text": "We review services and compare delivery options through demand, work, capability, costs, and practical consequences. The same evidence is used for in-house, external, and partnership arrangements, making it clear what each option would ask of the council, providers, and people using the service.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/commissioning-and-public-value/",
+      "https://redquadrant.com/offers/transformation-under-pressure/",
+      "https://redquadrant.com/services/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will the review recommend bringing the service in-house?",
+      "answer": "Only if the evidence and criteria support that choice. Insourcing, external delivery, partnership, and improvement of the present model should be considered where credible. The review should explain the conditions each option needs, rather than assume ownership determines the outcome."
+    },
+    {
+      "question": "Does outsourcing remove the need for client capability?",
+      "answer": "The comparison should examine what the client must still specify, commission, manage, and decide. Those responsibilities and their resources belong in the option cost. A provider arrangement can't be judged credibly while the client's continuing work is left out."
+    },
+    {
+      "question": "Is this a full business case?",
+      "answer": "The opening purchase produces a comparative choice and conditions for further design. A full business case may follow, using the client's required format and specialist checks. Agree those deliverables explicitly after the model question is clear."
+    }
+  ],
+  "relatedSlugs": [
+    "in-house-care-provider-review",
+    "children-placement-capacity-purchasing",
+    "public-value-options-review"
+  ]
+}

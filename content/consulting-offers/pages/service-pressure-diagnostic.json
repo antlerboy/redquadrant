@@ -1,0 +1,61 @@
+{
+  "id": "t04",
+  "family": "transformation",
+  "slug": "service-pressure-diagnostic",
+  "canonicalPath": "/service-change/service-pressure-diagnostic/",
+  "h1": "Find what is driving a service pressure",
+  "title": "Service pressure diagnostic | RedQuadrant",
+  "description": "Investigate one service pressure before choosing a response. Follow cases, demand, and handovers to identify credible changes and a practical test plan.",
+  "audience": "Service directors facing cost, delay, or repeated contact that current plans do not explain",
+  "intent": "Identify the causes of one service pressure and choose an intervention to test.",
+  "trigger": "Demand or cost is rising, but the available explanations point to different and incompatible responses.",
+  "answer": "Commission a focused inquiry into one service pressure. We examine how cases enter, move through, and leave the service, then compare that picture with spending, workload, and the experience of people affected. The inquiry tests explanations rather than selecting a preferred solution in advance. It gives the sponsor a grounded account of the pressure, a small number of plausible changes, and a way to test them before committing to a wider programme.",
+  "symptoms": [
+    "More activity is recorded without a corresponding improvement in the outcomes people need.",
+    "The same pressure is described as a staffing shortage, a demand problem, and a process failure.",
+    "Previous reviews recommend action without showing which part of the work generates the cost."
+  ],
+  "initialWork": [
+    "Agree one pathway or pressure and define the decisions the inquiry must support.",
+    "Follow an agreed sample of cases alongside staff, using service and financial information to test competing explanations.",
+    "Compare possible interventions and agree owners, measures, and limits for a practical next test."
+  ],
+  "outputs": [
+    "A sourceable account of the pressure and the evidence supporting each explanation.",
+    "A short comparison of credible interventions, including costs or effects shifted elsewhere.",
+    "A test brief with decision owners, baseline measures, and review conditions."
+  ],
+  "decision": "The sponsor can decide which explanation is sufficiently supported to act on and which questions still need evidence. The diagnostic should make it possible to choose a focused change, commission redesign, or stop a weak proposal. It should also make clear where the relevant decision belongs outside the service manager's authority.",
+  "clientContribution": [
+    "A sponsor able to provide access and act on the findings.",
+    "Case access through approved arrangements, existing measures, and finance support.",
+    "Practitioners and managers willing to compare the formal process with the work actually done."
+  ],
+  "engagement": "If the diagnostic supports a change, a separate engagement can test it with the relevant staff and partners. The scope should follow the findings: it might alter an access route, a decision rule, a handover, or a resource allocation. Statutory inspection, independent audit, and specialist assurance need separate arrangements.",
+  "followOn": "Review the selected intervention against the baseline and record whether the original explanation still holds. Keep the inquiry evidence and test method available to the client team, including findings that did not support the proposed change.",
+  "proof": {
+    "text": "Our service reviews follow what happens when someone asks for help and what it costs to respond. Staff show where cases wait, questions are repeated, and referrals go next. We compare those accounts with service records and investigate discrepancies before proposing a change.",
+    "sourceUrls": [
+      "https://redquadrant.com/service-review/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can a diagnostic prove the cause?",
+      "answer": "It can test explanations with the evidence available. Some questions need further observation or a bounded experiment. The report should distinguish supported findings from hypotheses."
+    },
+    {
+      "question": "What if the cause sits outside our service?",
+      "answer": "Record the dependency and the decision-maker who can change it. A recommendation to the wrong owner is not an actionable finding."
+    },
+    {
+      "question": "Will we receive a long report?",
+      "answer": "Agree a usable account of the findings and decisions. The evidence needs to be traceable, but the sponsor should not have to reconstruct the decision from a large slide deck."
+    }
+  ],
+  "relatedSlugs": [
+    "service-change",
+    "service-queue-and-backlog-review",
+    "joined-up-service-redesign"
+  ]
+}

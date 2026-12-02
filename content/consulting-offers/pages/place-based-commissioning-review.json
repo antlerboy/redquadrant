@@ -1,0 +1,62 @@
+{
+  "id": "c25",
+  "family": "commissioning",
+  "slug": "place-based-commissioning-review",
+  "canonicalPath": "/offers/place-based-commissioning-review/",
+  "h1": "Design a commissioning model for a shared local service",
+  "title": "Place-based commissioning model review | RedQuadrant",
+  "description": "Compare purchasing and contract arrangements for one shared local service. Connect needs, current commissions, service requirements, and delivery before procurement.",
+  "audience": "Place commissioners, service sponsors, and procurement-and-contracting leads",
+  "intent": "Choose the purchasing and commissioning model for one shared service in a defined place",
+  "trigger": "Partners want a shared service offer, but existing commissions, specifications, and contract boundaries don't describe how to purchase it.",
+  "answer": "Design the commissioning model for one defined shared service in a place. The initial review connects needs and delivery with the commissions, service requirements, and contractual arrangements that currently shape provision. It compares practical purchasing choices, such as aligned separate commissions or a different lead arrangement, and identifies the conditions each would need. The result is a commissioning architecture and purchase brief. Agreeing a partnership mandate or a single contribution between partner budgets is a separate decision, rather than this commission's main deliverable.",
+  "symptoms": [
+    "Separate specifications purchase overlapping activity while leaving a gap between services.",
+    "The shared outcome is clear, but the work to be purchased remains undefined.",
+    "A procurement timetable is advancing before partners agree which requirements and interfaces belong together."
+  ],
+  "initialWork": [
+    "Select one place, shared service, and forthcoming commissioning-model decision.",
+    "Map current commissions, service requirements, provider interfaces, and relevant delivery evidence.",
+    "Compare a bounded set of purchasing and contract arrangements with commissioning, service, and procurement leads."
+  ],
+  "outputs": [
+    "Current commissions and service-requirements map",
+    "Commissioning architecture and contracting-options paper",
+    "Preferred-model decision and procurement development brief"
+  ],
+  "decision": "The sponsors can choose the commissioning and purchasing arrangement to develop, identify requirements to align, and specify the work needed before procurement. The paper records dependencies on funding or authority decisions without trying to resolve every partnership question. It explains what each organisation would purchase, manage, and retain under the proposed model.",
+  "clientContribution": [
+    "The current specifications, contracts, funding boundaries, and service evidence",
+    "Authorised commissioning, service, contract-management, and procurement contributors",
+    "Provider and service-user perspectives appropriate to the selected local service"
+  ],
+  "engagement": "A wider phase can develop service requirements, interfaces, commissioning responsibilities, and a practical procurement or contract-management brief. It should test whether the proposed model can be operated by commissioners and providers. Formal agreements, pooled-funding structures, contract drafting, and the buying process need separately agreed specialist input and the participating organisations' own approvals.",
+  "followOn": "Review the first commissions or contract changes made under the model against actual delivery. Check gaps, duplicated requirements, and work retained by each organisation. Use that evidence to refine the architecture before applying it to another service in the place.",
+  "proof": {
+    "text": "We examine the service pathway, provision, market, costs, and responsibilities together. Partners can then compare ways of purchasing or aligning support against the same local purpose, rather than choose a contractual form before understanding how the shared service needs to work.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/commissioning-and-public-value/",
+      "https://redquadrant.com/service-change/joined-up-service-redesign/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this a partnership governance reset?",
+      "answer": "Its purchase is a commissioning model and service-requirements brief. It records the authority needed but doesn't design a board mandate or facilitate one shared-budget commitment as its main task. Those questions need a different scope if they are the immediate obstacle."
+    },
+    {
+      "question": "Must partners purchase through one contract?",
+      "answer": "That is a choice to test. Aligned separate commissions may be workable; another service may need a different lead or arrangement. The comparison should follow requirements and delivery conditions rather than assume that a single contract produces a joined-up service."
+    },
+    {
+      "question": "Does the first review write the procurement documents?",
+      "answer": "It establishes the architecture, requirements, and further-design decisions. Detailed drafting can follow with an explicit scope and client procurement input. Formal legal arrangements and approvals remain with the relevant organisations and their advisers."
+    }
+  ],
+  "relatedSlugs": [
+    "outcome-focused-service-specification",
+    "joint-discharge-commissioning",
+    "commissioning-operating-model"
+  ]
+}

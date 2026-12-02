@@ -1,0 +1,61 @@
+{
+  "id": "t05",
+  "family": "transformation",
+  "slug": "joined-up-service-redesign",
+  "canonicalPath": "/service-change/joined-up-service-redesign/",
+  "h1": "Redesign a service across team boundaries",
+  "title": "Joined-up service redesign | RedQuadrant",
+  "description": "Change one pathway that crosses teams or organisations. Test responsibilities, information, and working arrangements before deciding whether to adopt them.",
+  "audience": "Sponsors of a pathway that depends on several services or organisations",
+  "intent": "Commission a bounded design-and-test engagement for one shared service pathway.",
+  "trigger": "The pathway is understood well enough to change, but no single team can implement the required design alone.",
+  "answer": "Redesign one pathway with the people who deliver and use it. The work connects service outcomes with decision rights, professional judgement, information, resources, and the arrangements between organisations. A revised pathway must work in practice, so the engagement includes a bounded test and a decision about adoption. The initial commission should establish what can change, who can authorise it, and which responsibilities remain with each participating organisation.",
+  "symptoms": [
+    "People repeat their circumstances because each team starts its own assessment.",
+    "A case waits between services even though each reports meeting its internal target.",
+    "A proposed single front door leaves the work behind it organised around incompatible rules."
+  ],
+  "initialWork": [
+    "Choose one pathway and establish a shared outcome, participating decision-makers, and the limits of the test.",
+    "Design the revised decisions, information, handovers, and resource arrangements with staff and people using the service.",
+    "Run the agreed bounded test and compare service experience, workload, risks, and whole cost with the starting position."
+  ],
+  "outputs": [
+    "A tested pathway showing decisions, responsibilities, escalation, and information needs.",
+    "A record of benefits, costs, risks, exceptions, and unanswered questions from the test.",
+    "An adoption proposal specifying the operating changes and permissions needed to continue."
+  ],
+  "decision": "The participating sponsors can adopt the revised pathway, modify it, or stop the test with a shared account of the evidence. They can see which organisation must change its rules or resources and whether the design has merely moved difficulty to another service or to the person seeking support.",
+  "clientContribution": [
+    "Sponsors with permission to change the participating services' work.",
+    "Practitioners, people with relevant service experience, and access to the evidence needed for the test.",
+    "Named owners for professional, safeguarding, clinical, legal, information, and technology decisions where relevant."
+  ],
+  "engagement": "Full implementation can extend the tested design to further teams or locations, adapt supporting systems, and establish management routines. It needs a separate implementation plan and commercial scope. The organisation retains its professional and statutory responsibilities; service redesign does not substitute for the approvals required to change them.",
+  "followOn": "After adoption, review exceptions and unintended consequences with the people operating the pathway. Transfer the ability to amend workflows and resolve boundary problems, rather than leave a fixed diagram that becomes inaccurate as soon as conditions change.",
+  "proof": {
+    "text": "In relational commissioning work, we bring commissioners, providers, staff, and people using a service together to trace cases where contractual arrangements obstruct useful work. They develop changes to measures, decision rights, and case-review routines, with responsibilities and formal approval routes made explicit.",
+    "sourceUrls": [
+      "https://redquadrant.com/relational-commissioning/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Must every partner join the whole project?",
+      "answer": "Participation should follow the decisions and dependencies. The test needs enough authority and practical knowledge to change the pathway without asking an absent partner to absorb unagreed work."
+    },
+    {
+      "question": "Does this include replacing technology?",
+      "answer": "The work identifies information and workflow needs. Major technology replacement and procurement require their own scope, specialist input, and investment decision."
+    },
+    {
+      "question": "Can we start from an existing design?",
+      "answer": "Yes. Test the assumptions, unresolved responsibilities, and service effects of that design instead of paying to redraw material that is already usable."
+    }
+  ],
+  "relatedSlugs": [
+    "cross-service-handoff-redesign",
+    "customer-led-transformation",
+    "service-change"
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "id": "g15",
+  "family": "governance",
+  "slug": "chair-chief-executive-working-agreement",
+  "canonicalPath": "/offers/chair-chief-executive-working-agreement/",
+  "h1": "Agree how the chair and chief executive will work together",
+  "title": "Chair and chief executive working agreement | RedQuadrant",
+  "description": "Develop a practical agreement on information, challenge, support, urgent decisions, and board preparation for a chair and chief executive working together.",
+  "audience": "New or established chair and chief executive pairs",
+  "intent": "Commission facilitated preparation and a working agreement for the chair–chief executive relationship.",
+  "trigger": "A new appointment or repeated misunderstanding makes the pair's expectations about contact, challenge, and decisions unreliable.",
+  "answer": "A chair and chief executive working agreement makes the practical expectations of the relationship explicit. We speak with each person, identify situations where assumptions differ, and facilitate a conversation about information, support, challenge, urgent decisions, and board preparation. The initial commission leaves an agreed working record and a review point. It supports the relationship in carrying formal responsibilities; it doesn't alter those duties, guarantee compatibility, or substitute for appraisal, employment advice, or a formal dispute process.",
+  "symptoms": [
+    "One person expects early informal contact while the other waits for a complete paper.",
+    "Support and challenge change meaning between routine business and a difficult incident.",
+    "Board preparation relies on personal habit rather than an explicit, shared arrangement."
+  ],
+  "initialWork": [
+    "Agree the developmental purpose, reporting boundaries, and situations the pair most needs to handle well.",
+    "Hold separate preparatory conversations and review relevant role expectations without collecting unnecessary personal detail.",
+    "Facilitate a joint session and check a concise working agreement with both participants."
+  ],
+  "outputs": [
+    "An expectations map showing agreements, differences, and responsibilities needing clarification.",
+    "A working agreement covering contact, information, challenge, urgent matters, and board preparation.",
+    "A review schedule and practical examples for testing whether the agreement is being used."
+  ],
+  "decision": "The pair can decide how to organise their working contact, which matters require early discussion, and how to handle disagreement without surprising one another or bypassing the board. They can identify questions that need formal clarification elsewhere. The agreement should make day-to-day work more dependable while preserving the board's collective role and the chief executive's management responsibility.",
+  "clientContribution": [
+    "Both participants' willingness to prepare, discuss differences, and test agreed changes.",
+    "Relevant role descriptions and an account of the formal governance and appraisal arrangements.",
+    "Agreement on what remains between the participants and what needs reporting to the board."
+  ],
+  "engagement": "A fuller engagement can provide a short series of facilitated reviews while the pair works through live decisions or a transition. It may connect to wider board development if collective expectations are part of the problem. Any coaching, appraisal, mediation, or formal dispute work needs a distinct scope, informed consent, and clarity about who receives which information.",
+  "followOn": "Follow-on support can revisit the agreement after a board cycle or significant decision, help the pair learn from a misunderstanding, and update arrangements when circumstances change. The intention is a relationship they can maintain themselves, rather than reliance on a permanent intermediary.",
+  "proof": {
+    "text": "We use prepared conversations, coaching, and real organisational work to examine leadership relationships. A chair and chief executive can turn expectations about information, challenge, support, and difficult decisions into a working agreement they can review as circumstances change.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/",
+      "https://redquadrant.com/training-and-development/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this only for a relationship in trouble?",
+      "answer": "No. A new appointment or changing organisational context is a useful point to agree expectations. The scope should identify whether the work is preventative, developmental, or responding to a specific difficulty."
+    },
+    {
+      "question": "Can one person commission it alone?",
+      "answer": "One person can enquire, but joint work requires both participants to understand and accept its purpose, boundaries, and information arrangements. A one-sided assessment should not be presented as a shared agreement."
+    },
+    {
+      "question": "What if a formal dispute emerges?",
+      "answer": "We pause the developmental assumptions and agree the appropriate route with the client. This scope doesn't replace employment advice, investigation, or formal mediation where those are needed."
+    }
+  ],
+  "relatedSlugs": [
+    "executive-and-non-executive-role-review",
+    "board-effectiveness-through-live-work",
+    "board-induction-decision-practice"
+  ]
+}

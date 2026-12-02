@@ -1,0 +1,62 @@
+{
+  "id": "c26",
+  "family": "commissioning",
+  "slug": "neighbourhood-investment-priorities",
+  "canonicalPath": "/offers/neighbourhood-investment-priorities/",
+  "h1": "Choose neighbourhood investment priorities with usable evidence",
+  "title": "Neighbourhood investment priorities | RedQuadrant",
+  "description": "Compare neighbourhood investment choices through local needs, existing assets, access, and delivery capacity. Make a bounded funding decision people can examine.",
+  "audience": "Neighbourhood programme sponsors, place commissioners, and community funding partners",
+  "intent": "Choose a prioritised set of neighbourhood investments within an agreed funding boundary",
+  "trigger": "A local fund has more plausible proposals than resources, with no clear basis for choosing between them.",
+  "answer": "Work through one neighbourhood investment decision using the evidence and perspectives needed to compare real choices. Establish the fund's purpose, what is open to decision, and how proposed investments connect to local needs and existing assets. The first commission tests the comparison approach on a selected set of proposals. It produces priorities with reasons and unresolved questions, rather than a scoring exercise whose apparent precision hides differences in access, community influence, or capacity to deliver.",
+  "symptoms": [
+    "Well-presented proposals receive attention while less organised groups struggle to be heard.",
+    "Projects are ranked without considering whether they depend on one another.",
+    "Investment criteria use broad ambitions that don't resolve a difficult trade-off."
+  ],
+  "initialWork": [
+    "Agree one neighbourhood, funding boundary, and decision process with the sponsor.",
+    "Compare a selected proposal set against local evidence, access, dependencies, and delivery conditions.",
+    "Test the priorities with appropriate community and delivery contributors, recording disagreement and missing perspectives."
+  ],
+  "outputs": [
+    "Neighbourhood investment criteria and evidence note",
+    "Compared proposal and dependency map",
+    "Prioritised decision record with conditions"
+  ],
+  "decision": "The authorised body can decide which proposals to fund, develop further, sequence, or decline. The record explains the judgement and the conditions attached to each choice. It makes differences of view visible and identifies when a weak proposal needs development support rather than being treated as evidence of a weak local need.",
+  "clientContribution": [
+    "The available funding, decision authority, and confirmed programme constraints",
+    "Local evidence and the proposal information already collected",
+    "Appropriate community participation and delivery-partner input"
+  ],
+  "engagement": "A further phase can support development of selected proposals, clarify delivery responsibilities, and establish proportionate review. It should connect decisions across projects where benefits or resources depend on each other. Grant administration, procurement, specialist appraisal, and formal award decisions require expressly agreed arrangements and remain with the authorised client organisations.",
+  "followOn": "Review funded and deferred proposals against what actually happened, including who benefited and who found access difficult. Revisit priorities when local conditions or delivery capacity change, and preserve the reasons for earlier decisions so the next round can learn from them.",
+  "proof": {
+    "text": "We help councils hear affected people, gather usable evidence, and compare community options. For neighbourhood investment, we bring those findings into a decision about priorities, resources, and consequences, including who benefits, who may be missed, and what further inquiry would change the choice.",
+    "sourceUrls": [
+      "https://redquadrant.com/services/",
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can residents make the final decision?",
+      "answer": "That depends on the authority the sponsoring organisations have agreed to give the process. Establish it before participation starts and explain which constraints apply. The consultancy can support the decision process but can't grant authority that the client hasn't provided."
+    },
+    {
+      "question": "Will proposals receive numerical scores?",
+      "answer": "Scores can help organise comparison if the criteria are meaningful. They should not hide uncertainty, dependencies, or judgement. The decision record needs reasons that people can examine, including why an apparent small difference in score did or did not affect the choice."
+    },
+    {
+      "question": "What if a promising project isn't ready to fund?",
+      "answer": "Distinguish the case for the project from readiness to deliver it. A decision may fund development, attach conditions, or defer commitment. Record what evidence or capability would make the next decision possible instead of forcing every proposal into a simple yes or no."
+    }
+  ],
+  "relatedSlugs": [
+    "community-and-vcse-commissioning",
+    "public-value-options-review",
+    "place-based-commissioning-review"
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "g32",
+  "family": "governance",
+  "slug": "cross-boundary-escalation-test",
+  "canonicalPath": "/offers/cross-boundary-escalation-test/",
+  "h1": "Test escalation when a service problem crosses organisations",
+  "title": "Cross-boundary escalation test | RedQuadrant",
+  "description": "Rehearse how partners escalate a service problem that no organisation can resolve alone, checking handovers, authority, information, and urgent action.",
+  "audience": "Cross-agency service sponsors, partnership risk leads, and operational directors",
+  "intent": "Buy a scenario-based test of escalation for one service problem spanning organisational boundaries.",
+  "trigger": "Each organisation has an internal escalation route, but a problem crossing their boundary has no reliable route to a joint or coordinated decision.",
+  "answer": "A cross-boundary escalation test rehearses what happens when a service problem requires action by more than one organisation. We choose a bounded scenario, map each partner's internal route, and test how information, authority, and responsibility move between them. The first commission produces an agreed escalation proposal and a record of gaps revealed by the rehearsal. It doesn't replace emergency, safeguarding, professional, or statutory arrangements; relevant specialists must verify the scenario, immediate-action requirements, and any proposed changes before adoption.",
+  "symptoms": [
+    "A concern is passed between organisations because each controls only part of the response.",
+    "Partner contacts are known personally but their authority and cover arrangements are unclear.",
+    "Each organisation closes its action while the person or service affected still has no resolution."
+  ],
+  "initialWork": [
+    "Agree one boundary problem, a suitable synthetic scenario, and the formal routes that must be preserved.",
+    "Map partner thresholds, information needs, urgent-action responsibilities, contact roles, and authority to commit.",
+    "Facilitate a rehearsal and develop changes with the operational and specialist roles who would use the route."
+  ],
+  "outputs": [
+    "A cross-boundary escalation map connecting partner routes, handovers, decisions, and feedback.",
+    "A rehearsal record identifying delays, incompatible thresholds, missing authority, and information gaps.",
+    "A proposed protocol and retest plan with specialist checks and formal approvals clearly assigned."
+  ],
+  "decision": "Partners can decide whether existing arrangements can manage the selected boundary problem, which changes need authorisation, and what must be resolved before relying on the route. The rehearsal makes it possible to distinguish a contact problem from a deeper gap in authority or responsibility. It shouldn't be presented as proof that every real incident will be handled safely or effectively.",
+  "clientContribution": [
+    "Operational representatives and specialists from each relevant organisation with knowledge of current routes.",
+    "Verified requirements and a synthetic or properly permission-cleared scenario that avoids unnecessary personal data.",
+    "A sponsor and approval route for changes, including a clear response to urgent concerns discovered during preparation."
+  ],
+  "engagement": "A full engagement can test connected scenarios, support protocol changes across organisations, and develop practical briefing for staff. It may reveal a service-design or commissioning issue that escalation alone cannot solve. Formal incident exercises, professional safety assessment, information-sharing agreements, and statutory safeguarding work need their own qualified scope and approval rather than being inferred from a governance rehearsal.",
+  "followOn": "Follow-on support can retest the revised route, examine whether contact and cover arrangements remain current, and review a minimal sample of subsequent handovers. A separate partnership or service-redesign commission may be needed where the test exposes a structural gap in provision or authority.",
+  "proof": {
+    "text": "We help partnerships clarify decisions and escalation across organisational boundaries. Walking a service problem through normal and difficult scenarios tests who receives the information, who can act, and how the matter moves on when the first route cannot resolve it.",
+    "sourceUrls": [
+      "https://redquadrant.com/system-leadership/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Is this an emergency exercise?",
+      "answer": "This scope tests governance and escalation for an agreed boundary problem. Any formal emergency or professional exercise needs the appropriate specialists, objectives, approvals, and assessment standards."
+    },
+    {
+      "question": "Can we use a real incident?",
+      "answer": "A synthetic scenario is preferable when it can test the same decision problem. If a real case is necessary, agree permissions, access, anonymisation, and any relationship with a formal review first."
+    },
+    {
+      "question": "What if one organisation's threshold differs?",
+      "answer": "The test records the consequence and asks the relevant authorities to resolve it. A shared protocol cannot simply override a partner's formal duties, powers, or professional requirements."
+    }
+  ],
+  "relatedSlugs": [
+    "risk-escalation-review",
+    "joint-decision-protocol",
+    "governance-after-organisation-change"
+  ]
+}

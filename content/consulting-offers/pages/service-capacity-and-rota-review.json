@@ -1,0 +1,61 @@
+{
+  "id": "t12",
+  "family": "transformation",
+  "slug": "service-capacity-and-rota-review",
+  "canonicalPath": "/offers/service-capacity-and-rota-review/",
+  "h1": "Match service capacity to the work that arrives",
+  "title": "Service capacity and rota review | RedQuadrant",
+  "description": "Review the fit between service demand, available skills, cover, and working patterns. Choose practical capacity changes before changing a rota or establishment.",
+  "audience": "Service managers considering cover, rota, or staffing-pattern changes",
+  "intent": "Decide how to match available capability to variation in service work.",
+  "trigger": "The team appears sufficiently staffed in aggregate but cannot cover the times or tasks where pressure occurs.",
+  "answer": "Review one service's demand pattern alongside the people, skills, and time available to do the work. Total headcount can conceal gaps in cover, uneven case complexity, specialist bottlenecks, and time consumed by other duties. The initial commission identifies where the mismatch occurs and compares changes in work allocation, cover, capability, and working patterns. It gives the manager a testable capacity decision, with assumptions about service access and staff workload made explicit.",
+  "symptoms": [
+    "The same specialists become a queue while other work is allocated by case count alone.",
+    "Leave, absence, meetings, and supervision are omitted from the capacity picture.",
+    "A proposed rota improves one period but leaves unfinished work or handovers for the next shift."
+  ],
+  "initialWork": [
+    "Agree one service boundary and the periods, tasks, or skills where cover is in question.",
+    "Compare a bounded demand and completion sample with available capacity, required capability, and ordinary non-case duties.",
+    "Model a small set of allocation or cover options and agree a practical trial with staff and the accountable manager."
+  ],
+  "outputs": [
+    "A capacity account distinguishing nominal staffing from usable time and capability.",
+    "A comparison of cover and allocation options with pressure points and assumptions.",
+    "A trial plan covering service access, unfinished work, staff experience, and review decisions."
+  ],
+  "decision": "The manager can choose a defensible working arrangement or identify the specific additional capacity required. The account should show what can be changed through allocation and what cannot be solved without different skills, service rules, or resources. It should not translate an average utilisation figure into a staffing decision without examining variation and consequences.",
+  "clientContribution": [
+    "Managers and practitioners able to explain specialist tasks, cover, and hidden duties.",
+    "Current working patterns and a proportionate sample of demand, completions, and availability.",
+    "Workforce and representative input where a proposed change affects working arrangements."
+  ],
+  "engagement": "Implementation can test the selected arrangement and adjust allocation, escalation, or capability development. Any contractual or employment changes remain subject to the organisation's established processes and specialist advice. The engagement should resolve the service design question before assuming the answer is a new rota or a reduced establishment.",
+  "followOn": "Review the trial across ordinary variation, including absence and demand peaks. Compare actual unfinished work and service outcomes with the capacity assumptions, and amend the arrangement before extending it to teams with different demand or skill patterns.",
+  "proof": {
+    "text": "We connect demand with the work, capability, and time needed to respond. Examining variation and dependencies alongside available capacity helps managers choose changes they can operate, rather than plan around an average that conceals the difficult days.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/transformation-under-pressure/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can a simple staffing ratio settle this?",
+      "answer": "A ratio can flag a question, but it does not show variation, complexity, availability, or specialist dependencies. Use it as context rather than the sole basis for a decision."
+    },
+    {
+      "question": "Does the review provide employment advice?",
+      "answer": "No. It develops the service and capacity account. Your workforce and legal specialists handle contractual, consultation, and employment requirements."
+    },
+    {
+      "question": "What if the data only shows total activity?",
+      "answer": "Start with staff accounts and a bounded sample that distinguishes the work affecting the decision. Avoid building a full recording system before testing what information is useful."
+    }
+  ],
+  "relatedSlugs": [
+    "service-queue-and-backlog-review",
+    "resource-optimisation",
+    "change-impact-and-workforce-transition"
+  ]
+}

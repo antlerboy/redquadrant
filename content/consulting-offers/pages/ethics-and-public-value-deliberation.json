@@ -1,0 +1,61 @@
+{
+  "id": "g26",
+  "family": "governance",
+  "slug": "ethics-and-public-value-deliberation",
+  "canonicalPath": "/offers/ethics-and-public-value-deliberation/",
+  "h1": "Work through an ethical trade-off in public-service decisions",
+  "title": "Ethics and public value deliberation | RedQuadrant",
+  "description": "Make competing values, affected interests, evidence, and trade-offs explicit around a public-service choice, then record the judgement and its limits.",
+  "audience": "Public-service boards, policy sponsors, and partnership leaders facing a contested trade-off",
+  "intent": "Buy a facilitated deliberation on one choice where competing values cannot be resolved by performance or cost figures alone.",
+  "trigger": "A proposal appears efficient or compliant, but leaders and affected groups disagree about fairness, acceptable harm, or the public purpose it serves.",
+  "answer": "Ethics and public value deliberation helps a decision-making group examine a choice where legitimate interests and values conflict. We clarify who is affected, what the alternatives require, which evidence is available, and what judgement remains after the facts are considered. The first commission produces a transparent account of the trade-off and the decision or further inquiry required. It doesn't certify a choice as ethical, determine legal rights, or replace the duties and professional judgement of the authorised decision-makers.",
+  "symptoms": [
+    "A technical score is used to conceal a choice about who benefits or bears a burden.",
+    "Different groups invoke fairness while meaning different things by it.",
+    "A decision paper gives no account of consequences for people outside the sponsor's immediate remit."
+  ],
+  "initialWork": [
+    "Agree one live choice, the decision authority, affected interests, and the practical alternatives still open.",
+    "Prepare an account of evidence, values, consequences, and missing perspectives with relevant contributors.",
+    "Facilitate deliberation and record the judgement, dissent, conditions, and review questions without claiming moral certainty."
+  ],
+  "outputs": [
+    "A trade-off brief distinguishing evidence, values, interests, constraints, and uncertainties.",
+    "A deliberation record showing the alternatives considered and reasons for the judgement or unresolved choice.",
+    "Proposed decision conditions, further inquiry, or review measures addressing material consequences."
+  ],
+  "decision": "The authorised group can decide which trade-off it is willing to make, which interests require further consideration, and what conditions or safeguards should accompany action. It can explain its reasons more clearly without pretending that every participant will agree. Where law or professional duties settle part of the question, the group needs verified advice rather than treating those requirements as optional preferences.",
+  "clientContribution": [
+    "A sponsor willing to expose the actual trade-off and involve relevant perspectives.",
+    "Available evidence on consequences, constraints, and the choices that remain open.",
+    "Access to appropriate legal, equality, clinical, financial, or professional advice where required."
+  ],
+  "engagement": "A fuller engagement can support deliberation across connected choices and help the organisation improve how it records public value, distributional effects, and uncertainty. It may include supported participation by affected people. Scope must avoid treating one facilitated session as a mandate from the public or a substitute for formal democratic, consultation, or professional processes.",
+  "followOn": "Follow-on support can examine whether predicted consequences appeared, whether safeguards were honoured, and whether the original judgement needs revisiting. It can also help improve decision papers so future value choices are visible before commitment rather than discovered through criticism afterwards.",
+  "proof": {
+    "text": "We facilitate choices where people value different things and no single measure settles the matter. Bringing those differences into the open helps decision-makers explain the trade-off, consider who bears its consequences, and record how the choice will be reviewed.",
+    "sourceUrls": [
+      "https://redquadrant.com/offers/governance-and-judgement/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Will you tell us the right answer?",
+      "answer": "We can help make the reasoning, consequences, and disagreements clearer. The authorised group owns the judgement, informed by appropriate evidence and professional advice; facilitation doesn't confer moral authority over it."
+    },
+    {
+      "question": "Can this include people affected by the choice?",
+      "answer": "Yes, where involvement is properly supported and can influence the decision. Their contribution needs an honest role and feedback; it shouldn't be used to imply universal consent."
+    },
+    {
+      "question": "Does this replace an equality assessment?",
+      "answer": "No. It may reveal questions that such work needs to examine, but formal duties and specialist assessments must be identified and completed through the client's authorised arrangements."
+    }
+  ],
+  "relatedSlugs": [
+    "stakeholder-legitimacy-review",
+    "contested-evidence-decision",
+    "board-decision-review"
+  ]
+}

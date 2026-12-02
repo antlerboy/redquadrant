@@ -1,0 +1,62 @@
+{
+  "id": "c07",
+  "family": "commissioning",
+  "slug": "day-opportunities-commissioning-review",
+  "canonicalPath": "/offers/day-opportunities-commissioning-review/",
+  "h1": "Review day opportunities with the people who use them",
+  "title": "Day opportunities commissioning review | RedQuadrant",
+  "description": "Bring lived experience into a day opportunities commissioning decision. Compare current provision, access, and options before changing the service model.",
+  "audience": "Adult social care commissioners, day-service leads, and community partners",
+  "intent": "Choose a future day opportunities model through a co-produced review",
+  "trigger": "Existing provision needs to change, but the commissioning choice hasn't been worked through with people affected.",
+  "answer": "Commission a review of one day opportunities service or local offer with the people who use it and those who support them. Establish what matters in people's daily lives, how current provision helps or constrains it, and which choices the commissioner can genuinely make. The first phase produces a shared account of the decision and a workable participation plan. It avoids reducing the question to a building, an attendance count, or a preselected service model.",
+  "symptoms": [
+    "Discussion centres on sites and sessions rather than people's lives.",
+    "People hear that options are open after a preferred solution has already emerged.",
+    "Transport, support, and community access are considered in separate reviews."
+  ],
+  "initialWork": [
+    "Define one commissioning decision and disclose which constraints and options are fixed or open.",
+    "Review current provision and agree accessible participation with a representative initial group.",
+    "Compare the first accounts of experience with service, access, and resource evidence."
+  ],
+  "outputs": [
+    "Day opportunities decision and participation brief",
+    "Current experience and provision map",
+    "Options for a co-produced design phase"
+  ],
+  "decision": "The sponsor can agree the questions, participants, and resources for a fuller review, or act on a limited issue that is already clear. The decision records whose views are still missing and how they will be sought. It prevents a service redesign being presented as co-produced before people have had meaningful influence over its choices.",
+  "clientContribution": [
+    "An accountable commissioner and clear decision boundaries",
+    "Access to people, supporters, staff, and community organisations",
+    "Participation support, current service information, and resource evidence"
+  ],
+  "engagement": "The fuller engagement can support a co-producer group, develop alternatives, and test how proposed arrangements would work in daily life. It should connect community opportunities with practical support and access. A final model decision needs an explicit record of differences, resource consequences, implementation responsibilities, and the client's subsequent decision process.",
+  "followOn": "After a change, return to the people involved and those whose views were harder to hear. Examine whether opportunities have actually widened, what support is needed, and whether the participation arrangements should continue into service oversight.",
+  "proof": {
+    "text": "In Birmingham, we supported people with lived experience and carers to co-lead a review of day opportunities. The published practitioner and client account follows their involvement into commissioning plans and further co-production work. It records their experience rather than an independent assessment of effects on every service user.",
+    "sourceUrls": [
+      "https://redquadrant.com/practice-evidence/",
+      "https://redquadrant.com/offers/commissioning-and-public-value/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "Can the review begin after a preferred option has been announced?",
+      "answer": "It can examine what is still open, but the participation offer must be candid about that boundary. If the central decision is fixed, ask people to influence its practical consequences rather than imply that the whole model remains undecided."
+    },
+    {
+      "question": "Does everyone need to attend a workshop?",
+      "answer": "No. Some people will contribute better through conversations, supported visits, creative methods, or observation of ordinary activity. Agree methods with participants and make space for disagreement, including from people who don't want to join a standing group."
+    },
+    {
+      "question": "What does the Birmingham example establish?",
+      "answer": "It establishes a published account of the review approach and reported continuing participation. It doesn't guarantee the same result locally or prove a particular financial return. The new commission requires its own evidence and review arrangements."
+    }
+  ],
+  "relatedSlugs": [
+    "commissioning-specification-co-design",
+    "community-and-vcse-commissioning",
+    "evaluation-design-and-baseline"
+  ]
+}

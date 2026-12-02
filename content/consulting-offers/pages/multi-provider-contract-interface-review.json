@@ -1,0 +1,62 @@
+{
+  "id": "c13",
+  "family": "commissioning",
+  "slug": "multi-provider-contract-interface-review",
+  "canonicalPath": "/offers/multi-provider-contract-interface-review/",
+  "h1": "Resolve the gap between two commissioned services",
+  "title": "Multi-provider contract interface review | RedQuadrant",
+  "description": "Trace work between two commissioned services. Identify gaps, overlapping requirements, and handover decisions before changing specifications or provider arrangements.",
+  "audience": "Commissioners, contract managers, and leads of connected provider services",
+  "intent": "Decide which commissioning change will resolve a gap or overlap between two separately purchased services",
+  "trigger": "Each provider meets its own description of the service, while people still fall into the space between them.",
+  "answer": "Examine the interface between two commissioned services through a specific handover or shared group of people. The first review compares what each agreement expects with the work required to complete the whole task. It traces a selected sample with providers, commissioners, and people affected, identifying where responsibilities overlap or end without a workable next step. The output is a commissioning decision about the interface, rather than a general relationship reset or an assumption that either provider has failed its contract.",
+  "symptoms": [
+    "Both providers refer the same unresolved task back to the commissioner.",
+    "Each contract reports acceptable activity while handovers repeatedly fail.",
+    "Staff create informal cover for work that neither agreement clearly includes."
+  ],
+  "initialWork": [
+    "Agree one handover and the two commissioned arrangements that materially shape it.",
+    "Trace a bounded sample against both service descriptions, actual work, and user experience.",
+    "Test responsibility and coordination options with authorised commissioner and provider representatives."
+  ],
+  "outputs": [
+    "Two-service contract-and-work interface map",
+    "Gap, overlap, and dependency evidence note",
+    "Commissioning interface decision and test brief"
+  ],
+  "decision": "The commissioner can decide whether to clarify a handover, change coordination, develop revised requirements, or investigate another dependency. The record identifies what each organisation can agree now and what requires a separate commercial decision. It distinguishes evidence of an interface problem from a finding that a party has breached its agreement.",
+  "clientContribution": [
+    "Both service descriptions and relevant operational evidence",
+    "Authorised participation from the commissioner and connected providers",
+    "Appropriate accounts from staff and people who experience the handover"
+  ],
+  "engagement": "A further phase can test the agreed interface in practice and develop revised responsibilities, information, or commissioning requirements. It should observe the complete task across both services rather than improve one contract measure in isolation. Legal interpretation, formal contract variation, and procurement work require separately agreed specialist input and client authority. Use this review when the commissioning gap between two agreements is the decision; a routine operational handover is a different brief.",
+  "followOn": "Review a fresh sample of handovers after the test, including exceptions and tasks returned to the commissioner. Check whether the gap was resolved or merely transferred, and use that evidence before extending the arrangement.",
+  "proof": {
+    "text": "Our relational commissioning work starts with cases where contractual arrangements make useful work difficult. We bring the people holding different responsibilities together, identify the gap between the two services, and develop changes to measures, decision rights, and review routines.",
+    "sourceUrls": [
+      "https://redquadrant.com/relational-commissioning/",
+      "https://redquadrant.com/service-change/joined-up-service-redesign/"
+    ]
+  },
+  "faqs": [
+    {
+      "question": "How is this different from a relationship reset?",
+      "answer": "The initial purchase examines a defined interface between two separately commissioned services. Relationships may be constructive while the service descriptions still leave a gap. A reset of one commissioner-provider relationship is already covered by RedQuadrant's existing relational commissioning offer."
+    },
+    {
+      "question": "Does the review decide which provider is responsible?",
+      "answer": "It maps the agreements and actual work, then identifies the decision needed. A contested contractual interpretation requires the appropriate specialist advice. The practical inquiry can still show what must happen for the person using the services, without claiming legal authority."
+    },
+    {
+      "question": "Can we start with a single recurring handover?",
+      "answer": "Yes. Choose one that creates a real commissioning choice and a usable sample. Record where findings apply and which other interfaces remain outside scope. A bounded test can establish requirements before a wider redesign or change to purchasing arrangements."
+    }
+  ],
+  "relatedSlugs": [
+    "outcome-focused-service-specification",
+    "joint-discharge-commissioning",
+    "commissioning-operating-model"
+  ]
+}
