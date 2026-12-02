@@ -30,7 +30,16 @@ let server;
   }
   const browser = await chromium.launch({ headless: true });
   const checks = [];
+  let publishedCommit = null;
   try {
+    if (process.env.REDQUADRANT_BASE_URL) {
+      const identity = await fetch(new URL('website-publication.json', base));
+      assert.equal(identity.status, 200);
+      const publication = await identity.json();
+      assert(process.env.EXPECTED_RELEASE_SHA, 'Supply the exact expected published commit');
+      assert.equal(publication.commit, process.env.EXPECTED_RELEASE_SHA);
+      publishedCommit = publication.commit;
+    }
     for (const width of [1365, 390]) {
       for (const reducedMotion of ['no-preference', 'reduce']) {
         const page = await browser.newPage({ viewport: { width, height: 900 }, reducedMotion });
@@ -84,9 +93,15 @@ let server;
         await page.close();
       }
     }
-    console.log(JSON.stringify({ status: 'passed', base, checks }));
+    const report = { status: 'passed', base, publishedCommit, checks };
+    if (process.env.PUBLIC_HOMEPAGE_REPORT) fs.writeFileSync(process.env.PUBLIC_HOMEPAGE_REPORT, JSON.stringify(report, null, 2) + '\n');
+    console.log(JSON.stringify(report));
   } finally {
     await browser.close();
     if (server) await new Promise(resolve => server.close(resolve));
   }
-})().catch(error => { console.error(error); process.exitCode = 1; });
+})().catch(error => {
+  if (process.env.PUBLIC_HOMEPAGE_REPORT) fs.writeFileSync(process.env.PUBLIC_HOMEPAGE_REPORT, JSON.stringify({status:'failed',base,error:String(error)}, null, 2) + '\n');
+  console.error(error);
+  process.exitCode = 1;
+});

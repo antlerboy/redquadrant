@@ -104,3 +104,21 @@ jobs:
           name: published-service-readback
           path: /tmp/rq-live-readback/results.json
           if-no-files-found: error
+      - name: Install the public browser acceptance runner
+        run: |
+          npm install --prefix /tmp/rq-public-browser --no-save playwright@1.64.1
+          /tmp/rq-public-browser/node_modules/.bin/playwright install chromium
+      - name: Verify the published background and homepage links in a browser
+        env:
+          NODE_PATH: /tmp/rq-public-browser/node_modules
+          REDQUADRANT_BASE_URL: https://redquadrant.com/
+          EXPECTED_RELEASE_SHA: ${{ github.sha }}
+          PUBLIC_HOMEPAGE_REPORT: /tmp/rq-public-homepage.json
+        run: node tests/home-background.browser.cjs
+      - name: Save public homepage browser acceptance
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: public-homepage-browser-acceptance
+          path: /tmp/rq-public-homepage.json
+          if-no-files-found: error
