@@ -59,7 +59,8 @@ test("homepage has a decorative background without playback controls", async () 
   assert.doesNotMatch(html, /home-motion-toggle/i);
   const video = html.match(/<video\b[^>]*\bid=["']home-landscape["'][^>]*>/i)?.[0];
   assert.ok(video, "The licensed landscape video remains available");
-  assert.doesNotMatch(video, /\b(?:controls|loop)(?:\s|=|>)/i);
+  assert.doesNotMatch(video, /\bcontrols(?:\s|=|>)/i);
+  assert.match(video, /\bloop(?:\s|=|>)/i);
   assert.match(video, /\bposter=/i);
   assert.match(video, /\baria-hidden=["']true["']/i);
 });

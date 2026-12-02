@@ -28,7 +28,7 @@ A code-controlled RedQuadrant website, published through GitHub Pages at `redqua
 
 ## Update discipline
 
-The homepage must never display background play, pause, or animation-control buttons, including native video controls. Keep the licensed decorative video as a brief, non-looping introduction lasting less than five seconds, then show the existing still image. Honour reduced-motion preferences with the still image from the outset. Do not reintroduce playback controls in later accessibility or design changes.
+The homepage must never display background play, pause, or animation-control buttons, including native video controls. The licensed landscape loops continuously unless the visitor selects the background to stop it. The background is also a keyboard-accessible switch (Space or Enter), with a visible focus outline and a screen-reader description. Honour reduced-motion preferences with the still image from the outset. Do not reintroduce the former 4.5-second automatic stop or playback buttons in later accessibility or design changes. Verify that the animation still advances after six seconds on desktop and mobile.
 
 Every website iteration must include a quick stale-content review rather than simply adding the new change. Check at least:
 

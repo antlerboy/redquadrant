@@ -44,7 +44,6 @@ export default function Home() {
             <li><Link href="/commissioning/">Commissioning public services</Link></li>
             <li><Link href="/training-and-development">Training and development</Link></li>
             <li><Link href="/equality-diversity-inclusion/">Equality, diversity, and inclusion</Link></li>
-            <li><Link href="/carbonreductionplan/">RedQuadrant’s carbon reduction plan</Link></li>
           </ul>
         </section>
         <div className="home-record"><p className="home-return"><ReturnRateStat /> of our clients have commissioned us again.</p>
