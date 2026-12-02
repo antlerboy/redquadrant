@@ -30,6 +30,7 @@ let server;
   }
   const browser = await chromium.launch({ headless: true });
   const checks = [];
+  const mediaObservations = [];
   let publishedCommit = null;
   try {
     if (process.env.REDQUADRANT_BASE_URL) {
@@ -63,10 +64,13 @@ let server;
           const seconds = await landscape.evaluate(video => video.currentTime);
           await page.waitForTimeout(300);
           assert.notEqual(await landscape.evaluate(video => video.currentTime), seconds, 'Playback time must advance');
+          const media = await landscape.evaluate(video => ({currentTime:video.currentTime,readyState:video.readyState,videoWidth:video.videoWidth,videoHeight:video.videoHeight,paused:video.paused,loop:video.loop,controls:video.controls,error:video.error?.code ?? null,currentSrc:video.currentSrc}));
+          assert(media.readyState >= 2 && media.videoWidth > 0 && media.videoHeight > 0 && media.error === null, 'The public video must decode real frames without a media error');
+          mediaObservations.push({width,reducedMotion,...media});
           assert.equal(await landscape.evaluate(video => getComputedStyle(video).opacity), '1');
           const surface = page.getByRole('switch', { name: 'Moving landscape background' });
           await surface.click({ position: { x: 5, y: 5 } });
-          await page.waitForFunction(() => document.querySelector('#home-landscape').paused);
+          await page.waitForFunction(() => document.querySelector('#home-landscape').paused && document.querySelector('.home-motion-surface').getAttribute('aria-checked') === 'false');
           assert.equal(await surface.getAttribute('aria-checked'), 'false');
           await surface.focus();
           await page.keyboard.press('Space');
@@ -93,7 +97,34 @@ let server;
         await page.close();
       }
     }
-    const report = { status: 'passed', base, publishedCommit, checks };
+    const denied = await browser.newPage({viewport:{width:1365,height:900},reducedMotion:'no-preference'});
+    await denied.addInitScript(() => {
+      Math.random = () => 0.5;
+      const play = HTMLMediaElement.prototype.play;
+      let first = true;
+      HTMLMediaElement.prototype.play = function () {
+        if (first) {
+          first = false;
+          return Promise.reject(new DOMException('Autoplay denied for this test', 'NotAllowedError'));
+        }
+        return play.call(this);
+      };
+    });
+    await denied.goto(base, {waitUntil:'domcontentloaded'});
+    await denied.waitForFunction(expected => document.querySelector('.practice-rule p')?.textContent === expected, rules[128]);
+    const deniedVideo = denied.locator('#home-landscape');
+    const retrySurface = denied.getByRole('switch', {name:'Moving landscape background'});
+    assert.equal(await deniedVideo.evaluate(video => video.paused), true);
+    assert.equal(await retrySurface.getAttribute('aria-checked'), 'false', 'The switch must not claim playback after autoplay was refused');
+    await retrySurface.click({position:{x:5,y:5}});
+    await denied.waitForFunction(() => {
+      const video = document.querySelector('#home-landscape');
+      return !video.paused && video.readyState >= 2 && video.videoWidth > 0 && video.currentTime > 0 && document.querySelector('.home-motion-surface').getAttribute('aria-checked') === 'true';
+    });
+    assert.equal(await retrySurface.getAttribute('aria-checked'), 'true');
+    checks.push('Autoplay denied: truthful switch state; first background gesture retries and decodes video');
+    await denied.close();
+    const report = { status: 'passed', base, publishedCommit, checks, mediaObservations };
     if (process.env.PUBLIC_HOMEPAGE_REPORT) fs.writeFileSync(process.env.PUBLIC_HOMEPAGE_REPORT, JSON.stringify(report, null, 2) + '\n');
     console.log(JSON.stringify(report));
   } finally {

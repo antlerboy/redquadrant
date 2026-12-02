@@ -30,15 +30,30 @@ export function HeroMotion() {
     return () => element.pause();
   }, [paused, reduced]);
 
+  const toggleMotion = () => {
+    const element = video.current;
+    if (!element || reduced) return;
+    if (element.paused) {
+      setPaused(false);
+      // Keep this call inside the visitor's gesture: it can also recover from
+      // a browser refusing the initial autoplay request.
+      element.muted = true;
+      void element.play().catch(() => setPlaying(false));
+    } else {
+      setPaused(true);
+      element.pause();
+    }
+  };
+
   return (
     <div className="home-motion-surface" role="switch" tabIndex={reduced ? -1 : 0}
-      aria-label="Moving landscape background" aria-checked={!paused && !reduced}
+      aria-label="Moving landscape background" aria-checked={playing && !reduced}
       aria-describedby="home-motion-help" aria-disabled={reduced}
-      onClick={() => { if (!reduced) setPaused(value => !value); }}
+      onClick={toggleMotion}
       onKeyDown={event => {
         if (!reduced && (event.key === " " || event.key === "Enter")) {
           event.preventDefault();
-          setPaused(value => !value);
+          toggleMotion();
         }
       }}>
       <span id="home-motion-help" className="visually-hidden">Select the background, or press Space or Enter here, to stop or resume its movement.</span>
