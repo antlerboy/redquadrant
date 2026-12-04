@@ -30,6 +30,7 @@ export default function Prevention() {
       </section>
       <section><h2>Use the open guide or discuss a commission</h2>
         <p>The Public Service Transformation Academy publishes a <a href="https://www.publicservicetransformation.org/prevention/">free prevention practice library and field workbook</a>. It includes evidence by service, questions for finance colleagues, and accounts of what other places have tried.</p>
+        <p>The Treasury plans to protect some departmental spending on prevention at the 2027 Spending Review. What would that change for a council or a family? Our partners at the Public Service Transformation Academy examine local spending decisions, unpaid care, and what happens when one public body pays and another benefits. <a href="https://www.publicservicetransformation.org/prevention/preventative-del/">Read the briefing on preventative DEL and local decisions</a>.</p>
         <p><a href="mailto:benjamin.taylor@redquadrant.com">Discuss a prevention question with Benjamin Taylor</a>. Tell us what is happening, what decision you face, and when you need to take it. A short description without personal case details is enough.</p>
         <p><Link href="/practice-evidence/">More published RedQuadrant work</Link> · <Link href="/frameworks/">Procurement routes</Link></p>
       </section>
