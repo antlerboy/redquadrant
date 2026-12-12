@@ -39,6 +39,7 @@ export default function Home() {
             <p><Link href="/services">Our services and previous commissions</Link></p>
           </div>
           <ul>
+            <li><Link href="/service-change/">Planning a change to a service</Link></li>
             <li><Link href="/lgrhub">Local government reorganisation</Link></li>
             <li><Link href="/resource-optimisation/">Workload, cost, and capacity</Link></li>
             <li><Link href="/commissioning/">Commissioning public services</Link></li>
