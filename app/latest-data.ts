@@ -1,20 +1,20 @@
 export const latestItems = [
   {
-    "source": "Benjamin Taylor · The MJ · 8 September 2026",
-    "title": "One-way only won't work",
-    "summary": "Civil service secondments should become a reciprocal public service talent exchange, taking council expertise into Whitehall as well as national policy experience into places.",
-    "href": "https://antlerboy.com/library/one-way-only-wont-work/"
+    "source": "RedQuadrant · December 2026",
+    "title": "Can collecting arrears put a tenancy at risk?",
+    "summary": "A tenant pays off part of an old debt and falls behind on this week’s rent. Who can change the repayment before the council serves notice?",
+    "href": "/prevention/"
   },
   {
-    "source": "RedQuadrant and the Public Service Transformation Academy",
-    "title": "Four ways into practical service change",
-    "summary": "Service pressure, joined-up redesign, AI-enabled change, and team capability: choose a scoped first step around the work you need to change.",
-    "href": "/service-change/"
+    "source": "Benjamin P Taylor · Chosen Path · 10 December 2026",
+    "title": "The Government Digital Service and the home-care rota",
+    "summary": "One woman cancels her visit because she’s going out for lunch. Another can’t face explaining how she likes to shower to yet another stranger. Both cancellations look identical in the weekly return.",
+    "href": "https://chosen-path.org/2026/12/10/the-government-digital-service-and-the-home-care-rota/"
   },
   {
-    "source": "Free guide · Benjamin P Taylor · November 2026",
-    "title": "Making things change: a guide for young people",
-    "summary": "Two illustrated working drafts on systems change, power, and practical action. A resource for young people and for practitioners supporting participation and learning.",
+    "source": "Illustrated guides · 10 December 2026",
+    "title": "Making things change",
+    "summary": "Young people trying to change something can now compare the two editions on a pair of illustrated maps. One follows systems practice, the other systems change.",
     "href": "https://antlerboy.com/library/making-things-change/"
   }
 ] as const;
