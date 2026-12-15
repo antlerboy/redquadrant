@@ -1,3 +1,4 @@
+import { PracticeCases } from "../practice-evidence/PracticeCases";
 import Link from "next/link";
 
 export const metadata = {
@@ -12,6 +13,7 @@ export default function Page() {
       <h1>Service review</h1>
       <p className="offer-lead">A service review follows what happens when someone asks for help, and what it costs to respond.</p>
       <p>Staff can show us where cases wait, which questions residents have to answer twice, and what happens to a referral. We compare those accounts with service records and follow up the discrepancies before proposing changes.</p>
+      <PracticeCases path="/service-review/" />
       <ul>
         <li><Link href="/customer-led-transformation">How we follow a case through a service</Link></li>
         <li><Link href="/resource-optimisation/">How we examine staff time</Link></li>

@@ -1,3 +1,4 @@
+import { PracticeCases } from "../practice-evidence/PracticeCases";
 import Link from "next/link";
 import { ResourceLenses, ResourceSevenWays, ResourceWorkPackage } from "./ResourceDiagrams";
 import "./diagrams.css";
@@ -96,6 +97,7 @@ export default function ResourceOptimisation() {
         <figure className="rq-resource-image"><img src="/assets/resource-optimisation/team-working.webp" alt="Colleagues working together around a table" width="1800" height="1161" loading="lazy" /></figure>
         <h3 id="routes-title">From one team to several services</h3><p>One team can start with a decision about its workload. A directorate can compare the effects on neighbouring teams. From 2010 to 2015, the London Borough of Hillingdon used Resource Optimisation as part of a wider RedQuadrant programme across more than 40 services.</p>
       </section>
+      <PracticeCases path="/resource-optimisation/" />
       <section id="range"><h2 id="range-title">Related work</h2><ul>
         <li><Link href="/customer-led-transformation/">Following a service from the resident’s point of view</Link></li>
         <li><Link href="/transformation-and-change/">Reviewing service flow and capacity</Link></li>

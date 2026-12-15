@@ -1,3 +1,4 @@
+import { PracticeCases } from "../practice-evidence/PracticeCases";
 import Link from "next/link";
 
 export const metadata = {
@@ -11,7 +12,8 @@ export default function Page() {
     <article className="site-frame offer-page">
       <h1>Adult social care</h1>
       <p className="offer-lead">We work with councils on the support adults receive at home and in residential care, how it is arranged, and what it costs.</p>
-      <p>In Sefton, Halton, and Cheshire East, we examined the cost of care.</p>
+      <p>We examined the cost of care in <Link href="/practice-evidence/sefton-cost-of-care/">Sefton</Link>, Halton, and <Link href="/practice-evidence/cheshire-east-care-fees/">Cheshire East</Link>.</p>
+      <PracticeCases path="/adult-social-care/" />
       <ul>
         <li><Link href="/services#adult-social-care">Adult social care projects</Link></li>
       </ul>

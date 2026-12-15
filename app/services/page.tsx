@@ -1,4 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
+import { CaseLinks } from "../practice-evidence/PracticeCases";
 import { BuyerOffers } from "../_components/BuyerOffers";
 import type { Metadata } from "next";
 import type { ReactNode } from "react";
@@ -35,6 +36,7 @@ function ServicePanel({ id, title, image, reverse = false, children, contact }: 
       <div className="service-panel-copy">
         <h2>{title}</h2>
         {children}
+        <CaseLinks path={`/services/#${id}`} />
         {contact}
       </div>
     </section>
@@ -47,7 +49,7 @@ export default function ServicesPage() {
       <h1>Public service consultancy</h1>
       <p className="offer-lead">RedQuadrant works with councils, the NHS, civil servants, and voluntary organisations. Some commissions start with a decision about a service. Others need a team to carry out a change or someone independent to review a proposal.</p>
       <BuyerOffers />
-      <p><Link href='/services/find-what-you-need/'>Find the support you need</Link></p>
+      <p><Link href='/services/find-what-you-need/'>Find the support you need</Link> · <Link href="/practice-evidence/">Browse case studies and reports</Link></p>
       <section className="offer-page" aria-labelledby="resource-optimisation-title">
         <h2 id="resource-optimisation-title"><Link href="/resource-optimisation/">Resource Optimisation</Link></h2>
         <p>Work with the people who do the work to account for staff time, understand dependencies, and decide which activities to keep, change, or stop.</p>
@@ -136,7 +138,7 @@ export default function ServicesPage() {
         <ul><li>Reviewing the entirety of housing management and operations, bringing together demand management and capacity planning to restructure a department around improvements identified by customers and employees, and identifying over 20 per cent realisable savings.</li><li>Tenant and resident panel work, identifying how customers can help services drive improvement.</li><li>Procurement, design and delivery of cross-organisation core business systems, including CRM, content and document management.</li></ul>
       </ServicePanel>
 
-      <section className="service-panel service-panel-text" id="childrens-services"><div className="service-panel-copy"><h2>Children’s services</h2><p>We help councils and partners improve support for children, young people, and families. Our work brings together children’s social care, education, SEND, health, and the voluntary sector, with children’s lived experience at the centre.</p><ul><li>Children’s services commissioning reviews and improvement plans</li><li>Sufficiency strategies, placement markets, and support for children in care and care leavers</li><li>SEND commissioning, short breaks, early help, and prevention</li><li>Co-production with children, young people, parents, and carers</li><li>Joint commissioning, partnership development, and practical learning for commissioning teams</li></ul><p>Fiona Fleming brings over twenty years of commissioning experience, including senior leadership in children’s services and work with councils on commissioning, sufficiency, and market development.</p><Contact name="Fiona Fleming" email="fiona.fleming@redquadrant.com" /></div></section>
+      <section className="service-panel service-panel-text" id="childrens-services"><div className="service-panel-copy"><h2>Children’s services</h2><p>We help councils and partners improve support for children, young people, and families. Our work brings together children’s social care, education, SEND, health, and the voluntary sector, with children’s lived experience at the centre.</p><ul><li>Children’s services commissioning reviews and improvement plans</li><li>Sufficiency strategies, placement markets, and support for children in care and care leavers</li><li>SEND commissioning, short breaks, early help, and prevention</li><li>Co-production with children, young people, parents, and carers</li><li>Joint commissioning, partnership development, and practical learning for commissioning teams</li></ul><p>Fiona Fleming brings over twenty years of commissioning experience, including senior leadership in children’s services and work with councils on commissioning, sufficiency, and market development.</p><CaseLinks path="/services/#childrens-services" /><Contact name="Fiona Fleming" email="fiona.fleming@redquadrant.com" /></div></section>
 
       <ServicePanel id="adult-social-care" title="Adult social care" image={serviceImages.care} contact={<Contact name="Frank Curran" email="frank.curran@redquadrant.com" />}>
         <p>We work with councils on how people get support, what providers are paid, and what social workers have the time and authority to do. Our assignments range from redesigning day opportunities to costing care and comparing ways of providing it.</p>
@@ -173,12 +175,12 @@ export default function ServicesPage() {
         <p>A council changing how residents contact it needs to know who will still need help in person. We follow what happens to a request across the counter, the telephone, and the website before advising on which arrangements to change.</p>
         <ul><li>Can your organisation clearly state its purpose and map this onto how it engages service users?</li><li>Have you explored customer insight to simplify what you offer and focus on what matters?</li><li>Are customer experience and perceptions built into performance assessment and service management?</li><li>Can customer data, demographic profiling, personas and open-source data help?</li><li>Can deeper insight help you navigate automation and self-service?</li></ul>
 
-        <p>Examples include expert advice to the digital transformation of HM Courts and Tribunals Service over about 18 months; channel, technology and business-case reviews for social landlords; and helping Westminster close its one-stop shops while improving online and assisted self-service and saving over £1.2m a year.</p>
+        <p>Examples include expert advice to the digital transformation of HM Courts and Tribunals Service over about 18 months; channel, technology and business-case reviews for social landlords; and helping Westminster close its one-stop shops while improving online and assisted self-service. Our account of the Westminster work reports annual savings of over £1.2 million.</p>
       </ServicePanel>
 
       <ServicePanel id="learning-organisational-development" title="Learning and organisational development" image={serviceImages.learning} contact={<Contact name="Benjamin Taylor" phone="07931 317230" email="benjamin.taylor@redquadrant.com" />}>
         <p>We teach and coach people who are changing how their own organisations work. In Devon, that included individual and team coaching for the council’s Doing What Matters programme.</p>
-        <ul><li>Strategic consultancy, training, development, and individual and team coaching for Devon County Council’s ‘Doing What Matters’ programme</li><li>An ongoing partnership with Bristol City Council for leadership development, training and coaching through the Applied Programme, Bristol Leads and development for senior directors. The first four cohorts identified savings of over £11 million.</li><li>A blended transformational-change programme for the States of Guernsey, with online modules, face-to-face workshops and coaching</li><li>Leadership development and coaching for directors and heads of service at Leicester City Council</li><li>A cultural diagnostic and strategic cultural-change assignment with the Office for National Statistics Crime Statistics team</li><li>Ongoing coaching and support to senior leaders across a number of councils</li></ul>
+        <ul><li>Strategic consultancy, training, development, and individual and team coaching for Devon County Council’s ‘Doing What Matters’ programme</li><li>An ongoing partnership with Bristol City Council for leadership development, training and coaching through the Applied Programme, Bristol Leads and development for senior directors. The first four cohorts identified potential savings of over £11 million.</li><li>A blended transformational-change programme for the States of Guernsey, with online modules, face-to-face workshops and coaching</li><li>Leadership development and coaching for directors and heads of service at Leicester City Council</li><li>A cultural diagnostic and strategic cultural-change assignment with the Office for National Statistics Crime Statistics team</li><li>Ongoing coaching and support to senior leaders across a number of councils</li></ul>
       </ServicePanel>
 
       <ServicePanel id="human-resources" title="Human resources" image={serviceImages.hr} reverse contact={<Contact name="Benjamin Taylor" phone="07931 317230" email="benjamin.taylor@redquadrant.com" />}>
