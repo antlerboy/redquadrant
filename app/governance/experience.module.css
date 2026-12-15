@@ -1,0 +1,53 @@
+.page {
+  padding-block: 2.25rem 4rem;
+  font-size: 1.075rem;
+  line-height: 1.62;
+  overflow-wrap: anywhere;
+}
+.page h1 {
+  max-width: 30ch;
+  margin: 1.5rem 0 1rem;
+  font-size: clamp(2rem, 4.2vw, 2.8rem);
+}
+.page p { max-width: 72ch; }
+.lead { font-size: clamp(1.15rem, 2vw, 1.34rem); }
+.contents {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding: 1rem 1.25rem;
+  margin-top: 1.6rem;
+  background: var(--off-white);
+  gap: .45rem 1.5rem;
+}
+.contents a { padding-block: .25rem; color: var(--rq-red); font-weight: 700; }
+.group { margin-top: 2.6rem; border-top: 4px solid var(--rq-red); }
+.group h2 { font-size: clamp(1.5rem, 3vw, 1.85rem); margin: 1.15rem 0; }
+.story {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr);
+  column-gap: 2.5rem;
+  border-top: 1px solid var(--light-warm-grey);
+  padding-block: 1.55rem;
+}
+.story h3 { font-size: 1.35rem; line-height: 1.26; margin-bottom: .85rem; }
+.story p:last-child { margin-bottom: 0; }
+.client { font-weight: 700; color: var(--rq-red); margin-bottom: .45rem; }
+.page .sources, .example .sources { margin: .65rem 0 0; padding-left: 1.15rem; }
+.page .sources li, .example .sources li { font-size: 1rem; line-height: 1.45; }
+.example { margin-bottom: 1.45rem; max-width: 74ch; }
+.example h3, .example p { margin-bottom: .4rem; }
+.example + .example { padding-top: 1.25rem; border-top: 1px solid var(--light-warm-grey); }
+.page a, .example a { text-underline-offset: .18em; }
+.page a:hover, .example a:hover { color: var(--rq-red); text-decoration-thickness: 2px; }
+.page a:focus-visible { outline: 3px solid var(--rq-red); outline-offset: 4px; }
+.back { display: inline-block; font-size: 1rem; }
+.story:target { border-color: var(--rq-red); }
+@media (max-width: 720px) {
+  .page { padding-top: 1.5rem; }
+  .contents, .story { grid-template-columns: minmax(0, 1fr); }
+  .contents { gap: .15rem; }
+}
+@media print {
+  .story { break-inside: avoid; }
+  .back, .contents { display: none; }
+}
