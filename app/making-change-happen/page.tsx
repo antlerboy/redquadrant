@@ -1,3 +1,4 @@
+import { PracticeCases } from "../practice-evidence/PracticeCases";
 import Link from "next/link";
 
 export const metadata = {
@@ -12,6 +13,7 @@ export default function Page() {
       <h1>Managing a change programme</h1>
       <p className="offer-lead">RedQuadrant practitioners join public service teams to help carry through a change that has already been agreed.</p>
       <p>A programme may need a delivery lead for a few months, someone to resolve a delay between services, or an independent review of what is slipping. We agree who is responsible for the work and who will take it on when the assignment ends.</p>
+      <PracticeCases path="/making-change-happen/" />
       <ul>
         <li><Link href="/offers/transformation-under-pressure">Programme support and fees</Link></li>
         <li><Link href="/lgrhub">Council reorganisation projects</Link></li>

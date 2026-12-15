@@ -1,4 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
+import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
@@ -53,6 +54,7 @@ export default function LgrHubPage() {
             <h4>The challenge</h4><p>Rochford District Council needed to develop and publish a credible LGR proposal within seven weeks. It was operating within a Greater Essex system of competing proposals, changing guidance from the Ministry of Housing, Communities and Local Government (MHCLG) and significant political complexity across 15 councils, with no existing programme infrastructure, agreed business-case framework or specialist capacity.</p>
             <h4>Our role</h4><p>We worked with Rochford’s leadership to write the business case. We brought the governance, finance, service design, and implementation contributions into a single proposal.</p>
             <h4>What we produced</h4><ul><li>End-to-end business-case development from concept to publication in seven weeks</li><li>Executive summary and full business case</li><li>A compelling, viable vision grounded in local geography and benefits</li><li>Programme delivery architecture and governance framework</li><li>Stakeholder engagement and place-based narrative</li><li>Coordinated finance, governance, service-design and implementation inputs</li><li>A published proposal aligned with MHCLG guidance and Greater Essex context</li></ul>
+            <p><a href="https://www.rochford.gov.uk/media/3653">Best4Essex business case (PDF)</a> · <a href="https://www.rochford.gov.uk/rochford-district-council-backs-the-lgr-best4essex-business-case">Rochford’s decision</a></p>
           </CaseStudy>
 
           <CaseStudy title="Lancashire County Council" subtitle="Comparative options appraisal, financial modelling and decision support" partner="02 Integrated Delivery Partner">
@@ -65,18 +67,21 @@ export default function LgrHubPage() {
             <h4>The challenge</h4><p>Exeter was developing a proposal for a future Devon unitary structure across three- and four-unitary configurations. It needed specialist capacity across adult and children’s social care, SEND, education, transport, highways, waste and economic growth within a fast-moving and politically sensitive environment.</p>
             <h4>Our role</h4><p>We reviewed how services would operate once the new authority took over, checked who would be accountable, and helped officers revise the proposal.</p>
             <h4>What we produced</h4><ul><li>Operating models and transition plans for adults’ and children’s social care</li><li>SEND, education, safeguarding, commissioning and provider-market analysis</li><li>Neighbourhood and prevention model design and safe-and-legal planning</li><li>Transport governance, highways and infrastructure transition analysis</li><li>Waste and recycling delivery-model assessment</li><li>Economic-growth narrative, devolution alignment and delivery challenge</li><li>The proposal’s executive summary, integrating all service areas</li></ul>
+            <p><a href="https://engage.exeter.gov.uk/local-government-reorganisation">Exeter’s engagement findings and final proposal</a></p>
           </CaseStudy>
 
           <CaseStudy title="Cambridge City Council" subtitle="Cambridgeshire & Peterborough future operating model and system convening" partner="03 Targeted Capability Partner">
             <h4>The challenge</h4><p>Cambridge was leading Option B: a two-unitary proposal for Greater Cambridgeshire and North Cambridgeshire and Peterborough. A critical question was whether the proposed authorities could deliver social care and public health safely, legally and sustainably from vesting day (when the new authority assumes its duties), without access to county-level datasets.</p>
             <h4>Our role</h4><p>We worked across participating councils, bringing direct experience in adults’ and children’s services, SEND, public health, finance, policy and economics. We also designed system-convening work around operational implications, dependencies and delivery risks.</p>
             <h4>What we produced</h4><ul><li>The published annex ‘A Future Blueprint for Social Care and Public Health’</li><li>A detailed statutory and operational blueprint across both proposed authorities</li><li>Demand analysis, implementation planning and risk assessment using national benchmarks</li><li>Independent quality assurance and strategic challenge across the wider business case</li><li>A whole-system working session on statutory transfers, workforce, commissioning, disaggregation risk and early collective planning</li></ul>
+            <p><a href="https://www.cambridge.gov.uk/media/ju0jkkhf/lgr-proposal-appendix-10.pdf">Our published report on social care and public health (PDF)</a> · <a href="https://cambridge.gov.uk/option-b-the-best-way-to-reorganise-cambridgeshires-seven-councils">Cambridge’s proposal and appendices</a></p>
           </CaseStudy>
 
           <CaseStudy title="Westmorland and Furness Council" subtitle="Post-vesting transformation: business support baselining and future operating model" partner="03 Targeted Capability Partner · 04 Innovation and Impact Partner">
-            <h4>The challenge</h4><p>Two years after the new unitary council was established, business-support functions were still using different systems, processes and practices inherited from four predecessor organisations. The council needed a clear picture of current activity, improvement potential and where harmonisation could deliver better value.</p>
+            <h4 id="business-support">The challenge</h4><p>Two years after the new unitary council was established, business-support functions were still using different systems, processes and practices inherited from four predecessor organisations. The council needed a clear picture of current activity, improvement potential and where harmonisation could deliver better value.</p>
             <h4>Our role</h4><p>Over three months, a working group of 20 people from different services helped us document how business support worked. We shared drawings of our findings each week and tested them with senior managers.</p>
             <h4>What we produced</h4><ul><li>Detailed business-support profiles for each service area</li><li>A baseline of more than 330 processes</li><li>Analysis of technology constraints and underused systems</li><li>Digitisation and automation candidates and practical quick wins</li><li>A recommendation on which support to share across the council and which to keep within individual services</li></ul>
+            <p><Link href="/practice-evidence/business-support-after-reorganisation/">Which work to share across the new council</Link></p>
           </CaseStudy>
 
           <CaseStudy title="Independent quality assurance" subtitle="Submission readiness and strategic challenge" partner="Independent Assurance">

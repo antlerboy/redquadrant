@@ -1,3 +1,4 @@
+import { PracticeCases } from "../practice-evidence/PracticeCases";
 import Link from "next/link";
 
 export const metadata = {
@@ -12,6 +13,7 @@ export default function Page() {
       <h1>Children’s social care</h1>
       <p className="offer-lead">We help councils plan how many places and what kinds of support children in care and care leavers need.</p>
       <p>Fiona Fleming works with councils, providers, families, and young people on placement markets, early help, short breaks, and joint commissioning. A review can examine why the right placement is hard to find, or how families reach support before they reach crisis.</p>
+      <PracticeCases path="/childrens-social-care/" />
       <ul>
         <li><Link href="/services#childrens-services">Children’s services and commissioning</Link></li>
         <li><Link href="/commissioning/">Commissioning support</Link></li>

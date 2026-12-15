@@ -1,90 +1,1071 @@
 {
-  "version": "2026-11-05",
+  "version": "2026-12-15",
+  "groups": [
+    {
+      "id": "care",
+      "title": "Adult social care and health"
+    },
+    {
+      "id": "families",
+      "title": "Children, families, and early help"
+    },
+    {
+      "id": "housing",
+      "title": "Housing, community safety, and justice"
+    },
+    {
+      "id": "culture",
+      "title": "Libraries, archives, and community funding"
+    },
+    {
+      "id": "access",
+      "title": "Customer service and digital change"
+    },
+    {
+      "id": "councils",
+      "title": "Council services and reorganisation"
+    },
+    {
+      "id": "people",
+      "title": "People and organisational development"
+    }
+  ],
   "records": [
     {
       "slug": "birmingham-coproduction",
-      "title": "Birmingham: sustaining a group of co-producers",
-      "status": "Published practitioner account with named client testimony",
+      "title": "Birmingham’s review of day opportunities",
+      "status": "Practitioner and client account",
       "period": "2022–2025",
-      "situation": "Birmingham commissioned a co-produced review of day opportunities following the pandemic.",
-      "intervention": "RedQuadrant recruited and supported people with lived experience and carers to co-lead the review. The published account describes a second phase and a 23-member Empowering People Team.",
-      "result": "The account reports that findings informed commissioning and improvement plans, and that members continued into other co-production work. The client describes growing confidence and further involvement.",
-      "limit": "These are practitioner and client accounts, rather than an independent impact evaluation. The published evidence does not isolate effects on all day-opportunity users.",
-      "artefact": "Public case account, pp. 1–4: engagement, reports, and subsequent work",
+      "situation": "Birmingham City Council wanted to understand how the pandemic had changed the way people spent their days, what they valued about existing support, and what else they wanted to do.",
+      "intervention": "We recruited and trained local people to lead the review with us. People using day services, students at specialist colleges, and family carers formed the Empowering People Team. By the second phase, it had 23 members.",
+      "result": "The team agreed the recommendations and presented the findings with council officers and our support. Its work informed Birmingham’s commissioning strategy for day opportunities and its improvement plan for council-run day services.",
+      "limit": "The council’s account describes what changed for the people leading the review. It doesn’t measure the subsequent experience of everyone using day services.",
+      "artefact": "Birmingham case study with the council’s account (PDF) • Phase two co-production report, published as a draft in the Cabinet papers (PDF) • Birmingham’s Cabinet report on the commissioning strategy (PDF) • The council’s account of how it used the review, question 43 (PDF)",
       "source": "https://www.councils.coop/wp-content/uploads/2025/04/CCIN-Case-Studies-2025-RedQuadrant-Birmingham-Council-web.pdf",
       "followup": "What decisions changed, whose views were missed, and what resources now sustain the group?",
-      "related": "/relational-commissioning/"
+      "related": "/offers/day-opportunities-commissioning-review/",
+      "group": "care",
+      "brief": "A team of people using day services, students, and carers co-led over 40 meetings involving more than 500 people. Their findings went to Cabinet.",
+      "publications": [
+        {
+          "label": "Birmingham case study with the council’s account (PDF)",
+          "href": "https://www.councils.coop/wp-content/uploads/2025/04/CCIN-Case-Studies-2025-RedQuadrant-Birmingham-Council-web.pdf"
+        },
+        {
+          "label": "Phase two co-production report, published as a draft in the Cabinet papers (PDF)",
+          "href": "https://birmingham.cmis.uk.com/Birmingham/Document.ashx?FgPlIEJYlotS%2BYGoBi5olA%3D%3D=NHdURQburHA%3D&WGewmoAfeNQ16B2MHuCpMRKZMwaG1PaO=ctNJFf55vVA%3D&WGewmoAfeNR9xqBux0r1Q8Za60lavYmz=ctNJFf55vVA%3D&czJKcaeAi5tUFL1DTL2UE4zNRBcoShgo=8u3GAUcSgO0WHVK4g7qz%2B2OhmOkb0BzR1xtiqmXeCuCsrsx7w6%2BOrQ%3D%3D&d9Qjj0ag1Pd993jsyOJqFvmyB7X0CSQK=ctNJFf55vVA%3D&kCx1AnS9%2FpWZQ40DXFvdEw%3D%3D=hFflUdN3100%3D&mCTIbCubSFfXsDGW9IXnlg%3D%3D=hFflUdN3100%3D&rUzwRPf%2BZ3zd4E7Ikn8Lyw%3D%3D=pwRE6AGJFLDNlh225F5QMaQWCtPHwdhUfCZ%2FLUQzgA2uL5jNRG4jdQ%3D%3D&uJovDxwdjMPoYv%2BAJvYtyA%3D%3D=ctNJFf55vVA%3D"
+        },
+        {
+          "label": "Birmingham’s Cabinet report on the commissioning strategy (PDF)",
+          "href": "https://birmingham.cmis.uk.com/Birmingham/Document.ashx?FgPlIEJYlotS%2BYGoBi5olA%3D%3D=NHdURQburHA%3D&WGewmoAfeNQ16B2MHuCpMRKZMwaG1PaO=ctNJFf55vVA%3D&WGewmoAfeNR9xqBux0r1Q8Za60lavYmz=ctNJFf55vVA%3D&czJKcaeAi5tUFL1DTL2UE4zNRBcoShgo=RVb1NkHOQyzyahUaNR48zHzumVHNWIbWB7ClFM01s1PFzGuXSGvr8A%3D%3D&d9Qjj0ag1Pd993jsyOJqFvmyB7X0CSQK=ctNJFf55vVA%3D&kCx1AnS9%2FpWZQ40DXFvdEw%3D%3D=hFflUdN3100%3D&mCTIbCubSFfXsDGW9IXnlg%3D%3D=hFflUdN3100%3D&rUzwRPf%2BZ3zd4E7Ikn8Lyw%3D%3D=pwRE6AGJFLDNlh225F5QMaQWCtPHwdhUfCZ%2FLUQzgA2uL5jNRG4jdQ%3D%3D&uJovDxwdjMPoYv%2BAJvYtyA%3D%3D=ctNJFf55vVA%3D"
+        },
+        {
+          "label": "The council’s account of how it used the review, question 43 (PDF)",
+          "href": "https://www.birmingham.gov.uk/download/downloads/id/29331/adult_social_care_your_day_your_say_consultation_faqs_-_2_july_2024.pdf#page=11"
+        }
+      ],
+      "relatedLabel": "Commissioning day opportunities",
+      "routes": [
+        "/offers/day-opportunities-commissioning-review/",
+        "/adult-social-care/",
+        "/relational-commissioning/",
+        "/offers/commissioning-specification-co-design/",
+        "/services/#adult-social-care"
+      ],
+      "additionalSource": "https://birmingham.cmis.uk.com/Birmingham/Document.ashx?FgPlIEJYlotS%2BYGoBi5olA%3D%3D=NHdURQburHA%3D&WGewmoAfeNQ16B2MHuCpMRKZMwaG1PaO=ctNJFf55vVA%3D&WGewmoAfeNR9xqBux0r1Q8Za60lavYmz=ctNJFf55vVA%3D&czJKcaeAi5tUFL1DTL2UE4zNRBcoShgo=8u3GAUcSgO0WHVK4g7qz%2B2OhmOkb0BzR1xtiqmXeCuCsrsx7w6%2BOrQ%3D%3D&d9Qjj0ag1Pd993jsyOJqFvmyB7X0CSQK=ctNJFf55vVA%3D&kCx1AnS9%2FpWZQ40DXFvdEw%3D%3D=hFflUdN3100%3D&mCTIbCubSFfXsDGW9IXnlg%3D%3D=hFflUdN3100%3D&rUzwRPf%2BZ3zd4E7Ikn8Lyw%3D%3D=pwRE6AGJFLDNlh225F5QMaQWCtPHwdhUfCZ%2FLUQzgA2uL5jNRG4jdQ%3D%3D&uJovDxwdjMPoYv%2BAJvYtyA%3D%3D=ctNJFf55vVA%3D"
     },
     {
       "slug": "gateshead-commissioning",
-      "title": "Gateshead: reviewing commissioning across directorates",
-      "status": "Published practitioner account with client testimony",
+      "title": "How Gateshead commissions support for adults and children",
+      "status": "Practitioner and client account",
       "period": "Published in 2024",
-      "situation": "Adult and children’s social care commissioned a review of commissioning practice.",
-      "intervention": "RedQuadrant used a workshop-based assessment drawing on the PSTA’s commissioning approach and developed recommendations with council officers.",
-      "result": "The published case reports acceptance of recommendations and development of a commissioning strategy, with a subsequent invitation to review progress.",
-      "limit": "The source records acceptance of the recommendations and a return commission. It does not provide later resident-outcome data or evidence of sustained financial benefits.",
-      "artefact": "CCIN case-studies pack, printed pp. 95–96",
-      "source": "https://www.councils.coop/wp-content/uploads/2024/11/Case-Studies-Pack-2024-digital.pdf",
+      "situation": "Gateshead wanted to know how well commissioning decisions across adults’ and children’s services reflected the changes the council wanted to see for local people.",
+      "intervention": "We brought staff together to examine eight aspects of commissioning, including how they worked with partners and how decisions about resources related to the needs of residents. We used an assessment developed by the Public Service Transformation Academy for the Local Government Association.",
+      "result": "Both directorates and the council’s wider leadership accepted the recommendations. They formed the basis of a new commissioning strategy, and the council invited us back to assess progress.",
+      "limit": "",
+      "artefact": "Gateshead case study and client feedback (PDF) • Co-operative Councils’ Innovation Network collection, pp. 95–96 (PDF)",
+      "source": "https://www.councils.coop/wp-content/uploads/2024/03/2024-Case-Study-RedQuadrant.pdf",
       "followup": "Which recommendations were implemented, what changed in commissioning decisions, and what evidence do residents and providers offer?",
-      "related": "/commissioning/"
+      "related": "/offers/commissioning-operating-model/",
+      "group": "care",
+      "brief": "Two directorates agreed recommendations that became the basis of a council commissioning strategy.",
+      "publications": [
+        {
+          "label": "Gateshead case study and client feedback (PDF)",
+          "href": "https://www.councils.coop/wp-content/uploads/2024/03/2024-Case-Study-RedQuadrant.pdf"
+        },
+        {
+          "label": "Co-operative Councils’ Innovation Network collection, pp. 95–96 (PDF)",
+          "href": "https://www.councils.coop/wp-content/uploads/2024/11/Case-Studies-Pack-2024-digital.pdf#page=96"
+        }
+      ],
+      "relatedLabel": "Reviewing how commissioning is organised",
+      "routes": [
+        "/offers/commissioning-operating-model/",
+        "/commissioning/",
+        "/offers/adult-social-care-market-position/",
+        "/services/#commissioning"
+      ],
+      "additionalSource": "https://www.councils.coop/wp-content/uploads/2024/11/Case-Studies-Pack-2024-digital.pdf#page=96"
     },
     {
-      "slug": "hillingdon-resource-optimisation",
-      "title": "Hillingdon: Resource Optimisation within wider transformation",
-      "status": "RedQuadrant practitioner account",
-      "period": "2010–2015",
-      "situation": "The organisation needed a consistent way to examine work and choices across services.",
-      "intervention": "Resource Optimisation formed part of a wider RedQuadrant transformation operating system used across more than 40 services.",
-      "result": "RedQuadrant’s published account describes organisation-wide use of the approach.",
-      "limit": "The public account does not establish that Resource Optimisation alone caused all reported programme results. A method’s contribution needs to be distinguished from the wider programme.",
-      "artefact": "Published method account and Seven Ts decision framework",
-      "source": "https://redquadrant.com/resource-optimisation/",
-      "followup": "Which work packages changed, what happened to displaced work, and which benefits remained after implementation?",
-      "related": "/resource-optimisation/"
+      "slug": "building-the-right-support",
+      "group": "care",
+      "title": "Who pays for support when someone leaves hospital?",
+      "brief": "The government’s Building the Right Support action plan records our recommendation to track costs across NHS and council budgets over time.",
+      "status": "Independent review for the Department of Health and Social Care",
+      "period": "2022",
+      "situation": "A hospital bed and the support someone needs to live at home can come out of different budgets. The Department of Health and Social Care asked us how funding arrangements affected autistic people and people with a learning disability.",
+      "intervention": "We examined who paid for hospital care and community support, how partners pooled budgets, and what they spent on preventing admissions and responding to crises. Local information gave only a partial picture of total spending over time.",
+      "result": "We recommended tracking the cost of support through admission, a stay in hospital, and discharge, including how the NHS and councils shared it. We also recommended tracking investment in prevention and crisis support. The government discussed both proposals in its action plan.",
+      "limit": "",
+      "publications": [
+        {
+          "label": "Department of Health and Social Care publication page",
+          "href": "https://www.gov.uk/government/publications/building-the-right-support-an-analysis-of-funding-flows"
+        },
+        {
+          "label": "Our full analysis of funding flows (PDF)",
+          "href": "https://assets.publishing.service.gov.uk/media/62c855e38fa8f54e8e4fdf51/RedQuadrant-DHSC-Building-the-Right-Support--An-analysis-of-funding-flows.pdf"
+        },
+        {
+          "label": "Easy Read report (PDF)",
+          "href": "https://assets.publishing.service.gov.uk/media/62cfd2aae90e071e7defb94e/Building-the-right-support-funding-flows_easy-read.pdf"
+        },
+        {
+          "label": "Government action plan and response to the review",
+          "href": "https://www.gov.uk/government/publications/building-the-right-support-for-people-with-a-learning-disability-and-autistic-people/building-the-right-support-action-plan"
+        }
+      ],
+      "related": "/offers/joint-discharge-commissioning/",
+      "relatedLabel": "Joint commissioning for hospital discharge",
+      "routes": [
+        "/offers/joint-discharge-commissioning/",
+        "/adult-social-care/",
+        "/offers/adult-social-care-prevention-investment/",
+        "/system-leadership/",
+        "/offers/commissioning-and-public-value/",
+        "/services/#health"
+      ],
+      "artefact": "Department of Health and Social Care publication page • Our full analysis of funding flows (PDF) • Easy Read report (PDF) • Government action plan and response to the review",
+      "source": "https://www.gov.uk/government/publications/building-the-right-support-an-analysis-of-funding-flows",
+      "additionalSource": "https://assets.publishing.service.gov.uk/media/62c855e38fa8f54e8e4fdf51/RedQuadrant-DHSC-Building-the-Right-Support--An-analysis-of-funding-flows.pdf"
     },
     {
-      "slug": "bristol-learning-and-benefits",
-      "title": "Bristol: applied learning and transformation",
-      "status": "RedQuadrant account; delivered savings not verified in this record",
-      "period": "Programme history; publication reviewed 5 November 2026",
-      "situation": "Bristol used applied learning, leadership development, and coaching in transformation work.",
-      "intervention": "RedQuadrant’s public service account describes the Applied Programme, Bristol Leads, and development for senior directors.",
-      "result": "The account says the first four cohorts identified savings of more than £11 million.",
-      "limit": "The public account does not show how much of the identified saving was implemented and sustained, or what financial return could be attributed to training.",
-      "artefact": "Published service account; Bristol learning-set cards in the design portfolio",
-      "source": "https://redquadrant.com/services/",
-      "followup": "For each proposal, what was agreed, implemented, and sustained, and what happened to service quality and costs elsewhere?",
-      "related": "/service-change/learning-and-capability-partner/"
+      "slug": "homecare-areas",
+      "group": "care",
+      "title": "Drawing boundaries for homecare contracts",
+      "brief": "A council needed viable rounds for care workers and a choice of providers for residents living near the edges of each area.",
+      "status": "RedQuadrant project account",
+      "period": "",
+      "situation": "A county council was considering buying homecare by geographical area. A contract boundary can separate a care worker from someone they could reach easily.",
+      "intervention": "We used records of care delivered, local population data, and information from the provider market to compare different ways to divide the county. We tested how much work each area would offer and where providers would need to work across boundaries.",
+      "result": "Our procurement proposal allowed flexibility at the edges of each area. It set out how the council could keep a range of providers in the market and manage the move to the new contracts.",
+      "limit": "",
+      "publications": [],
+      "related": "/offers/homecare-commissioning-model-review/",
+      "relatedLabel": "Homecare commissioning",
+      "routes": [
+        "/offers/homecare-commissioning-model-review/",
+        "/commissioning/",
+        "/offers/adult-social-care-market-position/",
+        "/offers/place-based-commissioning-review/",
+        "/services/#commissioning"
+      ]
     },
     {
-      "slug": "savvi-learning-about-scale",
-      "title": "SAVVI: development, adoption, and scale",
-      "status": "Public programme record plus independent evaluation",
-      "period": "Programme history; evaluation published June 2026",
-      "situation": "SAVVI addresses the cross-agency use of data to identify and support people at risk of poor outcomes.",
-      "intervention": "The Local Digital project record identifies RedQuadrant coaching alongside the council-led programme and describes a playbook, standards, and case work.",
-      "result": "During the period covered by the independent evaluation, SAVVI was still being developed and tested. The report did not classify it among projects that had achieved cross-sector adoption at scale.",
-      "limit": "The finding applies to the evaluation period and the programme as a whole. It does not assess an individual coach or establish the extent of later use.",
-      "artefact": "Local Digital evaluation, section 1.12.6, and the public SAVVI project record",
-      "source": "https://assets.publishing.service.gov.uk/media/6a353c400bea238415c9a323/Local_Digital_programme_monitoring_and_evaluation_final_report.pdf",
-      "additionalSource": "https://www.localdigital.gov.uk/funded-project/savvi/",
-      "followup": "Which organisations now use the standard in live work, under what ownership and maintenance arrangements, and with what consequences?",
-      "related": "/service-change/ai-enabled-service-change/"
+      "slug": "home-support-and-reablement",
+      "group": "care",
+      "title": "Commissioning home support around independence",
+      "brief": "A review of homecare and rehabilitation gave a council a plan for commissioning support around what people wanted to do for themselves.",
+      "status": "RedQuadrant project account",
+      "period": "",
+      "situation": "A council wanted to understand how the home support it bought could help people regain skills and independence. It needed to know whether local providers could offer the right kind of help.",
+      "intervention": "We assessed local needs and the market for both homecare and rehabilitation. We compared what the council commissioned with the support that people would need as their circumstances changed.",
+      "result": "We set out a model for specifying what the support should enable a person to do and a plan for moving from the existing arrangements to contracts based on those outcomes.",
+      "limit": "",
+      "publications": [],
+      "related": "/offers/reablement-commissioning-review/",
+      "relatedLabel": "Commissioning reablement",
+      "routes": [
+        "/offers/reablement-commissioning-review/",
+        "/offers/outcome-focused-service-specification/",
+        "/relational-commissioning/"
+      ]
+    },
+    {
+      "slug": "local-care-teams",
+      "group": "care",
+      "title": "How local care teams handle new referrals",
+      "brief": "We separated the work needed to clear outstanding assessments from the staffing needed to keep up with new referrals.",
+      "status": "RedQuadrant project account",
+      "period": "",
+      "situation": "A council wanted to know how its neighbourhood social care teams could respond to new requests for help while completing assessments already waiting.",
+      "intervention": "We compared demand and staffing across neighbourhoods. We worked with managers and partners in health and housing to trace how referrals reached a team, where work could be repeated, and how people reached reablement services.",
+      "result": "We proposed a dedicated team to tackle the outstanding assessments, a way to adjust staffing to local demand, and closer working between neighbourhood and reablement teams.",
+      "limit": "",
+      "publications": [],
+      "related": "/offers/adult-social-care-front-door-review/",
+      "relatedLabel": "Access to adult social care",
+      "routes": [
+        "/offers/adult-social-care-front-door-review/",
+        "/offers/service-queue-and-backlog-review/",
+        "/offers/service-capacity-and-rota-review/",
+        "/service-review/",
+        "/services/#adult-social-care"
+      ]
+    },
+    {
+      "slug": "dudley-disability-services",
+      "group": "care",
+      "title": "Growing up with support in Dudley",
+      "brief": "We helped Dudley bring children’s and adults’ services together so that planning for adult life could start earlier.",
+      "status": "RedQuadrant project account",
+      "period": "2017–2019",
+      "situation": "For young people with disabilities and their families, moving from children’s to adults’ services could mean changing teams just as decisions about education and support were coming up. Dudley wanted to start planning earlier.",
+      "intervention": "We worked with the council on the case for an all-age disability service and helped put it into operation. We brought together work on children’s and adults’ social care and support for special educational needs and disabilities.",
+      "result": "The new service gave staff a shared route for planning with young people through the transition to adulthood. We also helped plan how staff would continue learning together once the service opened.",
+      "limit": "",
+      "publications": [
+        {
+          "label": "RedQuadrant’s published account of its work in adult social care",
+          "href": "https://redquadrant.com/services/#adult-social-care"
+        }
+      ],
+      "related": "/offers/preparing-for-adulthood-commissioning/",
+      "relatedLabel": "Preparing for adulthood",
+      "routes": [
+        "/offers/preparing-for-adulthood-commissioning/",
+        "/offers/cross-service-handoff-redesign/",
+        "/adult-social-care/"
+      ],
+      "artefact": "RedQuadrant’s published account of its work in adult social care",
+      "source": "https://redquadrant.com/services/#adult-social-care"
+    },
+    {
+      "slug": "day-support-and-respite",
+      "group": "care",
+      "title": "Planning daytime support and respite together",
+      "brief": "A council considering two business cases could see where the same facilities might support both daytime activities and overnight breaks.",
+      "status": "RedQuadrant project account",
+      "period": "",
+      "situation": "A council needed to plan for young people with complex support needs moving into adult services. It was also deciding how to organise short breaks for carers. Both decisions depended on which buildings, staff, and alternatives were available.",
+      "intervention": "We visited services and compared demand, capacity, and cost across council-run and community provision. We examined where people could be supported in a family home through Shared Lives and where specialist facilities were needed.",
+      "result": "Considering the two business cases together showed that space used for overnight respite could also provide daytime support. We set out how to compare the costs of supporting people with different needs.",
+      "limit": "",
+      "publications": [],
+      "related": "/offers/in-house-care-provider-review/",
+      "relatedLabel": "Reviewing council-run care services",
+      "routes": [
+        "/offers/in-house-care-provider-review/",
+        "/offers/unpaid-carers-support-commissioning/",
+        "/offers/day-opportunities-commissioning-review/"
+      ]
+    },
+    {
+      "slug": "cheshire-east-care-fees",
+      "group": "care",
+      "title": "What should Cheshire East pay for care?",
+      "brief": "Cheshire East published our two cost reviews, the council officers’ recommendations, and the decision to increase fees.",
+      "status": "Published reports and Cabinet decision",
+      "period": "2015–2016",
+      "situation": "Cheshire East Council wanted an independent assessment of fees for care homes and care delivered in people’s own homes. The two services had different costs and required separate analysis.",
+      "intervention": "We examined the costs of providing care, compared fees, and discussed the evidence with providers. We revised our recommendations after providers commented on the assumptions behind them.",
+      "result": "In February 2016, Cabinet considered both reports alongside the council officers’ proposals. It endorsed higher rates from April and authorised work with residents, providers, and advocates on new arrangements for homecare.",
+      "limit": "",
+      "publications": [
+        {
+          "label": "Our care home fees report (PDF)",
+          "href": "https://moderngov.cheshireeast.gov.uk/documents/s45709/Adult%20Social%20Care%20Fee%20Rates%20-%20Appendix%201.pdf"
+        },
+        {
+          "label": "Our homecare consultation and analysis (PDF)",
+          "href": "https://moderngov.cheshireeast.gov.uk/documents/s45710/Adult%20Social%20Care%20Fee%20Rates%20-%20Appendix%202.pdf"
+        },
+        {
+          "label": "Council officers’ recommendations to Cabinet (PDF)",
+          "href": "https://moderngov.cheshireeast.gov.uk/ecminutes/documents/s45708/Adult%20Social%20Care%20Fee%20Rates%20-%20report%20final.pdf"
+        },
+        {
+          "label": "Cabinet decision, item 92 (PDF)",
+          "href": "https://moderngov.cheshireeast.gov.uk/documents/s45970/Minutes%20of%20Previous%20Meeting.pdf#page=5"
+        }
+      ],
+      "related": "/offers/provider-cost-and-fee-evidence/",
+      "relatedLabel": "Provider costs and fee setting",
+      "routes": [
+        "/offers/provider-cost-and-fee-evidence/",
+        "/offers/homecare-commissioning-model-review/",
+        "/offers/care-market-fragility-contingency-review/"
+      ],
+      "artefact": "Our care home fees report (PDF) • Our homecare consultation and analysis (PDF) • Council officers’ recommendations to Cabinet (PDF) • Cabinet decision, item 92 (PDF)",
+      "source": "https://moderngov.cheshireeast.gov.uk/documents/s45709/Adult%20Social%20Care%20Fee%20Rates%20-%20Appendix%201.pdf",
+      "additionalSource": "https://moderngov.cheshireeast.gov.uk/documents/s45710/Adult%20Social%20Care%20Fee%20Rates%20-%20Appendix%202.pdf"
+    },
+    {
+      "slug": "sefton-cost-of-care",
+      "group": "care",
+      "title": "Testing care costs with providers in Sefton",
+      "brief": "We compared local cost information with other councils’ fees and invited providers to challenge the assumptions.",
+      "status": "Council reports",
+      "period": "2017",
+      "situation": "Sefton Council and local NHS commissioners wanted to understand the cost of residential and nursing care. The council also needed evidence about the costs facing homecare providers.",
+      "intervention": "We developed templates so providers could submit costs on a common basis and held sessions to discuss them. The care home returns were incomplete, so we examined comparable fees elsewhere and invited providers to comment on the draft analysis.",
+      "result": "Sefton’s published papers record how the evidence and provider feedback informed proposals for care home and homecare fees. They also explain the limits of the information available.",
+      "limit": "",
+      "publications": [
+        {
+          "label": "Sefton’s care home fees report (PDF)",
+          "href": "https://modgov.sefton.gov.uk/documents/s79563/FD%204969%20-%20Care%20Home%20Fees%20201718-l%20Final.pdf"
+        },
+        {
+          "label": "Sefton’s homecare fees report and provider feedback (PDF)",
+          "href": "https://modgov.sefton.gov.uk/documents/s76462/Enc.%201%20for%20Use%20of%20the%20Social%20Care%20Grant.pdf"
+        }
+      ],
+      "related": "/offers/provider-cost-and-fee-evidence/",
+      "relatedLabel": "Provider costs and fee setting",
+      "routes": [
+        "/offers/provider-cost-and-fee-evidence/",
+        "/offers/care-market-fragility-contingency-review/"
+      ],
+      "artefact": "Sefton’s care home fees report (PDF) • Sefton’s homecare fees report and provider feedback (PDF)",
+      "source": "https://modgov.sefton.gov.uk/documents/s79563/FD%204969%20-%20Care%20Home%20Fees%20201718-l%20Final.pdf",
+      "additionalSource": "https://modgov.sefton.gov.uk/documents/s76462/Enc.%201%20for%20Use%20of%20the%20Social%20Care%20Grant.pdf"
+    },
+    {
+      "slug": "coventry-early-help",
+      "group": "families",
+      "title": "From four secondary schools to Coventry’s family hubs",
+      "brief": "Coventry tested integrated early help with four schools. We later worked with all eight family hub teams.",
+      "status": "Published project account",
+      "period": "2015–2017",
+      "situation": "Coventry wanted to extend the help already available to families with young children to those with children of secondary school age. Staff from schools, health services, social care, the police, and voluntary organisations needed to work together.",
+      "intervention": "Residents and practitioners helped design the service at events we ran with the council. We coached the teams as they tried out their ideas with four secondary schools, giving them time together to compare what had happened and change what they were doing.",
+      "result": "Coventry incorporated this way of working into its early help service. When the city introduced family hubs, we provided coaching, change management training, and leadership development for all eight teams.",
+      "limit": "",
+      "publications": [
+        {
+          "label": "Public Service Transformation Academy, case study 28, p. 69 (PDF)",
+          "href": "https://www.publicservicetransformation.org/wp-content/uploads/2018/05/2018-case-studies-public-service-state-of-transformation-from-the-public-service-transformation-academy-e-version-ALPHA2-1.pdf#page=69"
+        }
+      ],
+      "related": "/offers/early-help-commissioning-pathway/",
+      "relatedLabel": "Commissioning early help",
+      "routes": [
+        "/offers/early-help-commissioning-pathway/",
+        "/childrens-social-care/",
+        "/prevention/",
+        "/system-leadership/",
+        "/service-change/joined-up-service-redesign/",
+        "/services/#childrens-services"
+      ],
+      "artefact": "Public Service Transformation Academy, case study 28, p. 69 (PDF)",
+      "source": "https://www.publicservicetransformation.org/wp-content/uploads/2018/05/2018-case-studies-public-service-state-of-transformation-from-the-public-service-transformation-academy-e-version-ALPHA2-1.pdf#page=69"
+    },
+    {
+      "slug": "buckinghamshire-childrens-services",
+      "group": "families",
+      "title": "Testing Buckinghamshire’s plans for children’s services",
+      "brief": "The Department for Education asked us to assess the council’s improvement plan and its capacity to carry it out.",
+      "status": "Published report",
+      "period": "2015",
+      "situation": "Following an Ofsted inspection, Buckinghamshire County Council had revised its plan for children’s services. The Department for Education appointed us as an improvement partner.",
+      "intervention": "We tested the council’s explanation of the problems against the actions it proposed. We examined how managers would know whether frontline practice was changing and what help the service needed from the rest of the council.",
+      "result": "Our diagnostic review judged the revised plan broadly fit for purpose. We recommended clearer responsibilities for delivery, closer attention to practice, and an independent chair for the improvement board.",
+      "limit": "The published review assesses the plan at that point in time. It predates the later reorganisation of local government in Buckinghamshire.",
+      "publications": [
+        {
+          "label": "Department for Education summary",
+          "href": "https://www.gov.uk/government/publications/buckinghamshire-council-childrens-services-diagnostic-report"
+        },
+        {
+          "label": "Our diagnostic review and recommendations (PDF)",
+          "href": "https://assets.publishing.service.gov.uk/media/5a80aaeae5274a2e87dbb241/BCC_RQ_Final_Report_to_DfE_-_250315.PDF"
+        }
+      ],
+      "related": "/childrens-social-care/",
+      "relatedLabel": "Children’s social care",
+      "routes": [
+        "/childrens-social-care/",
+        "/offers/stalled-change-programme-recovery/",
+        "/offers/policy-to-frontline-implementation-review/",
+        "/making-change-happen/",
+        "/services/#childrens-services"
+      ],
+      "artefact": "Department for Education summary • Our diagnostic review and recommendations (PDF)",
+      "source": "https://www.gov.uk/government/publications/buckinghamshire-council-childrens-services-diagnostic-report",
+      "additionalSource": "https://assets.publishing.service.gov.uk/media/5a80aaeae5274a2e87dbb241/BCC_RQ_Final_Report_to_DfE_-_250315.PDF"
+    },
+    {
+      "slug": "lighthouse-economic-analysis",
+      "group": "families",
+      "title": "What could the Lighthouse evaluation say about value for money?",
+      "brief": "We carried out the economic analysis for London’s evaluation of a centre for children who had experienced sexual abuse.",
+      "status": "Economic analysis for the Mayor’s Office for Policing and Crime",
+      "period": "2021",
+      "situation": "London’s Lighthouse brings health, therapeutic, and criminal justice support together for children and young people who have experienced sexual abuse. The Mayor’s Office for Policing and Crime wanted to understand the costs and benefits of this arrangement.",
+      "intervention": "We compared the costs of setting up and running the service with evidence of changes for children using it. The research literature helped us estimate how outcomes might have changed with other forms of support.",
+      "result": "The published evaluation sets out the comparison and the calculations behind it. It also identifies where a longer follow-up would be needed, particularly for criminal justice outcomes.",
+      "limit": "The small sample and the use of published comparisons make the cost–benefit estimates indicative.",
+      "publications": [
+        {
+          "label": "London’s Child House evaluation, chapter 5 (PDF)",
+          "href": "https://www.london.gov.uk/sites/default/files/childhouse_june_2021_final_evaluation_report_for_publication.pdf#page=46"
+        },
+        {
+          "label": "Calculations behind the economic analysis, appendix F (PDF)",
+          "href": "https://www.london.gov.uk/sites/default/files/childhouse_june_2021_final_evaluation_report_for_publication.pdf#page=72"
+        }
+      ],
+      "related": "/offers/evaluation-design-and-baseline/",
+      "relatedLabel": "Evaluation design and baseline evidence",
+      "routes": [
+        "/offers/evaluation-design-and-baseline/",
+        "/offers/commissioned-programme-evaluation/",
+        "/services/#criminal-justice",
+        "/services/#health"
+      ],
+      "artefact": "London’s Child House evaluation, chapter 5 (PDF) • Calculations behind the economic analysis, appendix F (PDF)",
+      "source": "https://www.london.gov.uk/sites/default/files/childhouse_june_2021_final_evaluation_report_for_publication.pdf#page=46",
+      "additionalSource": "https://www.london.gov.uk/sites/default/files/childhouse_june_2021_final_evaluation_report_for_publication.pdf#page=72"
+    },
+    {
+      "slug": "support-in-childrens-homes",
+      "group": "families",
+      "title": "What support staffing meant for children living in care",
+      "brief": "A council reviewed the support its children’s homes needed to give young people stability and continuity.",
+      "status": "RedQuadrant project account",
+      "period": "",
+      "situation": "A council wanted to review support staffing in its children’s homes. It needed to judge different arrangements against what they would mean for children, including their safety, health, and relationships with the adults caring for them.",
+      "intervention": "We worked with staff to consider how the organisation of support affected day-to-day life in the homes. We explored when teams needed flexibility and where continuity mattered for a child’s relationship with staff.",
+      "result": "Our recommendations covered the way teams worked together, safeguarding responsibilities, and how to keep decisions about staffing focused on the welfare of each child.",
+      "limit": "",
+      "publications": [],
+      "related": "/childrens-social-care/",
+      "relatedLabel": "Children’s social care",
+      "routes": [
+        "/childrens-social-care/"
+      ]
+    },
+    {
+      "slug": "homelessness-and-move-on",
+      "group": "housing",
+      "title": "What holds up a move from supported housing?",
+      "brief": "We traced how households reached temporary and supported housing and what had to happen before they could move on.",
+      "status": "RedQuadrant project account",
+      "period": "",
+      "situation": "A council was reviewing how people found help when they were homeless. It wanted to know where earlier support could make a difference and why a move into longer-term accommodation could take so long.",
+      "intervention": "We compared referrals and temporary accommodation records with accounts from people using rough sleeping and supported housing services. Providers and council staff mapped how people reached each service and who decided they were ready to move.",
+      "result": "The review gave commissioners a plan for preventing repeat homelessness, agreeing what people needed to sustain a tenancy, and identifying where a move was waiting for action from another service.",
+      "limit": "",
+      "publications": [],
+      "related": "/housing/",
+      "relatedLabel": "Housing services",
+      "routes": [
+        "/housing/",
+        "/prevention/",
+        "/offers/cross-service-handoff-redesign/",
+        "/services/#housing"
+      ]
+    },
+    {
+      "slug": "restart-housing",
+      "group": "housing",
+      "title": "Keeping families safe at home in the Restart pilot",
+      "brief": "The evaluation looked at what happened when a pilot offered alternative accommodation to the person causing harm.",
+      "status": "Programme evaluation",
+      "period": "",
+      "situation": "The Drive Partnership asked us to evaluate Restart, a domestic abuse pilot in five London boroughs. One aim was to make it possible for adults and children experiencing abuse to stay safely in their own home.",
+      "intervention": "We examined referrals, spoke to practitioners and partners, and gathered feedback from people using the service. We followed the accommodation offer from the first conversation about moving out to the search for a longer-term home.",
+      "result": "The first-year evaluation distinguished changes the partners could make to the support on offer from constraints such as the shortage of longer-term housing. Both affected whether the pilot could work on a larger scale.",
+      "limit": "The follow-up period was too short to draw conclusions about lasting housing outcomes.",
+      "publications": [
+        {
+          "label": "Interim evaluation published by the Greater London Authority (PDF)",
+          "href": "https://www.london.gov.uk/sites/default/files/2022-12/Restart_InterimEvaluation_09.2022_FINAL%20%283%29.pdf ; rewritten summary of https://www.london.gov.uk/sites/default/files/2022-12/Restart_InterimEvaluation_09.2022_FINAL%20(3).pdf"
+        },
+        {
+          "label": "First-year evaluation for the Drive Partnership (PDF)",
+          "href": "https://drivepartnership.org.uk/wp-content/uploads/2023/08/Restart-Pilot-Year-1-Evaluation.pdf"
+        }
+      ],
+      "related": "/housing/",
+      "relatedLabel": "Housing services",
+      "routes": [
+        "/housing/",
+        "/offers/commissioned-programme-evaluation/",
+        "/offers/multi-provider-contract-interface-review/"
+      ],
+      "artefact": "Interim evaluation published by the Greater London Authority (PDF) • First-year evaluation for the Drive Partnership (PDF)",
+      "source": "https://www.london.gov.uk/sites/default/files/2022-12/Restart_InterimEvaluation_09.2022_FINAL%20%283%29.pdf ; rewritten summary of https://www.london.gov.uk/sites/default/files/2022-12/Restart_InterimEvaluation_09.2022_FINAL%20(3).pdf",
+      "additionalSource": "https://drivepartnership.org.uk/wp-content/uploads/2023/08/Restart-Pilot-Year-1-Evaluation.pdf"
+    },
+    {
+      "slug": "west-yorkshire-support",
+      "group": "housing",
+      "title": "Mapping support for people affected by domestic and sexual abuse",
+      "brief": "West Yorkshire commissioners needed to know what help people could reach and how referrals worked across council boundaries.",
+      "status": "Two reports for West Yorkshire",
+      "period": "2023",
+      "situation": "West Yorkshire Combined Authority and the Violence Reduction Unit asked us to map provision for people affected by domestic and sexual abuse. A single service might cover several districts or provide specialist support for a particular group.",
+      "intervention": "We analysed information on 65 services for victim-survivors, including who could use them and how people were referred. We separately reviewed the evidence on interventions for people causing harm and mapped local provision.",
+      "result": "The two reports show where support overlapped, which needs were less well served, and where commissioners could work together. We recommended common definitions of risk so that services could make consistent referral decisions.",
+      "limit": "",
+      "publications": [
+        {
+          "label": "Mapping services for victim-survivors (PDF)",
+          "href": "https://www.westyorks-ca.gov.uk/media/10886/redquadrant-da-victim-survivors-services-mapping-exercise-report.pdf"
+        },
+        {
+          "label": "Evidence and provision for work with perpetrators (PDF)",
+          "href": "https://www.westyorks-ca.gov.uk/media/1zpbfkei/da-perpetrators-evaluation.pdf"
+        }
+      ],
+      "related": "/offers/place-based-commissioning-review/",
+      "relatedLabel": "Place-based commissioning",
+      "routes": [
+        "/offers/place-based-commissioning-review/",
+        "/services/#criminal-justice"
+      ],
+      "artefact": "Mapping services for victim-survivors (PDF) • Evidence and provision for work with perpetrators (PDF)",
+      "source": "https://www.westyorks-ca.gov.uk/media/10886/redquadrant-da-victim-survivors-services-mapping-exercise-report.pdf",
+      "additionalSource": "https://www.westyorks-ca.gov.uk/media/1zpbfkei/da-perpetrators-evaluation.pdf"
+    },
+    {
+      "slug": "victim-support-capacity",
+      "group": "housing",
+      "title": "How much specialist support would people need if more sought help?",
+      "brief": "A commissioner could vary assumptions about reporting and referral rates to see which specialist skills would be in short supply.",
+      "status": "RedQuadrant project account",
+      "period": "",
+      "situation": "Recorded referrals tell a commissioner how many people reached a service. They tell them much less about people who might have benefited from support but never asked for it.",
+      "intervention": "For a commissioner of victim support, we mapped the routes into and out of local services with providers. We combined local evidence about the work and the skills available with national research on how often people report a crime.",
+      "result": "We handed over a model the commissioner could update. It allowed staff to vary the assumptions about reporting and take-up, then see what that meant for the capacity of different specialist services.",
+      "limit": "",
+      "publications": [],
+      "related": "/offers/service-capacity-and-rota-review/",
+      "relatedLabel": "Service demand and capacity",
+      "routes": [
+        "/offers/service-capacity-and-rota-review/",
+        "/service-change/service-pressure-diagnostic/",
+        "/service-review/"
+      ]
+    },
+    {
+      "slug": "leicestershire-libraries",
+      "group": "culture",
+      "title": "Which libraries could a community run?",
+      "brief": "Leicestershire’s proposals depended on volunteers in places with very different resources. We set out how professional support could reach them.",
+      "status": "Published options appraisal",
+      "period": "",
+      "situation": "Leicestershire County Council was considering retaining 16 libraries under direct management and inviting communities to run others. It asked us to review its proposals and the alternatives raised in consultation.",
+      "intervention": "We examined how the council had chosen the libraries it proposed to retain. We considered the implications for people in rural areas, the time available to form local groups, and the risk that places with the greatest need might have the least capacity to recruit volunteers.",
+      "result": "We recommended a network of libraries where co-ordinators could give practical support to community groups. We also set out options for staffing and paying for that support.",
+      "limit": "",
+      "publications": [
+        {
+          "label": "Our advice to Leicestershire County Council on library provision (PDF)",
+          "href": "https://democracy.leics.gov.uk/documents/s97297/Future%20Strategy%20for%20the%20Delivery%20of%20Library%20Services%20-%20Appendix%20B%20-%20Presentation%20from%20Red%20Quadrant.pdf"
+        }
+      ],
+      "related": "/libraries/",
+      "relatedLabel": "Libraries and archives",
+      "routes": [
+        "/libraries/",
+        "/offers/service-decommissioning-transition-review/",
+        "/offers/community-and-vcse-commissioning/",
+        "/services/#culture-community"
+      ],
+      "artefact": "Our advice to Leicestershire County Council on library provision (PDF)",
+      "source": "https://democracy.leics.gov.uk/documents/s97297/Future%20Strategy%20for%20the%20Delivery%20of%20Library%20Services%20-%20Appendix%20B%20-%20Presentation%20from%20Red%20Quadrant.pdf"
+    },
+    {
+      "slug": "opening-up-archives",
+      "group": "culture",
+      "title": "New routes into archive work",
+      "brief": "At the time of our evaluation, 70% of trainees were still working in archives or heritage. Many posts still required a postgraduate qualification.",
+      "status": "Programme evaluation",
+      "period": "2017",
+      "situation": "The National Archives and its partners wanted to attract people who might never have considered working in archives. Their traineeship programmes offered 55 people a route into the sector.",
+      "intervention": "We examined who secured a place, what skills people brought from other careers, and where they went afterwards. Trainees and host organisations described what they had learnt from working together.",
+      "result": "The evaluation found that 70% of trainees were still working in archives or heritage. Half of those who stayed in the sector had gone on to take a postgraduate qualification in archives. Trainees described how often job advertisements still required one.",
+      "limit": "",
+      "publications": [
+        {
+          "label": "The National Archives – Opening Up Archives evaluation (PDF)",
+          "href": "https://cdn.nationalarchives.gov.uk/documents/archives/opening-up-archives-evaluation-2017.pdf"
+        }
+      ],
+      "related": "/libraries/",
+      "relatedLabel": "Libraries and archives",
+      "routes": [
+        "/libraries/",
+        "/equality-diversity-inclusion/",
+        "/services/#human-resources"
+      ],
+      "artefact": "The National Archives – Opening Up Archives evaluation (PDF)",
+      "source": "https://cdn.nationalarchives.gov.uk/documents/archives/opening-up-archives-evaluation-2017.pdf"
+    },
+    {
+      "slug": "fundraising-for-archives",
+      "group": "culture",
+      "title": "Who could get away to learn about fundraising?",
+      "brief": "The National Archives’ programme reached 550 people. A survey of people who had missed out showed why attendance was difficult.",
+      "status": "Programme evaluation",
+      "period": "2018",
+      "situation": "Archive services wanted to develop their fundraising skills. For small teams, releasing a member of staff for a series of training days could mean leaving a service short of cover.",
+      "intervention": "We evaluated the Fundraising for Archives programme, including its redesign. Alongside the evidence from trainees and mentors, we examined responses from people who had never attended.",
+      "result": "The programme reached 550 people from 408 organisations. Half the non-participants who answered the survey would have liked to attend. The evaluation showed why staff cover and the length of the commitment mattered when planning future training.",
+      "limit": "",
+      "publications": [
+        {
+          "label": "The National Archives – Fundraising for Archives evaluation (PDF)",
+          "href": "https://cdn.nationalarchives.gov.uk/documents/fundraising-for-archives-redquadrant-evaluation-report.pdf"
+        }
+      ],
+      "related": "/libraries/",
+      "relatedLabel": "Libraries and archives",
+      "routes": [
+        "/libraries/",
+        "/training-and-development/",
+        "/offers/transformation-learning-transfer/"
+      ],
+      "artefact": "The National Archives – Fundraising for Archives evaluation (PDF)",
+      "source": "https://cdn.nationalarchives.gov.uk/documents/fundraising-for-archives-redquadrant-evaluation-report.pdf"
+    },
+    {
+      "slug": "exeter-grants",
+      "group": "culture",
+      "title": "How should Exeter allocate community and arts grants?",
+      "brief": "We asked local groups what worked about the grants system, then took the proposed changes back to them for consultation.",
+      "status": "Consultation report",
+      "period": "2018–2019",
+      "situation": "Exeter City Council needed to change the way it funded community and arts organisations. Councillors wanted a clearer link between awards and local priorities, while applicants needed a process they could use.",
+      "intervention": "We worked with elected members and community organisations to understand the existing arrangements. We proposed clearer criteria, the use of matched funding, and support for groups that would need help applying online.",
+      "result": "When the council drew up its proposed grants policy, we ran a further consultation. The published report brings the responses together and shows what applicants thought of the proposed arrangements.",
+      "limit": "",
+      "publications": [
+        {
+          "label": "Exeter’s formal consultation report and survey questions (PDF)",
+          "href": "https://committees.exeter.gov.uk/documents/s70204/Appendix%202%20RedQuadrant%20Report%20May%202019%20with%20Appendices%20v2.pdf"
+        }
+      ],
+      "related": "/offers/community-and-vcse-commissioning/",
+      "relatedLabel": "Commissioning with community organisations",
+      "routes": [
+        "/offers/community-and-vcse-commissioning/",
+        "/offers/neighbourhood-investment-priorities/",
+        "/commissioning/",
+        "/services/#culture-community"
+      ],
+      "artefact": "Exeter’s formal consultation report and survey questions (PDF)",
+      "source": "https://committees.exeter.gov.uk/documents/s70204/Appendix%202%20RedQuadrant%20Report%20May%202019%20with%20Appendices%20v2.pdf"
+    },
+    {
+      "slug": "education-enquiries",
+      "group": "access",
+      "title": "Why families and schools were chasing updates",
+      "brief": "Families and schools got back in touch because they couldn’t tell how far a request had got.",
+      "status": "RedQuadrant project account",
+      "period": "",
+      "situation": "A council wanted to understand what prompted families and schools to phone or email its education services. The initial enquiry was only part of the work.",
+      "intervention": "We followed requests across the website and service teams, compared contact data with residents’ accounts, and looked at what people could find out after they had submitted a request. Families and schools often had no way of knowing how far it had got.",
+      "result": "Our improvement plan covered progress updates, clearer web content, and how teams handled enquiries. For each proposal, we set out the evidence, the likely effect on residents and staff, and the risks of making the change.",
+      "limit": "",
+      "publications": [],
+      "related": "/offers/repeat-contact-reduction/",
+      "relatedLabel": "Reducing repeat contact",
+      "routes": [
+        "/offers/repeat-contact-reduction/",
+        "/customer-focus/",
+        "/digital/",
+        "/customer-led-transformation/",
+        "/services/#customer-service"
+      ]
+    },
+    {
+      "slug": "housing-self-service",
+      "group": "access",
+      "title": "Which housing services could tenants use online?",
+      "brief": "We tested a social landlord’s plans for online services against what tenants needed to do and what its existing systems could already handle.",
+      "status": "RedQuadrant project account",
+      "period": "",
+      "situation": "A housing association was considering investment in digital services. It needed to understand why tenants contacted it by phone or in person, which requests could be completed online, and what it cost to deal with each kind of contact.",
+      "intervention": "We reviewed customer access and the cost of handling enquiries across channels. The landlord then asked us to map how five priority services worked and show how each could operate if tenants could complete more of the work online.",
+      "result": "The business case compared technical options, including making better use of features the landlord already had. The service maps showed where a change to an online form also meant changing what happened behind it.",
+      "limit": "",
+      "publications": [],
+      "related": "/housing/",
+      "relatedLabel": "Housing services",
+      "routes": [
+        "/housing/",
+        "/digital/",
+        "/offers/service-business-case-challenge/",
+        "/services/#digital-change",
+        "/services/#housing"
+      ]
     },
     {
       "slug": "westminster-channel-change",
-      "title": "Westminster: changing access and examining whole cost",
-      "status": "RedQuadrant practitioner account; contemporary follow-up not established",
-      "period": "Historic engagement",
-      "situation": "Westminster changed its mix of face-to-face and digital access.",
-      "intervention": "RedQuadrant’s public account describes support for closing one-stop shops while developing online and assisted self-service.",
-      "result": "That account reports annual savings of more than £1.2 million and improved online and assisted access.",
-      "limit": "This is a provider-reported historic result. The current public account does not include a dated baseline, independent benefits calculation, distributional effects, or long-term follow-up.",
-      "artefact": "Published service account",
-      "source": "https://redquadrant.com/services/",
+      "title": "Assisted access as Westminster closed its one-stop shops",
+      "status": "RedQuadrant project account",
+      "period": "",
+      "situation": "Westminster City Council was closing its one-stop shops. Residents who had previously taken a request to a counter would need another way to deal with the council, including help if they couldn’t use the online service alone.",
+      "intervention": "We supported the change in access arrangements and the development of online and assisted self-service.",
+      "result": "Our account of the work reports annual savings of more than £1.2 million alongside improvements to online and assisted access.",
+      "limit": "That figure is RedQuadrant’s account of the change at the time. It doesn’t measure the time or expense involved for residents.",
+      "artefact": "RedQuadrant’s published account of customer service work",
+      "source": "https://redquadrant.com/services/#customer-service",
       "followup": "Who found access easier or harder, which costs moved to residents or other teams, and how were the claimed annual benefits calculated?",
-      "related": "/customer-led-transformation/"
+      "related": "/customer-led-transformation/",
+      "group": "access",
+      "brief": "We helped Westminster change the balance between face-to-face support, online services, and help with using them.",
+      "publications": [
+        {
+          "label": "RedQuadrant’s published account of customer service work",
+          "href": "https://redquadrant.com/services/#customer-service"
+        }
+      ],
+      "relatedLabel": "Customer-led transformation",
+      "routes": [
+        "/offers/digital-channel-exclusion-review/",
+        "/customer-focus/",
+        "/services/#customer-service"
+      ]
+    },
+    {
+      "slug": "savvi-learning-about-scale",
+      "title": "Putting shared data standards to work with SAVVI",
+      "status": "Project account and independent evaluation",
+      "period": "Evaluation published in 2026",
+      "situation": "The council-led SAVVI project set out to help public services identify and support people at risk of hardship. Different organisations could hold information about the same household, use different definitions, and have different responsibilities for acting on it.",
+      "intervention": "As SAVVI coaches, we worked with participating organisations on plans for using the standards. We brought data specialists and practitioners together and recorded where teams needed clearer guidance or a change to the tools.",
+      "result": "The project published standards, a playbook, and examples of their use. The independent Local Digital evaluation found that SAVVI was still being developed and tested during the period it examined.",
+      "limit": "The evaluation concerns the programme as a whole. It doesn’t establish the extent of subsequent adoption.",
+      "artefact": "Local Digital programme evaluation, section 1.12.6 (PDF) • SAVVI project record and resources",
+      "source": "https://assets.publishing.service.gov.uk/media/6a353c400bea238415c9a323/Local_Digital_programme_monitoring_and_evaluation_final_report.pdf",
+      "additionalSource": "https://www.localdigital.gov.uk/funded-project/savvi/",
+      "followup": "Which organisations now use the standard in live work, under what ownership and maintenance arrangements, and with what consequences?",
+      "related": "/digital/",
+      "group": "access",
+      "brief": "We coached organisations trying out a common way to use data to identify people who might need help.",
+      "publications": [
+        {
+          "label": "Local Digital programme evaluation, section 1.12.6 (PDF)",
+          "href": "https://assets.publishing.service.gov.uk/media/6a353c400bea238415c9a323/Local_Digital_programme_monitoring_and_evaluation_final_report.pdf"
+        },
+        {
+          "label": "SAVVI project record and resources",
+          "href": "https://www.localdigital.gov.uk/funded-project/savvi/"
+        }
+      ],
+      "relatedLabel": "Digital change and delivery",
+      "routes": [
+        "/digital/",
+        "/prevention/",
+        "/services/#ict",
+        "/services/#digital-change"
+      ]
+    },
+    {
+      "slug": "customer-led-programme",
+      "group": "access",
+      "title": "What counted as a saving in the Customer-Led Transformation programme?",
+      "brief": "Our evaluation for the Local Government Association separated benefits recorded by projects from forecasts and wider programme estimates.",
+      "status": "Programme evaluation",
+      "period": "",
+      "situation": "Councils used evidence from residents to redesign services as part of the national Customer-Led Transformation programme. The Local Government Association wanted to know what had changed and what others could learn.",
+      "intervention": "We evaluated a programme that selected 63 projects. Fifty-five completed their work and documented their experience with the LGA. We examined how teams used what they learnt from residents and what they counted as a financial benefit.",
+      "result": "The evaluation distinguished the benefits projects reported directly from those they expected later and those associated with wider changes. Even the direct benefits included different things, from lower spending to extra income and costs avoided.",
+      "limit": "Adding those categories together would overstate the cash available to spend elsewhere.",
+      "publications": [
+        {
+          "label": "Local Government Association evaluation of the Customer-Led Transformation programme (PDF)",
+          "href": "https://www.local.gov.uk/sites/default/files/documents/evaluation-customer-led-t-fc3.pdf"
+        }
+      ],
+      "related": "/offers/benefits-baseline-and-realisation/",
+      "relatedLabel": "Checking the benefits of a change",
+      "routes": [
+        "/offers/benefits-baseline-and-realisation/",
+        "/customer-focus/",
+        "/offers/evaluation-design-and-baseline/"
+      ],
+      "artefact": "Local Government Association evaluation of the Customer-Led Transformation programme (PDF)",
+      "source": "https://www.local.gov.uk/sites/default/files/documents/evaluation-customer-led-t-fc3.pdf"
+    },
+    {
+      "slug": "brighton-parking",
+      "group": "councils",
+      "title": "Which parts of parking enforcement should Brighton & Hove bring in-house?",
+      "brief": "An options appraisal separated Blue Badge enforcement and permit software from the decision about the main contract.",
+      "status": "Council committee paper",
+      "period": "2021",
+      "situation": "Brighton & Hove City Council needed to decide how to procure parking enforcement and the IT systems that went with it. Most of its parking service was already in-house.",
+      "intervention": "We worked with service managers to compare three options. They included renewing the existing arrangement, bringing enforcement back into the council, and drawing a different boundary between council and contractor.",
+      "result": "The officers’ report recommended retendering penalty charge enforcement and its IT systems, while bringing Blue Badge enforcement and the permit system in-house. It explained why the work involved different relationships with the police and other council services.",
+      "limit": "",
+      "publications": [
+        {
+          "label": "Brighton & Hove’s parking enforcement procurement strategy, section 3 (PDF)",
+          "href": "https://democracy.brighton-hove.gov.uk/documents/s163641/Parking%20Enforcement%20Procurement%20Strategy.pdf"
+        }
+      ],
+      "related": "/offers/insourcing-outsourcing-options-review/",
+      "relatedLabel": "In-house and contracted services",
+      "routes": [
+        "/offers/insourcing-outsourcing-options-review/",
+        "/offers/public-value-options-review/",
+        "/services/#alternative-delivery-models"
+      ],
+      "artefact": "Brighton & Hove’s parking enforcement procurement strategy, section 3 (PDF)",
+      "source": "https://democracy.brighton-hove.gov.uk/documents/s163641/Parking%20Enforcement%20Procurement%20Strategy.pdf"
+    },
+    {
+      "slug": "waste-and-parks",
+      "group": "councils",
+      "title": "Exeter’s waste collection and parks services",
+      "brief": "We helped Exeter decide which improvements needed changes to technology and which could start in the service.",
+      "status": "Council update and RedQuadrant project account",
+      "period": "2025",
+      "situation": "Exeter City Council wanted to see what its digital strategy would mean for the people collecting waste and looking after parks and open spaces.",
+      "intervention": "We observed staff at work, heard separately from supervisors and frontline teams, and examined how they used their systems. We compared their experience with customer enquiries and tested possible changes with managers and the council’s technology partner.",
+      "result": "Each service prioritised a set of changes. We agreed the sequence with managers and their technology partner so that work needing a change to software could be planned alongside changes to day-to-day practice.",
+      "limit": "The council’s published update describes the work while it was under way. The account of the subsequent plans is ours.",
+      "publications": [
+        {
+          "label": "Exeter’s digital customer strategy update on the Rapid Impact Team (PDF)",
+          "href": "https://committees.exeter.gov.uk/documents/s98551/Appendix%20A%20-%20Digital%20Customer%20Strategy%20update.pdf"
+        }
+      ],
+      "related": "/offers/rapid-improvement-event-design/",
+      "relatedLabel": "Rapid improvement work",
+      "routes": [
+        "/offers/rapid-improvement-event-design/",
+        "/service-review/",
+        "/service-change/",
+        "/offers/transformation-under-pressure/",
+        "/transformation-and-change/"
+      ],
+      "artefact": "Exeter’s digital customer strategy update on the Rapid Impact Team (PDF)",
+      "source": "https://committees.exeter.gov.uk/documents/s98551/Appendix%20A%20-%20Digital%20Customer%20Strategy%20update.pdf"
+    },
+    {
+      "slug": "waste-partnership",
+      "group": "councils",
+      "title": "Where does the cost go when a council changes waste collection?",
+      "brief": "A partnership of councils and contractors modelled how changes in waste volumes would affect costs across the whole service.",
+      "status": "RedQuadrant project account",
+      "period": "",
+      "situation": "Councils collecting waste and those responsible for disposing of it face different costs. A change that saves money on collection can alter what a partner has to handle and pay for later.",
+      "intervention": "We worked with operational staff from the councils and their contractors to map where the waste went. Together we built a system dynamics model linking the quantities collected, the routes waste took through the system, and the costs incurred along the way.",
+      "result": "Officers could change assumptions about waste volumes and compare how the costs would fall across the partnership over time. We took the results to senior officers and elected members to inform decisions about the service and cost sharing.",
+      "limit": "",
+      "publications": [],
+      "related": "/systems-change/",
+      "relatedLabel": "Systems change",
+      "routes": [
+        "/systems-change/",
+        "/system-leadership/",
+        "/transformation-and-change/",
+        "/offers/multi-provider-contract-interface-review/"
+      ]
+    },
+    {
+      "slug": "cambridgeshire-social-care",
+      "group": "councils",
+      "title": "Social care and public health on the first day of a new council",
+      "brief": "The Cambridgeshire and Peterborough proposal needed to show how two new authorities could take on statutory duties without interrupting care.",
+      "status": "Published proposal",
+      "period": "2025",
+      "situation": "Cambridge City Council led work on a proposal for two new unitary authorities. The councils needed to understand how adults’ and children’s services, public health, and support for children with special educational needs and disabilities could operate from the first day.",
+      "intervention": "We described who would take responsibility for each function, examined likely demand, and identified arrangements that councils would need to make together. We used national benchmarks where local data were unavailable.",
+      "result": "The councils published our analysis as appendix 10 to their proposal. It covers the transfer of responsibilities, the workforce, commissioning arrangements, and the risks to continuity of care.",
+      "limit": "The report describes a proposed arrangement. It doesn’t assess services operating under the new structure.",
+      "publications": [
+        {
+          "label": "Our full report on social care and public health, appendix 10 (PDF)",
+          "href": "https://www.cambridge.gov.uk/media/ju0jkkhf/lgr-proposal-appendix-10.pdf"
+        },
+        {
+          "label": "Cambridge City Council’s proposal and supporting papers",
+          "href": "https://cambridge.gov.uk/option-b-the-best-way-to-reorganise-cambridgeshires-seven-councils"
+        }
+      ],
+      "related": "/offers/lgr-safe-day-one-service-readiness/",
+      "relatedLabel": "Service continuity through reorganisation",
+      "routes": [
+        "/offers/lgr-safe-day-one-service-readiness/",
+        "/offers/lgr-transformation-capacity-review/"
+      ],
+      "artefact": "Our full report on social care and public health, appendix 10 (PDF) • Cambridge City Council’s proposal and supporting papers",
+      "source": "https://www.cambridge.gov.uk/media/ju0jkkhf/lgr-proposal-appendix-10.pdf",
+      "additionalSource": "https://cambridge.gov.uk/option-b-the-best-way-to-reorganise-cambridgeshires-seven-councils"
+    },
+    {
+      "slug": "business-support-after-reorganisation",
+      "group": "councils",
+      "title": "What should Westmorland and Furness organise centrally?",
+      "brief": "Staff mapped more than 330 administrative processes inherited from four councils. The review identified what to share and what to keep close to services.",
+      "status": "RedQuadrant project account",
+      "period": "",
+      "situation": "Westmorland and Furness Council had inherited different ways of organising business support. The same job title could cover quite different work, so an organisation chart told the council little about which activities it could bring together.",
+      "intervention": "We worked with staff across the council to record what each service needed, which processes it used, and where people relied on local systems. A group of 20 staff checked the emerging picture with colleagues.",
+      "result": "The review covered more than 330 processes. We recommended a mix of shared and service-specific support and identified work the council could simplify or automate.",
+      "limit": "",
+      "publications": [
+        {
+          "label": "Westmorland and Furness on our local government reorganisation hub",
+          "href": "https://redquadrant.com/lgrhub/#business-support"
+        }
+      ],
+      "related": "/offers/lgr-day-two-service-integration/",
+      "relatedLabel": "Bringing services together after reorganisation",
+      "routes": [
+        "/offers/lgr-day-two-service-integration/",
+        "/organisation-design/",
+        "/offers/public-service-process-automation-review/",
+        "/offers/change-impact-and-workforce-transition/",
+        "/resource-optimisation/",
+        "/offers/lgr-transformation-capacity-review/"
+      ],
+      "artefact": "Westmorland and Furness on our local government reorganisation hub",
+      "source": "https://redquadrant.com/lgrhub/#business-support"
+    },
+    {
+      "slug": "shared-ict",
+      "group": "councils",
+      "title": "Shared IT and local digital services",
+      "brief": "Three councils wanted a joint view of the IT service they shared and the digital work each managed locally.",
+      "status": "RedQuadrant project account",
+      "period": "",
+      "situation": "A group of councils shared a corporate IT service. Each council also had its own digital priorities and staff. They wanted to know where to put responsibility for making changes to services that depended on both.",
+      "intervention": "We spoke to the people running the shared service, local digital teams, and colleagues relying on them. We compared how the councils organised the work and where a local decision depended on capacity or expertise held jointly.",
+      "result": "We presented the director and chief executives with recommendations for organising the work and a timetable for taking decisions across the partnership.",
+      "limit": "",
+      "publications": [],
+      "related": "/organisation-design/",
+      "relatedLabel": "Organisation design",
+      "routes": [
+        "/organisation-design/",
+        "/services/#ict"
+      ]
+    },
+    {
+      "slug": "hillingdon-resource-optimisation",
+      "title": "Reviewing work across more than 40 Hillingdon services",
+      "status": "RedQuadrant project account",
+      "period": "2010–2015",
+      "situation": "The London Borough of Hillingdon needed to reduce spending while protecting services residents relied on. Decisions in one department could easily create work for another.",
+      "intervention": "We worked with the people doing the work and gave teams scope to try out changes. Planning staff reviewed how they handled applications. In care services, teams tested new ways of organising support for older and disabled people.",
+      "result": "Hillingdon used Resource Optimisation as part of a wider transformation programme spanning more than 40 services.",
+      "limit": "Programme-wide savings can’t be attributed to an individual review technique.",
+      "artefact": "How Hillingdon used Resource Optimisation",
+      "source": "https://redquadrant.com/resource-optimisation/#routes-title",
+      "followup": "Which work packages changed, what happened to displaced work, and which benefits remained after implementation?",
+      "related": "/resource-optimisation/",
+      "group": "councils",
+      "brief": "Hillingdon gave frontline teams a role in deciding what to change, from planning applications to support for older people.",
+      "publications": [
+        {
+          "label": "How Hillingdon used Resource Optimisation",
+          "href": "https://redquadrant.com/resource-optimisation/#routes-title"
+        }
+      ],
+      "relatedLabel": "Resource Optimisation",
+      "routes": [
+        "/resource-optimisation/",
+        "/making-change-happen/",
+        "/service-change/",
+        "/offers/transformation-under-pressure/",
+        "/transformation-and-change/",
+        "/offers/transformation-portfolio-prioritisation/"
+      ]
+    },
+    {
+      "slug": "newham-reciprocal-mentoring",
+      "group": "people",
+      "title": "Reciprocal mentoring in Newham",
+      "brief": "Staff and senior managers designed a programme in which both members of a mentoring pair learnt from the other. Newham commissioned a further phase.",
+      "status": "Practitioner account and participant feedback",
+      "period": "Published in 2023",
+      "situation": "The London Borough of Newham wanted staff from minority ethnic backgrounds and senior managers to learn from one another as part of its work on racism and inequality.",
+      "intervention": "We designed the programme with staff and managers. Pairs agreed what they wanted to learn from each other and how they would work together. Participants met their peers after the first and fourth mentoring conversations to discuss their experience.",
+      "result": "We trained people in the council to run future sessions. By the time the case study appeared, two cohorts had completed the programme and Newham had asked us to support the next phase.",
+      "limit": "",
+      "publications": [
+        {
+          "label": "Newham case study on the Co-operative Councils’ Innovation Network",
+          "href": "https://www.councils.coop/case-study/reciprocal-mentoring-scheme/"
+        },
+        {
+          "label": "Participant feedback and follow-up in the 2023 collection (PDF)",
+          "href": "https://www.councils.coop/wp-content/uploads/2023/05/Case-Studies-Pack-2023.pdf#page=89"
+        }
+      ],
+      "related": "/equality-diversity-inclusion/",
+      "relatedLabel": "Equality, diversity, and inclusion",
+      "routes": [
+        "/equality-diversity-inclusion/",
+        "/training-and-development/",
+        "/services/#equality-diversity-inclusion",
+        "/services/#learning-organisational-development"
+      ],
+      "artefact": "Newham case study on the Co-operative Councils’ Innovation Network • Participant feedback and follow-up in the 2023 collection (PDF)",
+      "source": "https://www.councils.coop/case-study/reciprocal-mentoring-scheme/",
+      "additionalSource": "https://www.councils.coop/wp-content/uploads/2023/05/Case-Studies-Pack-2023.pdf#page=89"
+    },
+    {
+      "slug": "hr-policy-and-practice",
+      "group": "people",
+      "title": "Examining racism in employment decisions",
+      "brief": "Staff networks helped identify where the application of HR policies could produce unequal outcomes.",
+      "status": "RedQuadrant project account",
+      "period": "",
+      "situation": "A public body wanted to understand how racism could affect decisions about staff even where the written policy applied equally to everyone.",
+      "intervention": "We compared the policies and workforce data with accounts from employees and managers. Staff networks helped us examine where the way a decision was made could produce a different experience from the one the policy described.",
+      "result": "Staff helped us recommend changes to the policies and to the way managers applied them. We set out which changes could come first and how the organisation could examine their effects.",
+      "limit": "",
+      "publications": [],
+      "related": "/equality-diversity-inclusion/",
+      "relatedLabel": "Equality, diversity, and inclusion",
+      "routes": [
+        "/equality-diversity-inclusion/",
+        "/offers/policy-to-frontline-implementation-review/",
+        "/services/#equality-diversity-inclusion",
+        "/services/#human-resources"
+      ]
+    },
+    {
+      "slug": "bristol-learning-and-benefits",
+      "title": "Bristol managers working on changes to their own services",
+      "status": "RedQuadrant project account",
+      "period": "",
+      "situation": "Bristol City Council wanted managers to develop the skills to redesign services while working on decisions they were already responsible for.",
+      "intervention": "We designed and ran the Applied Programme with the council. Between learning sessions, managers investigated how their services worked and tried out changes with their teams. We also developed materials for colleagues who would teach the programme.",
+      "result": "The first four cohorts identified opportunities worth more than £11 million. The figure describes the proposals managers developed. It doesn’t tell us how much the council subsequently saved or sustained.",
+      "limit": "",
+      "artefact": "RedQuadrant’s account of the wider Bristol partnership",
+      "source": "https://redquadrant.com/services/#learning-organisational-development",
+      "followup": "For each proposal, what was agreed, implemented, and sustained, and what happened to service quality and costs elsewhere?",
+      "related": "/training-and-development/",
+      "group": "people",
+      "brief": "The first four groups of managers identified more than £11 million in potential savings through work on their own services.",
+      "publications": [
+        {
+          "label": "RedQuadrant’s account of the wider Bristol partnership",
+          "href": "https://redquadrant.com/services/#learning-organisational-development"
+        }
+      ],
+      "relatedLabel": "Training and development",
+      "routes": [
+        "/training-and-development/",
+        "/offers/transformation-learning-transfer/",
+        "/service-change/learning-and-capability-partner/",
+        "/offers/benefits-baseline-and-realisation/",
+        "/services/#learning-organisational-development"
+      ]
     }
   ]
 }

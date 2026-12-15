@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import type { Metadata } from "next";
+import { PracticeCases } from "../practice-evidence/PracticeCases";
 import Link from "next/link";
 import { serviceImages } from "../site-data";
 
@@ -112,6 +113,7 @@ export default function TrainingAndDevelopmentPage() {
         </div>
       </section>
 
+      <div className="site-frame"><PracticeCases path="/training-and-development/" /></div>
       <section className="training-formats">
         <div className="site-frame training-formats-grid">
           <div>

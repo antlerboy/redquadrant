@@ -1,3 +1,4 @@
+import { CaseLinks, PracticeCases } from '../practice-evidence/PracticeCases';
 import Link from 'next/link';
 import {RelatedCases} from '../governance/RelatedCases';
 import {familyNames,enquiryFor,providerFor,sourceLabel,relatedTarget,type ConsultingOffer as Offer} from '../consulting-offers';
@@ -7,6 +8,7 @@ import styles from './ConsultingOffer.module.css';
 function List({items}:{items:string[]}){return <ul>{items.map(text=><li key={text}>{text}</li>)}</ul>;}
 export function ConsultingOfferPage({page}:{page:Offer}){
   const enquiry=enquiryFor(page),provider=providerFor(page);
+  const hasExample = ['day-opportunities-commissioning-review', 'commissioning-operating-model', 'adult-social-care-market-position', 'commissioning-specification-co-design'].includes(page.slug);
   const schema={'@context':'https://schema.org','@type':'Service',name:page.h1,description:page.answer,url:'https://redquadrant.com'+page.canonicalPath,provider:{'@type':'Organization',name:provider.name,url:provider.url}};
   return <article className={'site-frame '+styles.page}>
     <nav aria-label='Breadcrumb'><Link href='/services/'>Services</Link><span aria-hidden='true'> / </span><Link href='/services/find-what-you-need/'>Find support</Link></nav>
@@ -23,6 +25,7 @@ export function ConsultingOfferPage({page}:{page:Offer}){
     <section><h2>The full engagement</h2><p>{page.engagement}</p></section>
     <section><h2>What follows if needed</h2><p>{page.followOn}</p></section>
     <section><h2>Our approach and related work</h2><p>{page.proof.text}</p><ul>{page.proof.sourceUrls.map(url=><li key={url}><a href={url}>{sourceLabel(url)}</a></li>)}</ul></section>
+    {hasExample ? <CaseLinks path={page.canonicalPath} /> : <PracticeCases path={page.canonicalPath} />}
     <RelatedCases slug={page.slug}/>
     <NativeServiceTools page={page}/>
     <EnquiryBrief title={page.h1} contact={enquiry.email} sourceUrl={'https://redquadrant.com'+page.canonicalPath}/>

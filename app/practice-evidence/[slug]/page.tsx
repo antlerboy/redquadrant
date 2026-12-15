@@ -1,7 +1,49 @@
-import Link from 'next/link';
-import {notFound} from 'next/navigation';
-import evidence from '../../../content/practice-evidence.json';
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { groups, records } from "../cases";
+import styles from "../practice.module.css";
+
+type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
-export function generateStaticParams() {return evidence.records.map(({slug}) => ({slug}));}
-export async function generateMetadata({params}:{params:Promise<{slug:string}>}) {const {slug}=await params;const record=evidence.records.find(item=>item.slug===slug);return {title:record?.title,description:record?.situation,alternates:{canonical:`/practice-evidence/${slug}/`}};}
-export default async function EvidenceRecord({params}:{params:Promise<{slug:string}>}) {const {slug}=await params;const record=evidence.records.find(item=>item.slug===slug);if(!record)notFound();return <article className="site-frame offer-page"><p><Link href="/practice-evidence/">Evidence from practice</Link></p><h1>{record.title}</h1><p className="evidence-status">{record.status} · {record.period}</p>{[['Starting situation',record.situation],['Work undertaken',record.intervention],['What is reported',record.result],['Evidence and limits',record.limit],['Working artefact and source',record.artefact],['Follow-up evidence',record.followup]].map(([heading,text])=><section key={heading}><h2>{heading}</h2><p>{text}</p></section>)}<p><a href={record.source}>Read the public source</a>{'additionalSource' in record && <> · <a href={record.additionalSource}>Read the programme record</a></>}</p><p><a href="/downloads/practice-evidence-working-note.txt" download>Download a working note for your case</a></p><p><Link href={record.related}>Related work and support</Link></p><p>Review date: 5 November 2026. <a href={`mailto:operations@redquadrant.com?subject=${encodeURIComponent('Evidence correction: '+record.title)}`}>Offer a correction or follow-up</a>.</p></article>;}
+
+export function generateStaticParams() {
+  return records.map(({ slug }) => ({ slug }));
+}
+
+export async function generateMetadata({ params }: Props) {
+  const { slug } = await params;
+  const item = records.find(record => record.slug === slug);
+  return { title: item?.title, description: item?.brief, alternates: { canonical: `/practice-evidence/${slug}/` } };
+}
+
+export default async function EvidenceRecord({ params }: Props) {
+  const { slug } = await params;
+  const item = records.find(record => record.slug === slug);
+  if (!item) notFound();
+  const group = groups.find(group => group.id === item.group)!;
+  return (
+    <article className={`site-frame offer-page ${styles.story}`}>
+      <nav aria-label="Breadcrumb">
+        <Link href="/practice-evidence/">Evidence from practice</Link>
+        <span aria-hidden="true"> / </span>
+        <Link href={`/practice-evidence/#${group.id}`}>{group.title}</Link>
+      </nav>
+      <h1>{item.title}</h1>
+      <p className={styles.byline}>{[item.status, item.period].filter(Boolean).join(" · ")}</p>
+      <p className="offer-lead">{item.situation}</p>
+      <p>{item.intervention}</p>
+      <p>{item.result}</p>
+      {item.limit && <p>{item.limit}</p>}
+      {item.publications.length > 0 && (
+        <section className={styles.sources}>
+          <h2>{item.publications.length === 1 ? "Published account" : "Reports and further reading"}</h2>
+          <ul>
+            {item.publications.map(({ label, href }) => <li key={href}><a href={href}>{label}</a></li>)}
+          </ul>
+        </section>
+      )}
+      <p><Link href={item.related}>{item.relatedLabel}</Link> · <Link href={`/practice-evidence/#${group.id}`}>More case studies in this area</Link></p>
+      <p className={styles.note}><a href="/downloads/practice-evidence-working-note.txt" download>Download the case working note</a> · <a href={`mailto:operations@redquadrant.com?subject=${encodeURIComponent(item.title)}`}>Offer a correction or follow-up</a></p>
+    </article>
+  );
+}

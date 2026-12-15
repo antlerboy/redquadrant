@@ -1,3 +1,4 @@
+import { casesForPath } from '../../practice-evidence/cases';
 import type {Metadata} from 'next';
 import Link from 'next/link';
 import {consultingOffers} from '../../consulting-offers';
@@ -10,6 +11,7 @@ export default function Page() {
   const items = consultingOffers.map(p => ({
     slug: p.slug, family: p.family, title: p.h1, summary: p.intent, url: p.canonicalPath,
     searchText: [p.h1, p.audience, p.intent, p.trigger, p.answer, ...p.symptoms,
+      ...casesForPath(p.canonicalPath).map(item => 'case study case studies ' + item.title),
       p.id === 't10' ? 'waiting list waiting lists backlog queue' : ''].join(' '),
   }));
   items.unshift({
@@ -26,6 +28,7 @@ export default function Page() {
       <nav aria-label="Breadcrumb"><Link href="/services/">Services</Link></nav>
       <h1>Find the support you need</h1>
       <p>Start with the problem you need to understand or the decision you need to make. Each service explains the initial work, what you receive, and how to take it further.</p>
+      <p><Link href="/practice-evidence/">Browse case studies and published reports by subject</Link></p>
       <section><h2>Our range of services</h2><ServiceFinder items={items}/></section>
     </div>
   );

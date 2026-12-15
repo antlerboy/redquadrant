@@ -1,3 +1,4 @@
+import { PracticeCases } from "../practice-evidence/PracticeCases";
 import Link from "next/link";
 
 const related = [
@@ -17,13 +18,14 @@ const related = [
   ["/transformation-and-change", "Transformation and change"],
 ] as const;
 
-export function ServiceIndex({ title, items, introduction }: { title: string; items: readonly string[]; introduction?: string }) {
+export function ServiceIndex({ title, items, introduction, casePath }: { casePath?: string; title: string; items: readonly string[]; introduction?: string }) {
   return (
     <div className="service-index-page site-frame">
       <section className="service-index-main">
         <div><h1>{title}</h1>{introduction && <p>{introduction}</p>}</div>
         <ul>{items.map(item => <li key={item}>{item === "Resource optimisation" ? <Link href="/resource-optimisation/">{item}</Link> : item}</li>)}</ul>
       </section>
+      {casePath && <PracticeCases path={casePath} />}
       <nav className="related-services" aria-label="Related services">
         {related.map(([href, label]) => <Link href={href} key={`${href}-${label}`}>{label}</Link>)}
       </nav>
