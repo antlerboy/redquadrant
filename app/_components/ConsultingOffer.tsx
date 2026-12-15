@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import {RelatedCases} from '../governance/RelatedCases';
 import {familyNames,enquiryFor,providerFor,sourceLabel,relatedTarget,type ConsultingOffer as Offer} from '../consulting-offers';
 import {PublishedOfferTerms,NativeServiceTools} from './PublishedOfferTerms';
 import {EnquiryBrief} from '../service-change/EnquiryBrief';
@@ -12,6 +13,7 @@ export function ConsultingOfferPage({page}:{page:Offer}){
     <p className={styles.family}>{familyNames[page.family]}</p><h1>{page.h1}</h1>
     <p className={styles.lead}>{page.answer}</p><p><strong>For:</strong> {page.audience}</p>
     <p><a className='rq-button' href={enquiry.href}>{enquiry.label}</a></p>
+    {(page.slug==='governance-and-judgement'||page.slug==='board-effectiveness-through-live-work')&&<p><Link href="/governance/">Independent board reviews and governance case studies</Link></p>}
     <PublishedOfferTerms page={page}/>
     <section><h2>When this work is useful</h2><p>{page.trigger}</p><List items={page.symptoms}/></section>
     <section><h2>The initial commission</h2><List items={page.initialWork}/></section>
@@ -21,6 +23,7 @@ export function ConsultingOfferPage({page}:{page:Offer}){
     <section><h2>The full engagement</h2><p>{page.engagement}</p></section>
     <section><h2>What follows if needed</h2><p>{page.followOn}</p></section>
     <section><h2>Our approach and related work</h2><p>{page.proof.text}</p><ul>{page.proof.sourceUrls.map(url=><li key={url}><a href={url}>{sourceLabel(url)}</a></li>)}</ul></section>
+    <RelatedCases slug={page.slug}/>
     <NativeServiceTools page={page}/>
     <EnquiryBrief title={page.h1} contact={enquiry.email} sourceUrl={'https://redquadrant.com'+page.canonicalPath}/>
     <section><h2>Discuss scope and the buying route</h2><p>We agree the scope, fee, dates, and responsibilities before work begins.</p><p><a href={enquiry.href}>{enquiry.label}</a></p>{page.id!=='t07'&&<p>RedQuadrant is listed on <a href='https://www.espo.org/consultancy-services-664-25.html'>ESPO Consultancy Services 664_25</a>. Confirm the relevant category, supplier scope, and call-off requirements for your purchase. <Link href='/frameworks/'>Review procurement guidance</Link>.</p>}{page.id==='t07'&&<p>The Public Service Transformation Academy leads this learning offer. Confirm its contracting and procurement arrangements separately.</p>}</section>

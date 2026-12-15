@@ -9,7 +9,12 @@ export function BuyerOffers() {
         {buyerOffers.map(offer => (
           <div key={offer.slug}>
             <dt><Link href={`/offers/${offer.slug}`}>{offer.title}</Link></dt>
-            <dd>{offer.entryTitle}. {offer.entryFee}.</dd>
+            <dd>
+              {offer.entryTitle}. {offer.entryFee}.
+              {offer.slug === "governance-and-judgement" && (
+                <><br /><Link href="/governance/">Board effectiveness and governance reviews – case studies and reports</Link></>
+              )}
+            </dd>
           </div>
         ))}
       </dl>
