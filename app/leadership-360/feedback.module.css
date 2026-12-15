@@ -1,0 +1,10 @@
+.page { max-width: 960px; }
+.page h2 { max-width: 38ch; line-height: 1.2; }
+.page p { margin-block: 1rem; }
+.questions { border-top: 1px solid #b8aaa9; margin: 1.4rem 0; max-width: 78ch; }
+.questions details { border-bottom: 1px solid #b8aaa9; padding: 0.95rem 0; }
+.questions summary { cursor: pointer; color: #8f101c; font-weight: 700; line-height: 1.4; }
+.questions summary:focus-visible { outline: 3px solid #86114d; outline-offset: 4px; }
+.questions ul { list-style: disc outside; padding-left: 1.6rem; margin-top: 0.75rem; }
+.questions li { margin-block: 0.5rem; line-height: 1.55; }
+@media print { .questions details > * { display: block; } }

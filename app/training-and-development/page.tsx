@@ -108,6 +108,8 @@ export default function TrainingAndDevelopmentPage() {
           <p>Through the Public Service Transformation Academy, we deliver the National Commissioning Academy, originally developed by the Cabinet Office, and cross-sector programmes focused on outcomes, systems, complexity and collaborative commissioning.</p>
           <h3>Level 7 systems thinking practitioner apprenticeship</h3>
           <p>Apprentices use systems thinking to investigate an organisational problem as part of their work. Contact us about employer arrangements and funding.</p>
+          <h3><Link href="/leadership-360/">Leadership 360° feedback</Link></h3>
+          <p>Explore what colleagues do in response to your leadership, with a private debrief and a six-week review.</p>
           <h3>Designed with you</h3>
           <p>We can combine existing material with diagnostics, live projects, coaching and specialist input from our national practitioner network.</p>
         </div>
