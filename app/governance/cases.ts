@@ -65,7 +65,7 @@ export const governanceCases: GovernanceCase[] = [
     "client": "Social Work England",
     "title": "Getting policy issues to the board in time",
     "brief": "Social Work England asked us to review the effectiveness of its board. We examined which policy questions its committee could settle and when the full board needed the opportunity to challenge a proposal.",
-    "detail": "We recommended a stronger role for the committee and clearer links between its work and the board’s strategy discussions. The published action plan records a change in how the committee organised its meetings. It also records that all board members could now see the policy and audit committees’ agendas, papers, and minutes.",
+    "detail": "We recommended a stronger role for the Policy Committee in shaping the board’s strategy discussions. The published action plan records changes to how the committee ran its meetings. It also confirms that all board members could see the policy and audit committees’ agendas, papers, and minutes.",
     "offers": [
       "committee-effectiveness-review",
       "board-information-review",
@@ -97,7 +97,7 @@ export const governanceCases: GovernanceCase[] = [
     "client": "UK Anti-Doping",
     "title": "What should a board member know about a doping test?",
     "brief": "When we presented our external review to the UK Anti-Doping board, members discussed how new and serving directors could develop their understanding of the work they oversee.",
-    "detail": "The board’s minutes record a particularly practical action. Members would have the opportunity to accompany a testing team or experience a simulated test. The board also asked for updated induction materials and a plan for responding to the review.",
+    "detail": "The board asked for members to have the opportunity to accompany a testing team or experience a simulated test. It also asked for updated induction materials and a plan for responding to the review.",
     "offers": [
       "board-induction-decision-practice",
       "board-effectiveness-through-live-work",
@@ -182,8 +182,8 @@ export const governanceCases: GovernanceCase[] = [
     "id": "customer-experience",
     "client": "A public service agency",
     "title": "What the board hears from customers",
-    "brief": "We reviewed the board of an agency changing how it delivered services. The review covered what members knew about customers’ experience and how this informed their assessment of operational performance.",
-    "detail": "Our report covered how the board planned its agenda and where evidence from service users could inform its oversight of change.",
+    "brief": "An agency changing how it delivered services asked us to review its board. What did members know about customers’ experience, and how did that inform their assessment of performance?",
+    "detail": "We reported on the board’s forward programme and the opportunities for members to consider evidence from service users while they could still influence the changes.",
     "offers": [
       "board-information-review",
       "stakeholder-legitimacy-review",
@@ -197,22 +197,28 @@ export const governanceCases: GovernanceCase[] = [
     "client": "Ubico",
     "title": "Directors who also represent a shareholder",
     "brief": "When we reviewed Ubico’s board, eight councils owned the company. Some directors had to balance their responsibilities to the company with their role representing a shareholder.",
-    "detail": "An earlier review had led to independent non-executive appointments and two new subcommittees. We assessed what had changed since then, how the board divided its time between operations and strategy, and the skills it would need as the company grew. We agreed recommendations with the chair and managing director.",
+    "detail": "We assessed progress since the previous review and the skills the board would need as the business grew. Ubico’s annual report identifies three changes the board wanted to make – simplify its agenda, make it easier to reach decisions, and improve communication with shareholders.",
     "offers": [
       "executive-and-non-executive-role-review",
       "governance-after-organisation-change",
       "decision-learning-review",
-      "board-effectiveness-through-live-work"
+      "board-effectiveness-through-live-work",
+      "board-capacity-and-agenda-review"
     ],
-    "sources": []
+    "sources": [
+      {
+        "label": "Ubico’s account of the review in its 2022–23 annual report (PDF)",
+        "href": "https://www.ubico.co.uk/media/ivdjnlij/ubico-annual-report-2023-final.pdf#page=6"
+      }
+    ]
   },
   {
     "group": "ownership",
     "id": "local-partnerships",
     "client": "Local Partnerships LLP",
     "title": "A first review for a jointly owned organisation",
-    "brief": "Local Partnerships was putting a five-year business plan into effect with a new chair and chief executive. Its public sector owners also had seats on the board. We carried out its first board effectiveness review, including a review of members’ skills.",
-    "detail": "The review considered how members appointed by the owners contributed to the collective work of the board. We presented recommendations on chairing and working relationships for the board to consider alongside its business plan.",
+    "brief": "Local Partnerships commissioned its first board effectiveness and skills review as a new chair and chief executive were putting a five-year business plan into effect.",
+    "detail": "The public bodies that owned the partnership also had seats on its board. We examined how their representatives contributed to the work of the board as a whole and made recommendations on chairing and working relationships.",
     "offers": [
       "chair-chief-executive-working-agreement",
       "joint-decision-protocol"
@@ -223,9 +229,9 @@ export const governanceCases: GovernanceCase[] = [
     "group": "ownership",
     "id": "cornwall",
     "client": "Cornwall Council",
-    "title": "A commercial strategy informed by the companies the council owns",
+    "title": "What should a council expect from its companies?",
     "brief": "Cornwall commissioned us to review its companies and develop a commercial strategy. The council had to consider what each business contributed to its objectives and what the companies meant for the council’s finances as a whole.",
-    "detail": "The work on the companies informed the strategy we drafted for the council. On 23 September 2026, Cabinet approved the commercial strategy for 2026–30.",
+    "detail": "We drew on the company reviews to draft a strategy for commercial decisions across the council. Cabinet approved it on 23 September 2026 for the period 2026–30.",
     "offers": [
       "public-value-options-review",
       "strategy-to-decisions-review",
@@ -260,6 +266,10 @@ export const governanceCases: GovernanceCase[] = [
     ],
     "sources": [
       {
+        "label": "The managing director’s report to the joint committee, November 2017 (PDF)",
+        "href": "https://democracy.havering.gov.uk/documents/s26245/MD%20update%20report%20-%20Onesource%20Committee%20November.pdf#page=2"
+      },
+      {
         "label": "The partnership’s account of the service reviews (PDF)",
         "href": "https://democracy.havering.gov.uk/documents/s29372/4.%20Service%20Reviews%20-%20Overview.pdf"
       }
@@ -283,8 +293,8 @@ export const governanceCases: GovernanceCase[] = [
     "id": "childrens-partnership",
     "client": "Enfield Safeguarding Children Partnership",
     "title": "Scrutiny of a children’s safeguarding partnership",
-    "brief": "Enfield asked us for independent scrutiny of how its safeguarding partners worked together. One question concerned training for staff from different agencies. How could the partnership tell whether it changed what people did for children and families?",
-    "detail": "We reported on how the partners planned their work, involved children and families, and learned from reviews. We recommended that they show what had improved in practice as a result of joint training. The council also reported our assessment of its safeguarding arrangements to Cabinet.",
+    "brief": "Enfield asked us to scrutinise how its safeguarding partners worked together. We examined how they planned their work, involved children and families, and learned from reviews.",
+    "detail": "The partnership ran joint training for staff from different agencies. We recommended that it show what staff did differently for children and families as a result. The council subsequently reported our assessment of the safeguarding arrangements to Cabinet.",
     "offers": [
       "scrutiny-evidence-review",
       "partnership-accountability-review",
@@ -377,8 +387,8 @@ export const governanceCases: GovernanceCase[] = [
     "group": "oversight",
     "id": "project-governance",
     "client": "City of London Corporation",
-    "title": "Why committee papers ran to more than 600 pages",
-    "brief": "Capital projects above £50,000 went to a subcommittee. The volume of business left members with papers running to hundreds of pages. Yet a definition of projects based on physical deliverables could leave major organisational changes outside the same scrutiny.",
+    "title": "Which projects deserved committee time?",
+    "brief": "The City referred capital projects above £50,000 to a subcommittee. Members could receive more than 600 pages for a single meeting. Yet a definition of projects based on physical deliverables could leave major organisational changes outside the same scrutiny.",
     "detail": "We recommended changes to the rules for referring projects to members and a way to oversee the whole portfolio. The Policy and Resources Committee endorsed the findings in July 2023. The Corporation’s 2025 update describes how it was putting portfolio management into practice.",
     "offers": [
       "board-capacity-and-agenda-review",
@@ -448,12 +458,16 @@ export const governanceCases: GovernanceCase[] = [
     "client": "Parliamentary and Health Service Ombudsman",
     "title": "What an ombudsman can change beyond the individual complaint",
     "brief": "We worked with the Ombudsman, its board, and staff on a three-year strategy. Alongside improving how the service handled complaints, the organisation wanted public bodies to learn from its casework.",
-    "detail": "The published strategy set out how the Ombudsman would resolve more complaints early, share learning from investigations, and work with public bodies to improve the way they handled complaints themselves.",
+    "detail": "We presented the rationale for the draft strategy to the board and led a discussion of the consultation responses. The published strategy set out how the Ombudsman would resolve complaints earlier, share learning from investigations, and work with public bodies to improve their own handling of complaints.",
     "offers": [
       "strategy-choice-workshop",
       "strategy-to-decisions-review"
     ],
     "sources": [
+      {
+        "label": "Board discussion of the draft strategy, December 2017, item 16 (PDF)",
+        "href": "https://www.ombudsman.org.uk/sites/default/files/PHSO%20Board%20Minutes-14%20December%202017.pdf#page=10"
+      },
       {
         "label": "The Ombudsman’s strategy for 2018–21",
         "href": "https://www.ombudsman.org.uk/our-strategy-2018-2021"
@@ -465,8 +479,8 @@ export const governanceCases: GovernanceCase[] = [
     "id": "local-audit",
     "client": "A public audit body",
     "title": "A digital return for the smallest councils",
-    "brief": "The organisation responsible for appointing auditors wanted to understand what a digital annual return would mean for small councils and for the auditors who check their accounts.",
-    "detail": "We compared options for collecting and using the information. The appraisal took account of clerks who work part time and have limited IT support. We presented the options to the board and discussed the implications for councils and auditors.",
+    "brief": "We assessed the case for moving an annual return online. The board needed to understand what that would mean for small councils and for the auditors who check their accounts.",
+    "detail": "We compared options for collecting and using the information, taking account of parish clerks who work part time and have limited IT support. We presented our appraisal to the board and discussed the implications for councils and auditors.",
     "offers": [
       "strategy-assumptions-stress-test",
       "service-business-case-challenge"
