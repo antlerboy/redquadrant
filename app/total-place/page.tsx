@@ -11,7 +11,7 @@ export const metadata = {
     title,
     description,
     url: "https://redquadrant.com/total-place/",
-    images: [{ url: "https://redquadrant.com/downloads/total-place-prevention-budgets-cover.jpg", width: 1080, height: 1350, alt: "The job starts at nine. So does the care visit. Who could change that by Monday?" }],
+    images: [{ url: "https://redquadrant.com/downloads/total-place-prevention-budgets-cover.jpg?v=bcac6acbd6", width: 1080, height: 1350, alt: "The job starts at nine. So does the care visit. Who could change that by Monday?" }],
   },
 };
 
@@ -21,7 +21,7 @@ export default function TotalPlace() {
       <h1>Total Place Prevention Budgets</h1>
       <p className="offer-lead">Which decision would you take differently if you had the use of some of another public service’s budget? Who would have to agree?</p>
       <p>RedQuadrant and the Public Service Transformation Academy help councils and their partners work through one such decision, cost the alternatives, and find out what changes for the people concerned. You can start with the powers and money you have now.</p>
-      <p><a href="https://redquadrant.com/downloads/2026-12-17%20RedQuadrant%20and%20the%20PSTA%20Total%20Place%20Prevention%20Budgets%20v0.01%20BT.pdf" download="2026-12-17 RedQuadrant and the PSTA Total Place Prevention Budgets v0.01 BT.pdf">Download the five-page offer (PDF, 163 KB)</a> · <a href="https://www.publicservicetransformation.org/prevention/total-place/">Try the free 45-minute exercise</a></p>
+      <p><a href="https://redquadrant.com/downloads/2026-12-17%20RedQuadrant%20and%20the%20PSTA%20Total%20Place%20Prevention%20Budgets%20v0.01%20BT.pdf?v=c10b3f7bc6" download="2026-12-17 RedQuadrant and the PSTA Total Place Prevention Budgets v0.01 BT.pdf">Download the five-page offer (PDF, 157 KB)</a> · <a href="https://www.publicservicetransformation.org/prevention/total-place/">Try the free 45-minute exercise</a></p>
       <section>
         <h2>The job starts at nine. So does the care visit.</h2>
         <p>Imagine you need help to get up. You’ve been offered a job and you need to leave home at 8.15. Your sister can take Monday morning off to help you. The employment adviser can record a successful job start. What happens on Tuesday?</p>
