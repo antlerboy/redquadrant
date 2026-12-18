@@ -19,6 +19,12 @@ export default function Prevention() {
         <p>Suppose a young person is due to leave school. Their next placement is agreed. Transport and support have separate approval routes. One useful question is whether anyone checks before the end of term that the young person can actually start. Some families will tell you it worked. Ask them what made the difference. Others can show you exactly when an agreement stopped short of delivery.</p>
         <p>We can help you compare a small number of such opportunities using existing records, the accounts of residents and front-line staff, service capacity, and the next decision about money. A first commission can end there, with a recommendation, alternatives, and the evidence that would change the choice.</p>
       </section>
+      <section>
+        <h2>When a referral works and the problem remains</h2>
+        <p>A Chorley resident got central heating and was pleased with it. The larger repairs would have meant finding extra money and moving out while the work was done. She declined. Her home was still damp.</p>
+        <p>Chorley Council worked with Jane Searles on Circles of Customer Need. We use this approach to compare what people want to achieve with the terms on which help is available. If several households turn down work because they would have to leave home, could a different specification let people stay? A commissioner can ask contractors to cost that option. Residents can say whether it would make a difference.</p>
+        <p><a href="https://www.publicservicetransformation.org/prevention/circles-of-customer-need/">Work through the Chorley case with the Public Service Transformation Academy</a> or <a href="https://www.publicservicetransformation.org/prevention/learning-from-chorley/">try Jane’s five perspectives on how local services learn</a>.</p>
+      </section>
       <section><h2>What you can commission</h2>
         <ul>
           <li><strong>Find a promising place to act.</strong> Follow demand across services, establish who is missing from the figures, and identify an earlier decision that someone has the means to change. You receive a short decision brief and the assumptions behind it.</li>

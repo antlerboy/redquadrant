@@ -21,11 +21,12 @@ export default function TotalPlace() {
       <h1>Total Place Prevention Budgets</h1>
       <p className="offer-lead">Which decision would you take differently if you had the use of some of another public service’s budget? Who would have to agree?</p>
       <p>RedQuadrant and the Public Service Transformation Academy help councils and their partners work through one such decision, cost the alternatives, and find out what changes for the people concerned. You can start with the powers and money you have now.</p>
-      <p><a href="https://redquadrant.com/downloads/2026-12-17%20RedQuadrant%20and%20the%20PSTA%20Total%20Place%20Prevention%20Budgets%20v0.01%20BT.pdf?v=c10b3f7bc6" download="2026-12-17 RedQuadrant and the PSTA Total Place Prevention Budgets v0.01 BT.pdf">Download the five-page offer (PDF, 157 KB)</a> · <a href="https://www.publicservicetransformation.org/prevention/total-place/">Try the free 45-minute exercise</a></p>
+      <p><a href="https://redquadrant.com/downloads/2026-12-18%20RedQuadrant%20and%20the%20PSTA%20Total%20Place%20Prevention%20Budgets%20v0.02%20BT.pdf?v=8af25c6ada" download="2026-12-18 RedQuadrant and the PSTA Total Place Prevention Budgets v0.02 BT.pdf">Download the five-page offer (PDF, 169 KB)</a> · <a href="https://www.publicservicetransformation.org/prevention/total-place/">Try the free 45-minute exercise</a></p>
       <section>
         <h2>The job starts at nine. So does the care visit.</h2>
         <p>Imagine you need help to get up. You’ve been offered a job and you need to leave home at 8.15. Your sister can take Monday morning off to help you. The employment adviser can record a successful job start. What happens on Tuesday?</p>
         <p>Ask the person planning the round. Could they move a visit by agreement? Does the contract allow it? Would another person have to wait, or a care worker have to travel in their own time? If an earlier round needs ten extra paid hours a week including travel, at an illustrative £30 an hour that’s £1,800 for six weeks. Who could authorise it in time, and who pays in week seven?</p>
+        <p>Try <a href="https://www.publicservicetransformation.org/prevention/circles-of-customer-need/">Circles of Customer Need, developed with Jane Searles in Chorley</a>. Put what the person wants to do alongside what each service is funded to achieve. Which offer relies on the sister giving up paid work, and who can change that?</p>
         <p>It could equally be a decision about school transport when a family moves into temporary accommodation, or the rent arrears policy that’s frustrating a council’s own homelessness prevention work.</p>
       </section>
       <section>
