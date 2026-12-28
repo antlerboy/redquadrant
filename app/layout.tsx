@@ -13,6 +13,9 @@ export const metadata: Metadata = {
   description:
     "RedQuadrant works with councils, the NHS, and other public bodies on service reviews, commissioning, and organisation design.",
   applicationName: "RedQuadrant",
+  other: {
+    "business-profile-verification": "xcbT-_qifzDDwfW3CBdNjtTVVJbkxxDGqTlepZhBqqE",
+  },
   keywords: [
     "public service transformation",
     "local government consultancy",
